@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-11-28T10:47:31.541Z",
+ "updatedAt": "2026-11-29T03:35:18.092Z",
  "minDays": 30,
  "stations": [
   {
    "station": "falasarna",
    "name": "Falasarna (NOA)",
-   "days": 37,
+   "days": 38,
    "medianRatio": 1.14,
    "underShare": 0.68,
    "corr": 0.82,
@@ -18,9 +18,9 @@
   {
    "station": "elafonisi",
    "name": "Elafonisi (NOA)",
-   "days": 41,
+   "days": 42,
    "medianRatio": 0.68,
-   "underShare": 0.15,
+   "underShare": 0.14,
    "corr": 0.73,
    "status": "reads-low",
    "gustFactor": 1,
@@ -32,12 +32,12 @@
   {
    "station": "paleochora",
    "name": "Paleochora (NOA)",
-   "days": 41,
+   "days": 42,
    "medianRatio": 1.12,
-   "underShare": 0.71,
+   "underShare": 0.69,
    "corr": 0.78,
-   "status": "applied",
-   "gustFactor": 1.12,
+   "status": "inconsistent",
+   "gustFactor": 1,
    "spots": [
     "paleochora-sandy",
     "paleochora-pebble"
@@ -46,10 +46,10 @@
   {
    "station": "kissamos",
    "name": "Kissamos (NOA)",
-   "days": 40,
+   "days": 41,
    "medianRatio": 0.73,
-   "underShare": 0.08,
-   "corr": 0.85,
+   "underShare": 0.1,
+   "corr": 0.82,
    "status": "reads-low",
    "gustFactor": 1,
    "spots": [
@@ -58,14 +58,5 @@
    ]
   }
  ],
- "spots": {
-  "paleochora-sandy": {
-   "gustFactor": 1.12,
-   "station": "paleochora"
-  },
-  "paleochora-pebble": {
-   "gustFactor": 1.12,
-   "station": "paleochora"
-  }
- }
+ "spots": {}
 }
