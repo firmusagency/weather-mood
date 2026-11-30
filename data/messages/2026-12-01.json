@@ -1,0 +1,415 @@
+{
+ "date": "2026-12-01",
+ "generatedAt": "2026-11-30T15:42:52.733Z",
+ "basedOn": "2026-11-30T15:42:50.456Z",
+ "property": {
+  "id": "demo-alkyoni",
+  "name": "Alkyoni Suites"
+ },
+ "plans": {
+  "family": {
+   "date": "2026-12-01",
+   "profile": "family",
+   "generatedAt": "2026-11-30T15:42:52.733Z",
+   "picks": [
+    {
+     "spotId": "archaeological-museum",
+     "verdict": "go",
+     "score": 100,
+     "window": {
+      "start": 9,
+      "end": 11
+     }
+    },
+    {
+     "spotId": "agia-triada",
+     "verdict": "caution",
+     "score": 61,
+     "window": {
+      "start": 10,
+      "end": 11
+     }
+    },
+    {
+     "spotId": "polyrinia",
+     "verdict": "caution",
+     "score": 60,
+     "window": {
+      "start": 15,
+      "end": 17
+     }
+    }
+   ],
+   "avoid": [
+    "falasarna",
+    "balos",
+    "agia-marina",
+    "stavros"
+   ],
+   "wind": {
+    "bf": 6,
+    "dir": 32,
+    "gust": 82
+   },
+   "rainProbMax": 88,
+   "rainProbMaxRegion": 95,
+   "rainCoast": null,
+   "coasts": {
+    "ref-north": 3.3,
+    "ref-west": 3.5,
+    "ref-south": 0.9
+   }
+  },
+  "couple": {
+   "date": "2026-12-01",
+   "profile": "couple",
+   "generatedAt": "2026-11-30T15:42:52.733Z",
+   "picks": [
+    {
+     "spotId": "archaeological-museum",
+     "verdict": "go",
+     "score": 100,
+     "window": {
+      "start": 9,
+      "end": 11
+     }
+    },
+    {
+     "spotId": "sfakia-ferry",
+     "verdict": "caution",
+     "score": 69,
+     "window": {
+      "start": 10,
+      "end": 16
+     }
+    },
+    {
+     "spotId": "chrysoskalitissa",
+     "verdict": "caution",
+     "score": 66,
+     "window": {
+      "start": 16,
+      "end": 17
+     }
+    }
+   ],
+   "avoid": [
+    "falasarna",
+    "balos",
+    "agia-marina",
+    "stavros"
+   ],
+   "wind": {
+    "bf": 6,
+    "dir": 32,
+    "gust": 82
+   },
+   "rainProbMax": 88,
+   "rainProbMaxRegion": 95,
+   "rainCoast": null,
+   "coasts": {
+    "ref-north": 3.3,
+    "ref-west": 3.5,
+    "ref-south": 0.9
+   }
+  },
+  "solo": {
+   "date": "2026-12-01",
+   "profile": "solo",
+   "generatedAt": "2026-11-30T15:42:52.733Z",
+   "picks": [
+    {
+     "spotId": "archaeological-museum",
+     "verdict": "go",
+     "score": 100,
+     "window": {
+      "start": 9,
+      "end": 11
+     }
+    },
+    {
+     "spotId": "sfakia-ferry",
+     "verdict": "caution",
+     "score": 69,
+     "window": {
+      "start": 10,
+      "end": 16
+     }
+    },
+    {
+     "spotId": "chrysoskalitissa",
+     "verdict": "caution",
+     "score": 66,
+     "window": {
+      "start": 16,
+      "end": 17
+     }
+    }
+   ],
+   "avoid": [
+    "falasarna",
+    "balos",
+    "agia-marina",
+    "stavros"
+   ],
+   "wind": {
+    "bf": 6,
+    "dir": 32,
+    "gust": 82
+   },
+   "rainProbMax": 88,
+   "rainProbMaxRegion": 95,
+   "rainCoast": null,
+   "coasts": {
+    "ref-north": 3.3,
+    "ref-west": 3.5,
+    "ref-south": 0.9
+   }
+  },
+  "active": {
+   "date": "2026-12-01",
+   "profile": "active",
+   "generatedAt": "2026-11-30T15:42:52.733Z",
+   "picks": [
+    {
+     "spotId": "archaeological-museum",
+     "verdict": "go",
+     "score": 100,
+     "window": {
+      "start": 9,
+      "end": 11
+     }
+    },
+    {
+     "spotId": "sfakia-ferry",
+     "verdict": "caution",
+     "score": 69,
+     "window": {
+      "start": 10,
+      "end": 16
+     }
+    },
+    {
+     "spotId": "chrysoskalitissa",
+     "verdict": "caution",
+     "score": 66,
+     "window": {
+      "start": 16,
+      "end": 17
+     }
+    }
+   ],
+   "avoid": [
+    "falasarna",
+    "balos",
+    "agia-marina",
+    "stavros"
+   ],
+   "wind": {
+    "bf": 6,
+    "dir": 32,
+    "gust": 82
+   },
+   "rainProbMax": 88,
+   "rainProbMaxRegion": 95,
+   "rainCoast": null,
+   "coasts": {
+    "ref-north": 3.3,
+    "ref-west": 3.5,
+    "ref-south": 0.9
+   }
+  },
+  "senior": {
+   "date": "2026-12-01",
+   "profile": "senior",
+   "generatedAt": "2026-11-30T15:42:52.733Z",
+   "picks": [
+    {
+     "spotId": "archaeological-museum",
+     "verdict": "go",
+     "score": 100,
+     "window": {
+      "start": 9,
+      "end": 11
+     }
+    },
+    {
+     "spotId": "agia-triada",
+     "verdict": "caution",
+     "score": 61,
+     "window": {
+      "start": 10,
+      "end": 11
+     }
+    },
+    {
+     "spotId": "sfakia-ferry",
+     "verdict": "caution",
+     "score": 69,
+     "window": {
+      "start": 10,
+      "end": 16
+     }
+    }
+   ],
+   "avoid": [
+    "falasarna",
+    "agia-marina",
+    "stavros",
+    "elafonisi"
+   ],
+   "wind": {
+    "bf": 6,
+    "dir": 32,
+    "gust": 82
+   },
+   "rainProbMax": 88,
+   "rainProbMaxRegion": 95,
+   "rainCoast": null,
+   "coasts": {
+    "ref-north": 3.3,
+    "ref-west": 3.5,
+    "ref-south": 0.9
+   }
+  },
+  "nocar": {
+   "date": "2026-12-01",
+   "profile": "nocar",
+   "generatedAt": "2026-11-30T15:42:52.733Z",
+   "picks": [
+    {
+     "spotId": "archaeological-museum",
+     "verdict": "go",
+     "score": 100,
+     "window": {
+      "start": 9,
+      "end": 11
+     }
+    },
+    {
+     "spotId": "sfakia-ferry",
+     "verdict": "caution",
+     "score": 69,
+     "window": {
+      "start": 10,
+      "end": 16
+     }
+    }
+   ],
+   "avoid": [
+    "agia-marina",
+    "stavros"
+   ],
+   "wind": {
+    "bf": 6,
+    "dir": 32,
+    "gust": 82
+   },
+   "rainProbMax": 88,
+   "rainProbMaxRegion": 95,
+   "rainCoast": null,
+   "coasts": {
+    "ref-north": 3.3,
+    "ref-west": 3.5,
+    "ref-south": 0.9
+   }
+  },
+  "winter": {
+   "date": "2026-12-01",
+   "profile": "winter",
+   "generatedAt": "2026-11-30T15:42:52.733Z",
+   "picks": [
+    {
+     "spotId": "archaeological-museum",
+     "verdict": "go",
+     "score": 100,
+     "window": {
+      "start": 9,
+      "end": 11
+     }
+    },
+    {
+     "spotId": "loutro",
+     "verdict": "go",
+     "score": 82,
+     "window": {
+      "start": 10,
+      "end": 14
+     }
+    },
+    {
+     "spotId": "polyrinia",
+     "verdict": "caution",
+     "score": 60,
+     "window": {
+      "start": 15,
+      "end": 17
+     }
+    }
+   ],
+   "avoid": [
+    "falasarna",
+    "balos",
+    "agia-marina",
+    "stavros"
+   ],
+   "wind": {
+    "bf": 6,
+    "dir": 32,
+    "gust": 82
+   },
+   "rainProbMax": 88,
+   "rainProbMaxRegion": 95,
+   "rainCoast": null,
+   "coasts": {
+    "ref-north": 3.3,
+    "ref-west": 3.5,
+    "ref-south": 0.9
+   }
+  }
+ },
+ "messages": {
+  "family": {
+   "el": "Καλησπέρα από το Alkyoni Suites!\nΑύριο, Τρίτη 1 Δεκεμβρίου:\n12°, δυνατός αέρας ΒΑ στη δυτική ακτή από τις 6:00, αλλού πιο ήρεμα, θάλασσα βόρεια κύμα, δυτική κύμα, νότια κυματάκι.\nΔυνατός ΒΑ άνεμος: η δυτική ακτή έχει κύμα, προτιμήστε προστατευμένες παραλίες. Πιθανή βροχή (95%): κρατήστε εναλλακτική σε πόλη ή μουσείο.\n\nΟι προτάσεις μας για εσάς (Οικογένεια με παιδιά):\n1. Αρχαιολογικό Μουσείο Χανίων · 09:00–11:00\n   ✓ Καλή επιλογή όσο έξω βρέχει ή καίει\n   ! Τα μοντέλα καιρού διαφωνούν για εδώ· ρίξτε μια ματιά ξανά το πρωί\n2. Μονή Αγίας Τριάδας Τζαγκαρόλων · 10:00–11:00\n   ✓ Υπάρχει σκιά\n   ! Κρύο (αίσθηση 6°C)\n3. Αρχαία Πολυρρήνια · 15:00–17:00\n   ! Κρύο (αίσθηση 3°C)\n\nΚαλύτερα όχι αύριο: Φαλάσαρνα (έχει κύμα, προσοχή στο μπάνιο), Μπάλος (λιμνοθάλασσα) (έχει κύμα, προσοχή στο μπάνιο), Αγία Μαρίνα (έχει κύμα, προσοχή στο μπάνιο).\nΠάρτε μαζί: αδιάβροχο.\n\nΌλες οι προτάσεις, χάρτες και οδηγίες: https://firmusagency.github.io/weather-mood/guest.html\nΚαλό βράδυ! Αν αλλάξει ο καιρός, θα σας ενημερώσουμε το πρωί.",
+   "en": "Good evening from Alkyoni Suites!\nTomorrow, Tuesday 1 December:\n12°, strong wind from the NE on the west coast from 6:00, calmer elsewhere, sea north rough, west rough, south small waves.\nStrong NE wind: the west coast is rough, prefer sheltered beaches. Rain likely (95%): keep a town or museum plan as backup.\n\nOur picks for you (Family with kids):\n1. Archaeological Museum of Chania · 09:00–11:00\n   ✓ A good choice while it is wet or hot outside\n   ! The weather models disagree here; check again in the morning\n2. Agia Triada Monastery · 10:00–11:00\n   ✓ Shade available\n   ! Chilly (feels like 6°C)\n3. Ancient Polyrinia · 15:00–17:00\n   ! Chilly (feels like 3°C)\n\nBetter not tomorrow: Falasarna (some waves, swim with care), Balos Lagoon (some waves, swim with care), Agia Marina (some waves, swim with care).\nBring: a rain jacket.\n\nAll picks, maps and directions: https://firmusagency.github.io/weather-mood/guest.html\nHave a good evening! If the weather changes, we will let you know in the morning.",
+   "de": "Guten Abend von Alkyoni Suites!\nMorgen, Dienstag, 1. Dezember:\n12°, starker Wind aus NO an der Westküste ab 6:00, sonst ruhiger, Meer Nord rau, West rau, Süd kleine Wellen.\nStarker NO-Wind: die West-Küste ist rau, lieber geschützte Strände. Regen wahrscheinlich (95%): Stadt oder Museum als Alternative einplanen.\n\nUnsere Tipps für Sie (Familie mit Kindern):\n1. Archaeological Museum of Chania · 09:00–11:00\n   ✓ Gute Wahl, wenn es draußen nass oder heiß ist\n   ! Die Wettermodelle sind sich hier uneinig; morgen früh noch einmal nachsehen\n2. Agia Triada Monastery · 10:00–11:00\n   ✓ Schatten vorhanden\n   ! Kühl (gefühlt 6°C)\n3. Ancient Polyrinia · 15:00–17:00\n   ! Kühl (gefühlt 3°C)\n\nMorgen besser nicht: Falasarna (etwas wellengang, vorsichtig baden), Balos Lagoon (etwas wellengang, vorsichtig baden), Agia Marina (etwas wellengang, vorsichtig baden).\nMitnehmen: eine regenjacke.\n\nAlle Tipps, Karten und Wegbeschreibungen: https://firmusagency.github.io/weather-mood/guest.html\nSchönen Abend! Falls sich das Wetter ändert, melden wir uns morgen früh.",
+   "fr": "Bonsoir de la part de Alkyoni Suites !\nDemain, mardi 1 décembre :\n12°, vent fort de NE sur la côte ouest à partir de 6:00, plus calme ailleurs, mer nord agitée, ouest agitée, sud petites vagues.\nVent NE fort : la côte ouest est agitée, préférez les plages abritées. Pluie probable (95%) : prévoyez la ville ou un musée en plan B.\n\nNos conseils pour vous (Famille avec enfants) :\n1. Archaeological Museum of Chania · 09:00–11:00\n   ✓ Un bon choix quand il pleut ou fait très chaud\n   ! Les modèles météo divergent ici ; revérifiez demain matin\n2. Agia Triada Monastery · 10:00–11:00\n   ✓ De l'ombre sur place\n   ! Frais (ressenti 6°C)\n3. Ancient Polyrinia · 15:00–17:00\n   ! Frais (ressenti 3°C)\n\nÀ éviter demain : Falasarna (quelques vagues, baignade prudente), Balos Lagoon (quelques vagues, baignade prudente), Agia Marina (quelques vagues, baignade prudente).\nÀ emporter : un imperméable.\n\nTous les conseils, cartes et itinéraires : https://firmusagency.github.io/weather-mood/guest.html\nBonne soirée ! Si la météo change, nous vous préviendrons demain matin."
+  },
+  "couple": {
+   "el": "Καλησπέρα από το Alkyoni Suites!\nΑύριο, Τρίτη 1 Δεκεμβρίου:\n12°, δυνατός αέρας ΒΑ στη δυτική ακτή από τις 6:00, αλλού πιο ήρεμα, θάλασσα βόρεια κύμα, δυτική κύμα, νότια κυματάκι.\nΔυνατός ΒΑ άνεμος: η δυτική ακτή έχει κύμα, προτιμήστε προστατευμένες παραλίες. Πιθανή βροχή (95%): κρατήστε εναλλακτική σε πόλη ή μουσείο.\n\nΟι προτάσεις μας για εσάς (Ζευγάρι):\n1. Αρχαιολογικό Μουσείο Χανίων · 09:00–11:00\n   ✓ Καλή επιλογή όσο έξω βρέχει ή καίει\n   ! Τα μοντέλα καιρού διαφωνούν για εδώ· ρίξτε μια ματιά ξανά το πρωί\n2. Πλοίο νότιας ακτής (Χώρα Σφακίων–Λουτρό–Αγ. Ρουμέλη) · 10:00–16:00\n   ✓ Εντυπωσιακό τοπίο\n   ! Πιθανή βροχή (60%): έχετε εναλλακτική για τη θάλασσα\n3. Μονή Χρυσοσκαλίτισσας · 16:00–17:00\n   ✓ Υπέροχο ηλιοβασίλεμα\n   ! Κρύο (αίσθηση 5°C)\n\nΚαλύτερα όχι αύριο: Φαλάσαρνα (έχει κύμα, προσοχή στο μπάνιο), Μπάλος (λιμνοθάλασσα) (έχει κύμα, προσοχή στο μπάνιο), Αγία Μαρίνα (έχει κύμα, προσοχή στο μπάνιο).\nΠάρτε μαζί: αδιάβροχο.\n\nΌλες οι προτάσεις, χάρτες και οδηγίες: https://firmusagency.github.io/weather-mood/guest.html\nΚαλό βράδυ! Αν αλλάξει ο καιρός, θα σας ενημερώσουμε το πρωί.",
+   "en": "Good evening from Alkyoni Suites!\nTomorrow, Tuesday 1 December:\n12°, strong wind from the NE on the west coast from 6:00, calmer elsewhere, sea north rough, west rough, south small waves.\nStrong NE wind: the west coast is rough, prefer sheltered beaches. Rain likely (95%): keep a town or museum plan as backup.\n\nOur picks for you (Couple):\n1. Archaeological Museum of Chania · 09:00–11:00\n   ✓ A good choice while it is wet or hot outside\n   ! The weather models disagree here; check again in the morning\n2. South coast ferry (Chora Sfakion–Loutro–Agia Roumeli) · 10:00–16:00\n   ✓ Stunning scenery\n   ! Rain likely (60%): keep a backup plan for the sea\n3. Chrysoskalitissa Monastery · 16:00–17:00\n   ✓ Beautiful sunset\n   ! Chilly (feels like 5°C)\n\nBetter not tomorrow: Falasarna (some waves, swim with care), Balos Lagoon (some waves, swim with care), Agia Marina (some waves, swim with care).\nBring: a rain jacket.\n\nAll picks, maps and directions: https://firmusagency.github.io/weather-mood/guest.html\nHave a good evening! If the weather changes, we will let you know in the morning.",
+   "de": "Guten Abend von Alkyoni Suites!\nMorgen, Dienstag, 1. Dezember:\n12°, starker Wind aus NO an der Westküste ab 6:00, sonst ruhiger, Meer Nord rau, West rau, Süd kleine Wellen.\nStarker NO-Wind: die West-Küste ist rau, lieber geschützte Strände. Regen wahrscheinlich (95%): Stadt oder Museum als Alternative einplanen.\n\nUnsere Tipps für Sie (Paar):\n1. Archaeological Museum of Chania · 09:00–11:00\n   ✓ Gute Wahl, wenn es draußen nass oder heiß ist\n   ! Die Wettermodelle sind sich hier uneinig; morgen früh noch einmal nachsehen\n2. South coast ferry (Chora Sfakion–Loutro–Agia Roumeli) · 10:00–16:00\n   ✓ Atemberaubende Landschaft\n   ! Regen wahrscheinlich (60%): Plan B fürs Meer bereithalten\n3. Chrysoskalitissa Monastery · 16:00–17:00\n   ✓ Schöner Sonnenuntergang\n   ! Kühl (gefühlt 5°C)\n\nMorgen besser nicht: Falasarna (etwas wellengang, vorsichtig baden), Balos Lagoon (etwas wellengang, vorsichtig baden), Agia Marina (etwas wellengang, vorsichtig baden).\nMitnehmen: eine regenjacke.\n\nAlle Tipps, Karten und Wegbeschreibungen: https://firmusagency.github.io/weather-mood/guest.html\nSchönen Abend! Falls sich das Wetter ändert, melden wir uns morgen früh.",
+   "fr": "Bonsoir de la part de Alkyoni Suites !\nDemain, mardi 1 décembre :\n12°, vent fort de NE sur la côte ouest à partir de 6:00, plus calme ailleurs, mer nord agitée, ouest agitée, sud petites vagues.\nVent NE fort : la côte ouest est agitée, préférez les plages abritées. Pluie probable (95%) : prévoyez la ville ou un musée en plan B.\n\nNos conseils pour vous (Couple) :\n1. Archaeological Museum of Chania · 09:00–11:00\n   ✓ Un bon choix quand il pleut ou fait très chaud\n   ! Les modèles météo divergent ici ; revérifiez demain matin\n2. South coast ferry (Chora Sfakion–Loutro–Agia Roumeli) · 10:00–16:00\n   ✓ Paysage spectaculaire\n   ! Pluie probable (60 %) : prévoyez une alternative à la mer\n3. Chrysoskalitissa Monastery · 16:00–17:00\n   ✓ Superbe coucher de soleil\n   ! Frais (ressenti 5°C)\n\nÀ éviter demain : Falasarna (quelques vagues, baignade prudente), Balos Lagoon (quelques vagues, baignade prudente), Agia Marina (quelques vagues, baignade prudente).\nÀ emporter : un imperméable.\n\nTous les conseils, cartes et itinéraires : https://firmusagency.github.io/weather-mood/guest.html\nBonne soirée ! Si la météo change, nous vous préviendrons demain matin."
+  },
+  "solo": {
+   "el": "Καλησπέρα από το Alkyoni Suites!\nΑύριο, Τρίτη 1 Δεκεμβρίου:\n12°, δυνατός αέρας ΒΑ στη δυτική ακτή από τις 6:00, αλλού πιο ήρεμα, θάλασσα βόρεια κύμα, δυτική κύμα, νότια κυματάκι.\nΔυνατός ΒΑ άνεμος: η δυτική ακτή έχει κύμα, προτιμήστε προστατευμένες παραλίες. Πιθανή βροχή (95%): κρατήστε εναλλακτική σε πόλη ή μουσείο.\n\nΟι προτάσεις μας για εσάς (Μόνος/η):\n1. Αρχαιολογικό Μουσείο Χανίων · 09:00–11:00\n   ✓ Καλή επιλογή όσο έξω βρέχει ή καίει\n   ! Τα μοντέλα καιρού διαφωνούν για εδώ· ρίξτε μια ματιά ξανά το πρωί\n2. Πλοίο νότιας ακτής (Χώρα Σφακίων–Λουτρό–Αγ. Ρουμέλη) · 10:00–16:00\n   ✓ Εντυπωσιακό τοπίο\n   ! Πιθανή βροχή (60%): έχετε εναλλακτική για τη θάλασσα\n3. Μονή Χρυσοσκαλίτισσας · 16:00–17:00\n   ✓ Εντυπωσιακό τοπίο\n   ! Κρύο (αίσθηση 5°C)\n\nΚαλύτερα όχι αύριο: Φαλάσαρνα (έχει κύμα, προσοχή στο μπάνιο), Μπάλος (λιμνοθάλασσα) (έχει κύμα, προσοχή στο μπάνιο), Αγία Μαρίνα (έχει κύμα, προσοχή στο μπάνιο).\nΠάρτε μαζί: αδιάβροχο.\n\nΌλες οι προτάσεις, χάρτες και οδηγίες: https://firmusagency.github.io/weather-mood/guest.html\nΚαλό βράδυ! Αν αλλάξει ο καιρός, θα σας ενημερώσουμε το πρωί.",
+   "en": "Good evening from Alkyoni Suites!\nTomorrow, Tuesday 1 December:\n12°, strong wind from the NE on the west coast from 6:00, calmer elsewhere, sea north rough, west rough, south small waves.\nStrong NE wind: the west coast is rough, prefer sheltered beaches. Rain likely (95%): keep a town or museum plan as backup.\n\nOur picks for you (Solo):\n1. Archaeological Museum of Chania · 09:00–11:00\n   ✓ A good choice while it is wet or hot outside\n   ! The weather models disagree here; check again in the morning\n2. South coast ferry (Chora Sfakion–Loutro–Agia Roumeli) · 10:00–16:00\n   ✓ Stunning scenery\n   ! Rain likely (60%): keep a backup plan for the sea\n3. Chrysoskalitissa Monastery · 16:00–17:00\n   ✓ Stunning scenery\n   ! Chilly (feels like 5°C)\n\nBetter not tomorrow: Falasarna (some waves, swim with care), Balos Lagoon (some waves, swim with care), Agia Marina (some waves, swim with care).\nBring: a rain jacket.\n\nAll picks, maps and directions: https://firmusagency.github.io/weather-mood/guest.html\nHave a good evening! If the weather changes, we will let you know in the morning.",
+   "de": "Guten Abend von Alkyoni Suites!\nMorgen, Dienstag, 1. Dezember:\n12°, starker Wind aus NO an der Westküste ab 6:00, sonst ruhiger, Meer Nord rau, West rau, Süd kleine Wellen.\nStarker NO-Wind: die West-Küste ist rau, lieber geschützte Strände. Regen wahrscheinlich (95%): Stadt oder Museum als Alternative einplanen.\n\nUnsere Tipps für Sie (Allein):\n1. Archaeological Museum of Chania · 09:00–11:00\n   ✓ Gute Wahl, wenn es draußen nass oder heiß ist\n   ! Die Wettermodelle sind sich hier uneinig; morgen früh noch einmal nachsehen\n2. South coast ferry (Chora Sfakion–Loutro–Agia Roumeli) · 10:00–16:00\n   ✓ Atemberaubende Landschaft\n   ! Regen wahrscheinlich (60%): Plan B fürs Meer bereithalten\n3. Chrysoskalitissa Monastery · 16:00–17:00\n   ✓ Atemberaubende Landschaft\n   ! Kühl (gefühlt 5°C)\n\nMorgen besser nicht: Falasarna (etwas wellengang, vorsichtig baden), Balos Lagoon (etwas wellengang, vorsichtig baden), Agia Marina (etwas wellengang, vorsichtig baden).\nMitnehmen: eine regenjacke.\n\nAlle Tipps, Karten und Wegbeschreibungen: https://firmusagency.github.io/weather-mood/guest.html\nSchönen Abend! Falls sich das Wetter ändert, melden wir uns morgen früh.",
+   "fr": "Bonsoir de la part de Alkyoni Suites !\nDemain, mardi 1 décembre :\n12°, vent fort de NE sur la côte ouest à partir de 6:00, plus calme ailleurs, mer nord agitée, ouest agitée, sud petites vagues.\nVent NE fort : la côte ouest est agitée, préférez les plages abritées. Pluie probable (95%) : prévoyez la ville ou un musée en plan B.\n\nNos conseils pour vous (En solo) :\n1. Archaeological Museum of Chania · 09:00–11:00\n   ✓ Un bon choix quand il pleut ou fait très chaud\n   ! Les modèles météo divergent ici ; revérifiez demain matin\n2. South coast ferry (Chora Sfakion–Loutro–Agia Roumeli) · 10:00–16:00\n   ✓ Paysage spectaculaire\n   ! Pluie probable (60 %) : prévoyez une alternative à la mer\n3. Chrysoskalitissa Monastery · 16:00–17:00\n   ✓ Paysage spectaculaire\n   ! Frais (ressenti 5°C)\n\nÀ éviter demain : Falasarna (quelques vagues, baignade prudente), Balos Lagoon (quelques vagues, baignade prudente), Agia Marina (quelques vagues, baignade prudente).\nÀ emporter : un imperméable.\n\nTous les conseils, cartes et itinéraires : https://firmusagency.github.io/weather-mood/guest.html\nBonne soirée ! Si la météo change, nous vous préviendrons demain matin."
+  },
+  "active": {
+   "el": "Καλησπέρα από το Alkyoni Suites!\nΑύριο, Τρίτη 1 Δεκεμβρίου:\n12°, δυνατός αέρας ΒΑ στη δυτική ακτή από τις 6:00, αλλού πιο ήρεμα, θάλασσα βόρεια κύμα, δυτική κύμα, νότια κυματάκι.\nΔυνατός ΒΑ άνεμος: η δυτική ακτή έχει κύμα, προτιμήστε προστατευμένες παραλίες. Πιθανή βροχή (95%): κρατήστε εναλλακτική σε πόλη ή μουσείο.\n\nΟι προτάσεις μας για εσάς (Περιπέτεια & πεζοπορία):\n1. Αρχαιολογικό Μουσείο Χανίων · 09:00–11:00\n   ✓ Καλή επιλογή όσο έξω βρέχει ή καίει\n   ! Τα μοντέλα καιρού διαφωνούν για εδώ· ρίξτε μια ματιά ξανά το πρωί\n2. Πλοίο νότιας ακτής (Χώρα Σφακίων–Λουτρό–Αγ. Ρουμέλη) · 10:00–16:00\n   ✓ Εντυπωσιακό τοπίο\n   ! Πιθανή βροχή (60%): έχετε εναλλακτική για τη θάλασσα\n3. Μονή Χρυσοσκαλίτισσας · 16:00–17:00\n   ✓ Εντυπωσιακό τοπίο\n   ! Κρύο (αίσθηση 5°C)\n\nΚαλύτερα όχι αύριο: Φαλάσαρνα (δροσερά για μπάνιο: για βόλτα στην άμμο και μια γρήγορη βουτιά), Μπάλος (λιμνοθάλασσα) (πιθανότητα βροχής 70%), Αγία Μαρίνα (έχει κύμα, προσοχή στο μπάνιο).\nΠάρτε μαζί: αδιάβροχο.\n\nΌλες οι προτάσεις, χάρτες και οδηγίες: https://firmusagency.github.io/weather-mood/guest.html\nΚαλό βράδυ! Αν αλλάξει ο καιρός, θα σας ενημερώσουμε το πρωί.",
+   "en": "Good evening from Alkyoni Suites!\nTomorrow, Tuesday 1 December:\n12°, strong wind from the NE on the west coast from 6:00, calmer elsewhere, sea north rough, west rough, south small waves.\nStrong NE wind: the west coast is rough, prefer sheltered beaches. Rain likely (95%): keep a town or museum plan as backup.\n\nOur picks for you (Adventure & hiking):\n1. Archaeological Museum of Chania · 09:00–11:00\n   ✓ A good choice while it is wet or hot outside\n   ! The weather models disagree here; check again in the morning\n2. South coast ferry (Chora Sfakion–Loutro–Agia Roumeli) · 10:00–16:00\n   ✓ Stunning scenery\n   ! Rain likely (60%): keep a backup plan for the sea\n3. Chrysoskalitissa Monastery · 16:00–17:00\n   ✓ Stunning scenery\n   ! Chilly (feels like 5°C)\n\nBetter not tomorrow: Falasarna (cool for swimming: good for a walk on the sand and a quick dip), Balos Lagoon (70% chance of rain), Agia Marina (some waves, swim with care).\nBring: a rain jacket.\n\nAll picks, maps and directions: https://firmusagency.github.io/weather-mood/guest.html\nHave a good evening! If the weather changes, we will let you know in the morning.",
+   "de": "Guten Abend von Alkyoni Suites!\nMorgen, Dienstag, 1. Dezember:\n12°, starker Wind aus NO an der Westküste ab 6:00, sonst ruhiger, Meer Nord rau, West rau, Süd kleine Wellen.\nStarker NO-Wind: die West-Küste ist rau, lieber geschützte Strände. Regen wahrscheinlich (95%): Stadt oder Museum als Alternative einplanen.\n\nUnsere Tipps für Sie (Abenteuer & Wandern):\n1. Archaeological Museum of Chania · 09:00–11:00\n   ✓ Gute Wahl, wenn es draußen nass oder heiß ist\n   ! Die Wettermodelle sind sich hier uneinig; morgen früh noch einmal nachsehen\n2. South coast ferry (Chora Sfakion–Loutro–Agia Roumeli) · 10:00–16:00\n   ✓ Atemberaubende Landschaft\n   ! Regen wahrscheinlich (60%): Plan B fürs Meer bereithalten\n3. Chrysoskalitissa Monastery · 16:00–17:00\n   ✓ Atemberaubende Landschaft\n   ! Kühl (gefühlt 5°C)\n\nMorgen besser nicht: Falasarna (kühl zum baden: gut für einen strandspaziergang und ein kurzes bad), Balos Lagoon (70% regenrisiko), Agia Marina (etwas wellengang, vorsichtig baden).\nMitnehmen: eine regenjacke.\n\nAlle Tipps, Karten und Wegbeschreibungen: https://firmusagency.github.io/weather-mood/guest.html\nSchönen Abend! Falls sich das Wetter ändert, melden wir uns morgen früh.",
+   "fr": "Bonsoir de la part de Alkyoni Suites !\nDemain, mardi 1 décembre :\n12°, vent fort de NE sur la côte ouest à partir de 6:00, plus calme ailleurs, mer nord agitée, ouest agitée, sud petites vagues.\nVent NE fort : la côte ouest est agitée, préférez les plages abritées. Pluie probable (95%) : prévoyez la ville ou un musée en plan B.\n\nNos conseils pour vous (Aventure & randonnée) :\n1. Archaeological Museum of Chania · 09:00–11:00\n   ✓ Un bon choix quand il pleut ou fait très chaud\n   ! Les modèles météo divergent ici ; revérifiez demain matin\n2. South coast ferry (Chora Sfakion–Loutro–Agia Roumeli) · 10:00–16:00\n   ✓ Paysage spectaculaire\n   ! Pluie probable (60 %) : prévoyez une alternative à la mer\n3. Chrysoskalitissa Monastery · 16:00–17:00\n   ✓ Paysage spectaculaire\n   ! Frais (ressenti 5°C)\n\nÀ éviter demain : Falasarna (frais pour la baignade : pour une promenade sur le sable et un bain rapide), Balos Lagoon (70% de risque de pluie), Agia Marina (quelques vagues, baignade prudente).\nÀ emporter : un imperméable.\n\nTous les conseils, cartes et itinéraires : https://firmusagency.github.io/weather-mood/guest.html\nBonne soirée ! Si la météo change, nous vous préviendrons demain matin."
+  },
+  "senior": {
+   "el": "Καλησπέρα από το Alkyoni Suites!\nΑύριο, Τρίτη 1 Δεκεμβρίου:\n12°, δυνατός αέρας ΒΑ στη δυτική ακτή από τις 6:00, αλλού πιο ήρεμα, θάλασσα βόρεια κύμα, δυτική κύμα, νότια κυματάκι.\nΔυνατός ΒΑ άνεμος: η δυτική ακτή έχει κύμα, προτιμήστε προστατευμένες παραλίες. Πιθανή βροχή (95%): κρατήστε εναλλακτική σε πόλη ή μουσείο.\n\nΟι προτάσεις μας για εσάς (Χαλαρό πρόγραμμα):\n1. Αρχαιολογικό Μουσείο Χανίων · 09:00–11:00\n   ✓ Καλή επιλογή όσο έξω βρέχει ή καίει\n   ! Τα μοντέλα καιρού διαφωνούν για εδώ· ρίξτε μια ματιά ξανά το πρωί\n2. Μονή Αγίας Τριάδας Τζαγκαρόλων · 10:00–11:00\n   ✓ Υπάρχει σκιά\n   ! Κρύο (αίσθηση 6°C)\n3. Πλοίο νότιας ακτής (Χώρα Σφακίων–Λουτρό–Αγ. Ρουμέλη) · 10:00–16:00\n   ! Πιθανή βροχή (60%): έχετε εναλλακτική για τη θάλασσα\n\nΚαλύτερα όχι αύριο: Φαλάσαρνα (έχει κύμα, προσοχή στο μπάνιο), Αγία Μαρίνα (έχει κύμα, προσοχή στο μπάνιο), Σταυρός (έχει κύμα, προσοχή στο μπάνιο).\nΠάρτε μαζί: αδιάβροχο.\n\nΌλες οι προτάσεις, χάρτες και οδηγίες: https://firmusagency.github.io/weather-mood/guest.html\nΚαλό βράδυ! Αν αλλάξει ο καιρός, θα σας ενημερώσουμε το πρωί.",
+   "en": "Good evening from Alkyoni Suites!\nTomorrow, Tuesday 1 December:\n12°, strong wind from the NE on the west coast from 6:00, calmer elsewhere, sea north rough, west rough, south small waves.\nStrong NE wind: the west coast is rough, prefer sheltered beaches. Rain likely (95%): keep a town or museum plan as backup.\n\nOur picks for you (Easy-going pace):\n1. Archaeological Museum of Chania · 09:00–11:00\n   ✓ A good choice while it is wet or hot outside\n   ! The weather models disagree here; check again in the morning\n2. Agia Triada Monastery · 10:00–11:00\n   ✓ Shade available\n   ! Chilly (feels like 6°C)\n3. South coast ferry (Chora Sfakion–Loutro–Agia Roumeli) · 10:00–16:00\n   ! Rain likely (60%): keep a backup plan for the sea\n\nBetter not tomorrow: Falasarna (some waves, swim with care), Agia Marina (some waves, swim with care), Stavros (some waves, swim with care).\nBring: a rain jacket.\n\nAll picks, maps and directions: https://firmusagency.github.io/weather-mood/guest.html\nHave a good evening! If the weather changes, we will let you know in the morning.",
+   "de": "Guten Abend von Alkyoni Suites!\nMorgen, Dienstag, 1. Dezember:\n12°, starker Wind aus NO an der Westküste ab 6:00, sonst ruhiger, Meer Nord rau, West rau, Süd kleine Wellen.\nStarker NO-Wind: die West-Küste ist rau, lieber geschützte Strände. Regen wahrscheinlich (95%): Stadt oder Museum als Alternative einplanen.\n\nUnsere Tipps für Sie (Gemütliches Tempo):\n1. Archaeological Museum of Chania · 09:00–11:00\n   ✓ Gute Wahl, wenn es draußen nass oder heiß ist\n   ! Die Wettermodelle sind sich hier uneinig; morgen früh noch einmal nachsehen\n2. Agia Triada Monastery · 10:00–11:00\n   ✓ Schatten vorhanden\n   ! Kühl (gefühlt 6°C)\n3. South coast ferry (Chora Sfakion–Loutro–Agia Roumeli) · 10:00–16:00\n   ! Regen wahrscheinlich (60%): Plan B fürs Meer bereithalten\n\nMorgen besser nicht: Falasarna (etwas wellengang, vorsichtig baden), Agia Marina (etwas wellengang, vorsichtig baden), Stavros (etwas wellengang, vorsichtig baden).\nMitnehmen: eine regenjacke.\n\nAlle Tipps, Karten und Wegbeschreibungen: https://firmusagency.github.io/weather-mood/guest.html\nSchönen Abend! Falls sich das Wetter ändert, melden wir uns morgen früh.",
+   "fr": "Bonsoir de la part de Alkyoni Suites !\nDemain, mardi 1 décembre :\n12°, vent fort de NE sur la côte ouest à partir de 6:00, plus calme ailleurs, mer nord agitée, ouest agitée, sud petites vagues.\nVent NE fort : la côte ouest est agitée, préférez les plages abritées. Pluie probable (95%) : prévoyez la ville ou un musée en plan B.\n\nNos conseils pour vous (Rythme tranquille) :\n1. Archaeological Museum of Chania · 09:00–11:00\n   ✓ Un bon choix quand il pleut ou fait très chaud\n   ! Les modèles météo divergent ici ; revérifiez demain matin\n2. Agia Triada Monastery · 10:00–11:00\n   ✓ De l'ombre sur place\n   ! Frais (ressenti 6°C)\n3. South coast ferry (Chora Sfakion–Loutro–Agia Roumeli) · 10:00–16:00\n   ! Pluie probable (60 %) : prévoyez une alternative à la mer\n\nÀ éviter demain : Falasarna (quelques vagues, baignade prudente), Agia Marina (quelques vagues, baignade prudente), Stavros (quelques vagues, baignade prudente).\nÀ emporter : un imperméable.\n\nTous les conseils, cartes et itinéraires : https://firmusagency.github.io/weather-mood/guest.html\nBonne soirée ! Si la météo change, nous vous préviendrons demain matin."
+  },
+  "nocar": {
+   "el": "Καλησπέρα από το Alkyoni Suites!\nΑύριο, Τρίτη 1 Δεκεμβρίου:\n12°, δυνατός αέρας ΒΑ στη δυτική ακτή από τις 6:00, αλλού πιο ήρεμα, θάλασσα βόρεια κύμα, δυτική κύμα, νότια κυματάκι.\nΔυνατός ΒΑ άνεμος: η δυτική ακτή έχει κύμα, προτιμήστε προστατευμένες παραλίες. Πιθανή βροχή (95%): κρατήστε εναλλακτική σε πόλη ή μουσείο.\n\nΟι προτάσεις μας για εσάς (Χωρίς αυτοκίνητο):\n1. Αρχαιολογικό Μουσείο Χανίων · 09:00–11:00\n   ✓ Καλή επιλογή όσο έξω βρέχει ή καίει\n   ! Τα μοντέλα καιρού διαφωνούν για εδώ· ρίξτε μια ματιά ξανά το πρωί\n2. Πλοίο νότιας ακτής (Χώρα Σφακίων–Λουτρό–Αγ. Ρουμέλη) · 10:00–16:00\n   ✓ Φτάνει λεωφορείο\n   ! Πιθανή βροχή (60%): έχετε εναλλακτική για τη θάλασσα\n\nΚαλύτερα όχι αύριο: Αγία Μαρίνα (έχει κύμα, προσοχή στο μπάνιο), Σταυρός (έχει κύμα, προσοχή στο μπάνιο).\nΠάρτε μαζί: αδιάβροχο.\n\nΌλες οι προτάσεις, χάρτες και οδηγίες: https://firmusagency.github.io/weather-mood/guest.html\nΚαλό βράδυ! Αν αλλάξει ο καιρός, θα σας ενημερώσουμε το πρωί.",
+   "en": "Good evening from Alkyoni Suites!\nTomorrow, Tuesday 1 December:\n12°, strong wind from the NE on the west coast from 6:00, calmer elsewhere, sea north rough, west rough, south small waves.\nStrong NE wind: the west coast is rough, prefer sheltered beaches. Rain likely (95%): keep a town or museum plan as backup.\n\nOur picks for you (No car):\n1. Archaeological Museum of Chania · 09:00–11:00\n   ✓ A good choice while it is wet or hot outside\n   ! The weather models disagree here; check again in the morning\n2. South coast ferry (Chora Sfakion–Loutro–Agia Roumeli) · 10:00–16:00\n   ✓ Reachable by bus\n   ! Rain likely (60%): keep a backup plan for the sea\n\nBetter not tomorrow: Agia Marina (some waves, swim with care), Stavros (some waves, swim with care).\nBring: a rain jacket.\n\nAll picks, maps and directions: https://firmusagency.github.io/weather-mood/guest.html\nHave a good evening! If the weather changes, we will let you know in the morning.",
+   "de": "Guten Abend von Alkyoni Suites!\nMorgen, Dienstag, 1. Dezember:\n12°, starker Wind aus NO an der Westküste ab 6:00, sonst ruhiger, Meer Nord rau, West rau, Süd kleine Wellen.\nStarker NO-Wind: die West-Küste ist rau, lieber geschützte Strände. Regen wahrscheinlich (95%): Stadt oder Museum als Alternative einplanen.\n\nUnsere Tipps für Sie (Ohne Auto):\n1. Archaeological Museum of Chania · 09:00–11:00\n   ✓ Gute Wahl, wenn es draußen nass oder heiß ist\n   ! Die Wettermodelle sind sich hier uneinig; morgen früh noch einmal nachsehen\n2. South coast ferry (Chora Sfakion–Loutro–Agia Roumeli) · 10:00–16:00\n   ✓ Mit dem Bus erreichbar\n   ! Regen wahrscheinlich (60%): Plan B fürs Meer bereithalten\n\nMorgen besser nicht: Agia Marina (etwas wellengang, vorsichtig baden), Stavros (etwas wellengang, vorsichtig baden).\nMitnehmen: eine regenjacke.\n\nAlle Tipps, Karten und Wegbeschreibungen: https://firmusagency.github.io/weather-mood/guest.html\nSchönen Abend! Falls sich das Wetter ändert, melden wir uns morgen früh.",
+   "fr": "Bonsoir de la part de Alkyoni Suites !\nDemain, mardi 1 décembre :\n12°, vent fort de NE sur la côte ouest à partir de 6:00, plus calme ailleurs, mer nord agitée, ouest agitée, sud petites vagues.\nVent NE fort : la côte ouest est agitée, préférez les plages abritées. Pluie probable (95%) : prévoyez la ville ou un musée en plan B.\n\nNos conseils pour vous (Sans voiture) :\n1. Archaeological Museum of Chania · 09:00–11:00\n   ✓ Un bon choix quand il pleut ou fait très chaud\n   ! Les modèles météo divergent ici ; revérifiez demain matin\n2. South coast ferry (Chora Sfakion–Loutro–Agia Roumeli) · 10:00–16:00\n   ✓ Accessible en bus\n   ! Pluie probable (60 %) : prévoyez une alternative à la mer\n\nÀ éviter demain : Agia Marina (quelques vagues, baignade prudente), Stavros (quelques vagues, baignade prudente).\nÀ emporter : un imperméable.\n\nTous les conseils, cartes et itinéraires : https://firmusagency.github.io/weather-mood/guest.html\nBonne soirée ! Si la météo change, nous vous préviendrons demain matin."
+  },
+  "winter": {
+   "el": "Καλησπέρα από το Alkyoni Suites!\nΑύριο, Τρίτη 1 Δεκεμβρίου:\n12°, δυνατός αέρας ΒΑ στη δυτική ακτή από τις 6:00, αλλού πιο ήρεμα, θάλασσα βόρεια κύμα, δυτική κύμα, νότια κυματάκι.\nΔυνατός ΒΑ άνεμος: η δυτική ακτή έχει κύμα, προτιμήστε προστατευμένες παραλίες. Πιθανή βροχή (95%): κρατήστε εναλλακτική σε πόλη ή μουσείο.\n\nΟι προτάσεις μας για εσάς (Χειμερινός κολυμβητής):\n1. Αρχαιολογικό Μουσείο Χανίων · 09:00–11:00\n   ✓ Καλή επιλογή όσο έξω βρέχει ή καίει\n   ! Τα μοντέλα καιρού διαφωνούν για εδώ· ρίξτε μια ματιά ξανά το πρωί\n2. Λουτρό · 10:00–14:00\n   ✓ Ήρεμη θάλασσα, ιδανική για μπάνιο\n   ! Δυνατές ριπές από τα βουνά\n3. Αρχαία Πολυρρήνια · 15:00–17:00\n   ✓ Εντυπωσιακό τοπίο\n   ! Κρύο (αίσθηση 3°C)\n\nΚαλύτερα όχι αύριο: Φαλάσαρνα (έχει κύμα, προσοχή στο μπάνιο), Μπάλος (λιμνοθάλασσα) (έχει κύμα, προσοχή στο μπάνιο), Αγία Μαρίνα (έχει κύμα, προσοχή στο μπάνιο).\nΠάρτε μαζί: αδιάβροχο.\n\nΌλες οι προτάσεις, χάρτες και οδηγίες: https://firmusagency.github.io/weather-mood/guest.html\nΚαλό βράδυ! Αν αλλάξει ο καιρός, θα σας ενημερώσουμε το πρωί.",
+   "en": "Good evening from Alkyoni Suites!\nTomorrow, Tuesday 1 December:\n12°, strong wind from the NE on the west coast from 6:00, calmer elsewhere, sea north rough, west rough, south small waves.\nStrong NE wind: the west coast is rough, prefer sheltered beaches. Rain likely (95%): keep a town or museum plan as backup.\n\nOur picks for you (Winter swimmer):\n1. Archaeological Museum of Chania · 09:00–11:00\n   ✓ A good choice while it is wet or hot outside\n   ! The weather models disagree here; check again in the morning\n2. Loutro · 10:00–14:00\n   ✓ Calm sea, ideal for swimming\n   ! Strong gusts coming down the mountains\n3. Ancient Polyrinia · 15:00–17:00\n   ✓ Stunning scenery\n   ! Chilly (feels like 3°C)\n\nBetter not tomorrow: Falasarna (some waves, swim with care), Balos Lagoon (some waves, swim with care), Agia Marina (some waves, swim with care).\nBring: a rain jacket.\n\nAll picks, maps and directions: https://firmusagency.github.io/weather-mood/guest.html\nHave a good evening! If the weather changes, we will let you know in the morning.",
+   "de": "Guten Abend von Alkyoni Suites!\nMorgen, Dienstag, 1. Dezember:\n12°, starker Wind aus NO an der Westküste ab 6:00, sonst ruhiger, Meer Nord rau, West rau, Süd kleine Wellen.\nStarker NO-Wind: die West-Küste ist rau, lieber geschützte Strände. Regen wahrscheinlich (95%): Stadt oder Museum als Alternative einplanen.\n\nUnsere Tipps für Sie (Winterschwimmer):\n1. Archaeological Museum of Chania · 09:00–11:00\n   ✓ Gute Wahl, wenn es draußen nass oder heiß ist\n   ! Die Wettermodelle sind sich hier uneinig; morgen früh noch einmal nachsehen\n2. Loutro · 10:00–14:00\n   ✓ Ruhiges Meer, ideal zum Baden\n   ! Starke Fallböen von den Bergen\n3. Ancient Polyrinia · 15:00–17:00\n   ✓ Atemberaubende Landschaft\n   ! Kühl (gefühlt 3°C)\n\nMorgen besser nicht: Falasarna (etwas wellengang, vorsichtig baden), Balos Lagoon (etwas wellengang, vorsichtig baden), Agia Marina (etwas wellengang, vorsichtig baden).\nMitnehmen: eine regenjacke.\n\nAlle Tipps, Karten und Wegbeschreibungen: https://firmusagency.github.io/weather-mood/guest.html\nSchönen Abend! Falls sich das Wetter ändert, melden wir uns morgen früh.",
+   "fr": "Bonsoir de la part de Alkyoni Suites !\nDemain, mardi 1 décembre :\n12°, vent fort de NE sur la côte ouest à partir de 6:00, plus calme ailleurs, mer nord agitée, ouest agitée, sud petites vagues.\nVent NE fort : la côte ouest est agitée, préférez les plages abritées. Pluie probable (95%) : prévoyez la ville ou un musée en plan B.\n\nNos conseils pour vous (Nageur d’hiver) :\n1. Archaeological Museum of Chania · 09:00–11:00\n   ✓ Un bon choix quand il pleut ou fait très chaud\n   ! Les modèles météo divergent ici ; revérifiez demain matin\n2. Loutro · 10:00–14:00\n   ✓ Mer calme, idéale pour la baignade\n   ! Fortes rafales descendant des montagnes\n3. Ancient Polyrinia · 15:00–17:00\n   ✓ Paysage spectaculaire\n   ! Frais (ressenti 3°C)\n\nÀ éviter demain : Falasarna (quelques vagues, baignade prudente), Balos Lagoon (quelques vagues, baignade prudente), Agia Marina (quelques vagues, baignade prudente).\nÀ emporter : un imperméable.\n\nTous les conseils, cartes et itinéraires : https://firmusagency.github.io/weather-mood/guest.html\nBonne soirée ! Si la météo change, nous vous préviendrons demain matin."
+  }
+ }
+}
