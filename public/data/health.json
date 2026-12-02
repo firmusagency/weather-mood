@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-02T03:54:54.878Z",
+ "checkedAt": "2026-12-02T04:15:17.310Z",
  "ok": true,
  "errors": 0,
  "warnings": 0,
@@ -7,8 +7,8 @@
   {
    "id": "snapshot",
    "level": "ok",
-   "el": "Πρόγνωση 0.0 ωρών.",
-   "en": "Forecast 0.0 h old."
+   "el": "Πρόγνωση 0.3 ωρών.",
+   "en": "Forecast 0.3 h old."
   },
   {
    "id": "days",
