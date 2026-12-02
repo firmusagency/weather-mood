@@ -1,7 +1,7 @@
 {
  "date": "2026-12-03",
- "generatedAt": "2026-12-02T13:16:06.036Z",
- "basedOn": "2026-12-02T13:16:03.062Z",
+ "generatedAt": "2026-12-02T15:41:50.862Z",
+ "basedOn": "2026-12-02T15:41:48.478Z",
  "property": {
   "id": "demo-alkyoni",
   "name": "Alkyoni Suites"
@@ -10,7 +10,7 @@
   "family": {
    "date": "2026-12-03",
    "profile": "family",
-   "generatedAt": "2026-12-02T13:16:06.036Z",
+   "generatedAt": "2026-12-02T15:41:50.862Z",
    "picks": [
     {
      "spotId": "maritime-museum",
@@ -63,7 +63,7 @@
   "couple": {
    "date": "2026-12-03",
    "profile": "couple",
-   "generatedAt": "2026-12-02T13:16:06.036Z",
+   "generatedAt": "2026-12-02T15:41:50.862Z",
    "picks": [
     {
      "spotId": "archaeological-museum",
@@ -116,7 +116,7 @@
   "solo": {
    "date": "2026-12-03",
    "profile": "solo",
-   "generatedAt": "2026-12-02T13:16:06.036Z",
+   "generatedAt": "2026-12-02T15:41:50.862Z",
    "picks": [
     {
      "spotId": "archaeological-museum",
@@ -169,7 +169,7 @@
   "active": {
    "date": "2026-12-03",
    "profile": "active",
-   "generatedAt": "2026-12-02T13:16:06.036Z",
+   "generatedAt": "2026-12-02T15:41:50.862Z",
    "picks": [
     {
      "spotId": "archaeological-museum",
@@ -222,7 +222,7 @@
   "senior": {
    "date": "2026-12-03",
    "profile": "senior",
-   "generatedAt": "2026-12-02T13:16:06.036Z",
+   "generatedAt": "2026-12-02T15:41:50.862Z",
    "picks": [
     {
      "spotId": "archaeological-museum",
@@ -275,7 +275,7 @@
   "nocar": {
    "date": "2026-12-03",
    "profile": "nocar",
-   "generatedAt": "2026-12-02T13:16:06.036Z",
+   "generatedAt": "2026-12-02T15:41:50.862Z",
    "picks": [
     {
      "spotId": "archaeological-museum",
@@ -317,7 +317,7 @@
   "winter": {
    "date": "2026-12-03",
    "profile": "winter",
-   "generatedAt": "2026-12-02T13:16:06.036Z",
+   "generatedAt": "2026-12-02T15:41:50.862Z",
    "picks": [
     {
      "spotId": "archaeological-museum",
