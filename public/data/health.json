@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-03T06:30:17.591Z",
+ "checkedAt": "2026-12-03T15:42:19.134Z",
  "ok": true,
  "errors": 0,
  "warnings": 0,
@@ -7,8 +7,8 @@
   {
    "id": "snapshot",
    "level": "ok",
-   "el": "Πρόγνωση 2.6 ωρών.",
-   "en": "Forecast 2.6 h old."
+   "el": "Πρόγνωση 0.0 ωρών.",
+   "en": "Forecast 0.0 h old."
   },
   {
    "id": "days",
@@ -25,8 +25,8 @@
   {
    "id": "evening",
    "level": "ok",
-   "el": "Βραδινό μήνυμα για 2026-12-03.",
-   "en": "Evening message for 2026-12-03."
+   "el": "Βραδινό μήνυμα για 2026-12-04.",
+   "en": "Evening message for 2026-12-04."
   },
   {
    "id": "planB",
@@ -43,8 +43,8 @@
   {
    "id": "push",
    "level": "ok",
-   "el": "Ειδοποιήσεις: 1 στάλθηκαν (2026-12-03).",
-   "en": "Notifications: 1 sent (2026-12-03)."
+   "el": "Ειδοποιήσεις: 1 στάλθηκαν (2026-12-04).",
+   "en": "Notifications: 1 sent (2026-12-04)."
   },
   {
    "id": "closures",
