@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "checkedAt": "2026-12-04T03:41:04.455Z",
+ "checkedAt": "2026-12-04T03:52:14.255Z",
  "eveningGeneratedAt": "2026-12-03T15:42:15.156Z",
  "changed": false,
  "byProfile": {
@@ -66,7 +66,7 @@
     "after": {
      "date": "2026-12-04",
      "profile": "family",
-     "generatedAt": "2026-12-04T03:41:04.455Z",
+     "generatedAt": "2026-12-04T03:52:14.255Z",
      "picks": [
       {
        "spotId": "old-town",
@@ -181,7 +181,7 @@
     "after": {
      "date": "2026-12-04",
      "profile": "couple",
-     "generatedAt": "2026-12-04T03:41:04.455Z",
+     "generatedAt": "2026-12-04T03:52:14.255Z",
      "picks": [
       {
        "spotId": "gouverneto-katholiko",
@@ -296,7 +296,7 @@
     "after": {
      "date": "2026-12-04",
      "profile": "solo",
-     "generatedAt": "2026-12-04T03:41:04.455Z",
+     "generatedAt": "2026-12-04T03:52:14.255Z",
      "picks": [
       {
        "spotId": "gouverneto-katholiko",
@@ -411,7 +411,7 @@
     "after": {
      "date": "2026-12-04",
      "profile": "active",
-     "generatedAt": "2026-12-04T03:41:04.455Z",
+     "generatedAt": "2026-12-04T03:52:14.255Z",
      "picks": [
       {
        "spotId": "gouverneto-katholiko",
@@ -526,7 +526,7 @@
     "after": {
      "date": "2026-12-04",
      "profile": "senior",
-     "generatedAt": "2026-12-04T03:41:04.455Z",
+     "generatedAt": "2026-12-04T03:52:14.255Z",
      "picks": [
       {
        "spotId": "old-town",
@@ -630,7 +630,7 @@
     "after": {
      "date": "2026-12-04",
      "profile": "nocar",
-     "generatedAt": "2026-12-04T03:41:04.455Z",
+     "generatedAt": "2026-12-04T03:52:14.255Z",
      "picks": [
       {
        "spotId": "old-town",
@@ -734,7 +734,7 @@
     "after": {
      "date": "2026-12-04",
      "profile": "winter",
-     "generatedAt": "2026-12-04T03:41:04.455Z",
+     "generatedAt": "2026-12-04T03:52:14.255Z",
      "picks": [
       {
        "spotId": "gouverneto-katholiko",
@@ -746,20 +746,20 @@
        }
       },
       {
+       "spotId": "marathi",
+       "verdict": "go",
+       "score": 88,
+       "window": {
+        "start": 12,
+        "end": 16
+       }
+      },
+      {
        "spotId": "old-town",
        "verdict": "go",
        "score": 89,
        "window": {
         "start": 12,
-        "end": 15
-       }
-      },
-      {
-       "spotId": "loutro",
-       "verdict": "go",
-       "score": 87,
-       "window": {
-        "start": 11,
         "end": 15
        }
       }
@@ -768,7 +768,7 @@
       "agia-marina",
       "seitan-limania",
       "stavros",
-      "balos"
+      "falasarna"
      ],
      "wind": {
       "bf": 5,
