@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-03T17:27:45.431Z",
+ "checkedAt": "2026-12-04T03:41:07.246Z",
  "ok": true,
  "errors": 0,
  "warnings": 0,
@@ -7,8 +7,8 @@
   {
    "id": "snapshot",
    "level": "ok",
-   "el": "Πρόγνωση 1.8 ωρών.",
-   "en": "Forecast 1.8 h old."
+   "el": "Πρόγνωση 0.0 ωρών.",
+   "en": "Forecast 0.0 h old."
   },
   {
    "id": "days",
@@ -27,18 +27,6 @@
    "level": "ok",
    "el": "Βραδινό μήνυμα για 2026-12-04.",
    "en": "Evening message for 2026-12-04."
-  },
-  {
-   "id": "planB",
-   "level": "ok",
-   "el": "Πρωινός έλεγχος Plan B έγινε.",
-   "en": "Morning plan-B check done."
-  },
-  {
-   "id": "verification",
-   "level": "ok",
-   "el": "Επαλήθευση ως 2026-12-02.",
-   "en": "Verification up to 2026-12-02."
   },
   {
    "id": "push",
