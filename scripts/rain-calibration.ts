@@ -93,7 +93,9 @@ function table(rows: RainRow[], md: boolean, rules = RULES): string {
 
 function main() {
   const md = process.argv.includes('--md');
-  const rows = loadRainRows();
+  // --from=2026-11-11 limits the tables to a period (the first weeks were one unsettled spell)
+  const from = process.argv.find((a) => a.startsWith('--from='))?.slice(7);
+  const rows = loadRainRows().filter((r) => !from || r.date >= from);
   const rainy = rows.filter((r) => r.observed).length;
   const dates = new Set(rows.map((r) => r.date));
   console.log(md ? `**${rows.length} station-days** (${dates.size} days, ${rainy} with rain) · ${[...dates].sort()[0]} → ${[...dates].sort().at(-1)}\n` : `${rows.length} station-days, ${dates.size} days, ${rainy} with rain\n`);

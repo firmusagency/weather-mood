@@ -75,19 +75,23 @@ decisions and conventions that are not obvious from the code.
   refresh and pull the result.
 - The owner reads Greek; reply in Greek, keep code and commit messages in English.
 
-## Open next steps (as of 2026-11-10)
+## Open next steps (as of 2026-12-05)
 
 - `AFTER_RAIN` thresholds (gorges after rain) stay as set: public closure notices show OFYPEKA shuts Samaria on a same-day
   forecast of ~8–10 mm (we are stricter) and keeps it shut for inspections after heavy rain (see
   `docs/gorges-after-rain-2026-11-09.md`). Re-check only against the official status in season (May–Oct 2027).
 - Samaria official status is read twice a day (`scripts/samaria-status.ts` → `public/data/closures.json`, engine `closures.ts`);
-  the in-season weather-closure wording has not been seen yet, so check `data/closures/log.jsonl` in May 2027 and adjust the parser.
-- Rain calibration (`docs/rain-calibration-2026-11-01.md`): re-run `npm run rain:calibration` at ~30 days; the proposal is
-  caution ≥ 40% / 0.5 mm for the sea (the wording part is done: "showers possible" from 40% in the day summary, `RAIN_WORDS`). Per-model rain is in the snapshot and the verification rows since 2026-11-08, so the
-  per-model table in that script fills up from the 2026-11-09 verification on.
-- Station gust calibration (`src/engine/stationcal.ts`, `docs/station-gusts-2026-11-10.md`) activates by itself at 30 days per
-  station: expect Paleochora ~17 Nov and Falasarna ~20 Nov 2026 at about ×1.18. Check the dashboard panel then; nothing to do unless
-  the factor looks wrong. Elafonisi and Kissamos stations read low and are never used to lower a forecast.
+  the in-season weather-closure wording has not been seen yet, so check `data/closures/log.jsonl` in May 2027 and adjust the parser
+  (the park is closed for the season until 9 April 2027).
+- Rain calibration (`docs/rain-calibration-2026-11-01.md`, re-checked 2026-12-05 with 48 days): the caution limit stays at
+  60% / 1 mm. Lowering it to 40% / 0.5 mm caught 5 more rains and almost doubled the false alarms (13 → 25), and none since
+  11 Nov; "majority of models ≥ 0.5 mm" is not yet worth a rule (26 rainy station-days). Next look: after the unsettled spring
+  spell (April 2027), `npm run rain:calibration` (`-- --from=YYYY-MM-DD` for a period).
+- Station gust calibration (`src/engine/stationcal.ts`, `docs/station-gusts-2026-11-10.md`) is live since late November 2026:
+  Falasarna ×1.12 applied; Paleochora settled at 1.06 (no bias, nothing applied); Elafonisi and Kissamos read low and are never
+  used to lower a forecast. It recomputes every night over a 60-day window; nothing to do unless a factor looks wrong.
+- Dependencies (2026-12-05): nodemailer 10 and vitest 5 (advisories); `npm audit` was clean. npm 10.9 fails to install vitest 4
+  (`edgesOut` error), so stay on 5. Email is still off (no `SMTP_HOST` secret); the sender was checked against a local SMTP sink.
 - Season sense (2026-11-10): beaches lose points below feels-like 24° (`SWIM_COMFORT`) / water below the profile's comfort, outdoor windows end by
   sunset, sunbeds/canteens are promised May–October only. These are score tunings, not hard limits; the owner has not
   reviewed the numbers. Revisit in spring when beaches return to the top of the picks.
