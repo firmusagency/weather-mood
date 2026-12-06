@@ -1,16 +1,16 @@
 {
- "updatedAt": "2026-12-05T11:05:24.897Z",
+ "updatedAt": "2026-12-06T03:35:32.615Z",
  "minDays": 30,
  "stations": [
   {
    "station": "falasarna",
    "name": "Falasarna (NOA)",
-   "days": 44,
-   "medianRatio": 1.11,
-   "underShare": 0.7,
+   "days": 45,
+   "medianRatio": 1.1,
+   "underShare": 0.69,
    "corr": 0.89,
-   "status": "applied",
-   "gustFactor": 1.11,
+   "status": "inconsistent",
+   "gustFactor": 1,
    "spots": [
     "falasarna"
    ]
@@ -32,10 +32,10 @@
   {
    "station": "paleochora",
    "name": "Paleochora (NOA)",
-   "days": 48,
-   "medianRatio": 1.06,
-   "underShare": 0.63,
-   "corr": 0.83,
+   "days": 49,
+   "medianRatio": 1.05,
+   "underShare": 0.61,
+   "corr": 0.84,
    "status": "no-bias",
    "gustFactor": 1,
    "spots": [
@@ -46,9 +46,9 @@
   {
    "station": "kissamos",
    "name": "Kissamos (NOA)",
-   "days": 47,
+   "days": 48,
    "medianRatio": 0.73,
-   "underShare": 0.09,
+   "underShare": 0.08,
    "corr": 0.87,
    "status": "reads-low",
    "gustFactor": 1,
@@ -58,10 +58,5 @@
    ]
   }
  ],
- "spots": {
-  "falasarna": {
-   "gustFactor": 1.11,
-   "station": "falasarna"
-  }
- }
+ "spots": {}
 }
