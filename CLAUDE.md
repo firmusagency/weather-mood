@@ -36,7 +36,10 @@ decisions and conventions that are not obvious from the code.
 - Per-property configuration: `src/data/properties.json` (name, brand, logo, favourites, tips). The first entry is the default
   property and owns the top level of `evening.json` / `plan-b.json` / `weekly.json`; further entries get their own picks,
   messages, push audience, weekly report and install manifest under `others` (README «Πολλά καταλύματα»). Still one demo entry. Spots: `src/data/spots.ts`
-  (all `verified: false` until the owner checks them on site; the owner will do this later).
+  (all `verified: false` until the owner confirms the practical details). Positions and `facing` were checked against the
+  OpenStreetMap coastline on 2026-12-06 (`docs/spots-map-check-2026-12-06.md`, `src/data/coast-chania.json`): `npm run spots:check`
+  and `tests/spots.test.ts` must stay green when a spot is added or moved. `shelteredFrom`, `waveFactor` and the practical
+  details were not touched: the map cannot tell them; the owner has a yes/no list.
 - Data that accumulates (the moat): `data/archive/` (one next-day forecast per day), `data/verification/`,
   `data/messages/`, `data/feedback/`, `data/reports/`. Never delete or rewrite these.
 - Live site: GitHub Pages from `.github/workflows/pages.yml` → https://firmusagency.github.io/weather-mood/
@@ -71,6 +74,7 @@ decisions and conventions that are not obvious from the code.
 - Open-Meteo's free limit is per minute and counts locations × (variables × models / 10). The snapshot paces its day requests
   (25 s) and retries; adding variables or models to `MODEL_VARS`/`ATMOS_VARS` raises the cost of every run, so after such a
   change check that the next snapshot still has `outlook` (it silently lost it from 8 to 12 Nov 2026 after per-model rain).
+- The sandbox reaches `api.openstreetmap.org` (map calls by bounding box; Overpass and Geofabrik reset the connection).
 - Open-Meteo is not reachable from the cloud sandbox: data comes from the GitHub Actions; trigger `snapshot.yml` to
   refresh and pull the result.
 - The owner reads Greek; reply in Greek, keep code and commit messages in English.
