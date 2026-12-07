@@ -1,38 +1,34 @@
 {
- "generatedAt": "2026-11-30T05:40:18.187Z",
+ "generatedAt": "2026-12-07T05:40:24.707Z",
  "property": {
   "id": "demo-alkyoni",
   "name": "Alkyoni Suites"
  },
- "weekStart": "2026-11-23",
- "weekEnd": "2026-11-29",
+ "weekStart": "2026-11-30",
+ "weekEnd": "2026-12-06",
  "visits": {
-  "total": 5,
-  "prev": 4,
+  "total": 4,
+  "prev": 5,
   "byView": {
-   "phone": 5
+   "phone": 4
   },
   "byLang": {
-   "el": 5
+   "el": 4
   },
   "byProfile": {
-   "couple": 5
+   "couple": 4
   },
   "perDay": [
    {
-    "date": "2026-11-24",
+    "date": "2026-11-30",
     "n": 1
    },
    {
-    "date": "2026-11-26",
-    "n": 1
-   },
-   {
-    "date": "2026-11-27",
+    "date": "2026-12-01",
     "n": 2
    },
    {
-    "date": "2026-11-29",
+    "date": "2026-12-05",
     "n": 1
    }
   ],
@@ -49,38 +45,38 @@
  },
  "picks": [
   {
-   "spotId": "old-town",
-   "days": 7
+   "spotId": "polyrinia",
+   "days": 5
   },
   {
-   "spotId": "polyrinia",
-   "days": 7
+   "spotId": "chrysoskalitissa",
+   "days": 4
+  },
+  {
+   "spotId": "old-town",
+   "days": 4
+  },
+  {
+   "spotId": "archaeological-museum",
+   "days": 3
   },
   {
    "spotId": "botanical-park",
-   "days": 7
+   "days": 3
   },
   {
-   "spotId": "theriso",
-   "days": 7
-  },
-  {
-   "spotId": "aptera",
-   "days": 6
-  },
-  {
-   "spotId": "sfakia-ferry",
-   "days": 1
+   "spotId": "maritime-museum",
+   "days": 2
   }
  ],
  "planBDays": 1,
  "pushSubscribers": 1,
  "accuracy": {
   "days": 30,
-  "bfWithin1Rate": 0.97,
-  "windMae": 4.6,
-  "picksHeld": 270,
-  "picks": 270,
+  "bfWithin1Rate": 0.93,
+  "windMae": 4.7,
+  "picksHeld": 254,
+  "picks": 255,
   "stationDays": 120
  }
 }
