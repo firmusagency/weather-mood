@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10T03:35:20.706Z",
+ "updatedAt": "2026-12-10T17:11:15.934Z",
  "minDays": 30,
  "stations": [
   {
@@ -18,8 +18,8 @@
   {
    "station": "elafonisi",
    "name": "Elafonisi (NOA)",
-   "days": 46,
-   "medianRatio": 0.7,
+   "days": 47,
+   "medianRatio": 0.71,
    "underShare": 0.15,
    "corr": 0.87,
    "status": "reads-low",

@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10T03:35:20.705Z",
+ "updatedAt": "2026-12-10T17:11:15.933Z",
  "station": {
   "id": "LGSA",
   "name": "Chania airport (Akrotiri)",
@@ -565,17 +565,17 @@
   {
    "id": "elafonisi",
    "name": "Elafonisi (NOA)",
-   "days": 2,
+   "days": 3,
    "from": "2026-12-01",
-   "to": "2026-12-02",
-   "gustMae": 6,
-   "gustWithin10Rate": 1,
+   "to": "2026-12-09",
+   "gustMae": 7.9,
+   "gustWithin10Rate": 0.67,
    "gustBfWithin1Rate": 1,
-   "avgWindMae": 7,
+   "avgWindMae": 7.7,
    "dirWithin45Rate": 1,
-   "tempMaxMae": 0.3,
-   "rainAgreeRate": 0.5,
-   "picks": 2,
+   "tempMaxMae": 0.6,
+   "rainAgreeRate": 0.33,
+   "picks": 3,
    "picksHeld": 2,
    "recent": [
     {
@@ -654,6 +654,45 @@
       },
       "gustInWindow": false,
       "held": true
+     }
+    },
+    {
+     "date": "2026-12-09",
+     "wind": {
+      "forecastAvg": 16.5,
+      "observedAvg": 7.2,
+      "forecastDir": 319,
+      "observedDir": 315,
+      "dirDiff": 4
+     },
+     "gust": {
+      "forecastMax": 40.7,
+      "forecastHour": 16,
+      "observedMax": 29,
+      "observedHour": 13,
+      "withinHours": 3
+     },
+     "temp": {
+      "forecastMax": 15.9,
+      "observedMax": 17.2,
+      "forecastMin": 10.8,
+      "observedMin": 9.6
+     },
+     "rain": {
+      "forecastSumMm": 0,
+      "forecastProbMax": 15,
+      "observed": true,
+      "agree": false
+     },
+     "pick": {
+      "spotId": "elafonisi",
+      "verdict": "avoid",
+      "window": {
+       "start": 8,
+       "end": 12
+      },
+      "gustInWindow": false,
+      "held": false
      }
     }
    ]
