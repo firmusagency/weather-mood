@@ -1,119 +1,119 @@
 {
- "date": "2026-12-09",
- "checkedAt": "2026-12-09T03:52:46.005Z",
- "eveningGeneratedAt": "2026-12-08T15:43:01.718Z",
+ "date": "2026-12-10",
+ "checkedAt": "2026-12-10T03:52:49.646Z",
+ "eveningGeneratedAt": "2026-12-09T15:41:43.244Z",
  "changed": false,
  "byProfile": {
   "family": {
    "diff": {
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "profile": "family",
     "significant": false,
     "changes": [],
     "before": {
-     "date": "2026-12-09",
+     "date": "2026-12-10",
      "profile": "family",
-     "generatedAt": "2026-12-08T15:43:01.718Z",
+     "generatedAt": "2026-12-09T15:41:43.244Z",
      "picks": [
       {
        "spotId": "old-town",
        "verdict": "go",
-       "score": 91,
+       "score": 100,
        "window": {
-        "start": 18,
-        "end": 21
+        "start": 12,
+        "end": 15
        }
       },
       {
        "spotId": "botanical-park",
        "verdict": "go",
-       "score": 89,
+       "score": 96,
+       "window": {
+        "start": 11,
+        "end": 14
+       }
+      },
+      {
+       "spotId": "theriso",
+       "verdict": "go",
+       "score": 90,
        "window": {
         "start": 13,
         "end": 16
        }
-      },
-      {
-       "spotId": "gouverneto-katholiko",
-       "verdict": "go",
-       "score": 100,
-       "window": {
-        "start": 9,
-        "end": 11
-       }
       }
      ],
      "avoid": [
       "falasarna",
-      "agia-marina",
       "balos",
-      "elafonisi"
+      "elafonisi",
+      "agia-marina"
      ],
      "wind": {
       "bf": 4,
-      "dir": 278,
-      "gust": 40
+      "dir": 246,
+      "gust": 32
      },
-     "rainProbMax": 0,
-     "rainProbMaxRegion": 8,
-     "rainCoast": null,
+     "rainProbMax": 35,
+     "rainProbMaxRegion": 68,
+     "rainCoast": "ref-west",
      "coasts": {
-      "ref-north": 1,
-      "ref-west": 1.1,
-      "ref-south": 0.8
+      "ref-north": 0.9,
+      "ref-west": 1,
+      "ref-south": 0.9
      }
     },
     "after": {
-     "date": "2026-12-09",
+     "date": "2026-12-10",
      "profile": "family",
-     "generatedAt": "2026-12-09T03:52:46.005Z",
+     "generatedAt": "2026-12-10T03:52:49.646Z",
      "picks": [
       {
        "spotId": "old-town",
        "verdict": "go",
-       "score": 91,
+       "score": 100,
        "window": {
-        "start": 11,
-        "end": 14
+        "start": 12,
+        "end": 15
        }
       },
       {
        "spotId": "botanical-park",
        "verdict": "go",
-       "score": 88,
+       "score": 95,
        "window": {
         "start": 11,
         "end": 14
        }
       },
       {
-       "spotId": "gouverneto-katholiko",
+       "spotId": "agia-triada",
        "verdict": "go",
-       "score": 100,
+       "score": 99,
        "window": {
-        "start": 11,
-        "end": 13
+        "start": 16,
+        "end": 17
        }
       }
      ],
      "avoid": [
       "falasarna",
-      "agia-marina",
       "balos",
-      "stavros"
+      "elafonisi",
+      "agia-marina"
      ],
      "wind": {
       "bf": 4,
-      "dir": 276,
-      "gust": 42
+      "dir": 245,
+      "gust": 32
      },
-     "rainProbMax": 0,
-     "rainProbMaxRegion": 15,
-     "rainCoast": null,
+     "rainProbMax": 45,
+     "rainProbMaxRegion": 75,
+     "rainCoast": "ref-south",
      "coasts": {
-      "ref-north": 1,
-      "ref-west": 1.1,
-      "ref-south": 0.9
+      "ref-north": 0.8,
+      "ref-west": 1,
+      "ref-south": 0.8
      }
     }
    },
@@ -121,114 +121,114 @@
   },
   "couple": {
    "diff": {
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "profile": "couple",
     "significant": false,
     "changes": [],
     "before": {
-     "date": "2026-12-09",
+     "date": "2026-12-10",
      "profile": "couple",
-     "generatedAt": "2026-12-08T15:43:01.718Z",
+     "generatedAt": "2026-12-09T15:41:43.244Z",
      "picks": [
-      {
-       "spotId": "gouverneto-katholiko",
-       "verdict": "go",
-       "score": 100,
-       "window": {
-        "start": 9,
-        "end": 11
-       }
-      },
-      {
-       "spotId": "imbros",
-       "verdict": "go",
-       "score": 95,
-       "window": {
-        "start": 10,
-        "end": 13
-       }
-      },
       {
        "spotId": "old-town",
        "verdict": "go",
-       "score": 91,
+       "score": 100,
        "window": {
-        "start": 18,
-        "end": 21
+        "start": 12,
+        "end": 15
+       }
+      },
+      {
+       "spotId": "aptera",
+       "verdict": "go",
+       "score": 97,
+       "window": {
+        "start": 13,
+        "end": 15
+       }
+      },
+      {
+       "spotId": "chrysoskalitissa",
+       "verdict": "go",
+       "score": 96,
+       "window": {
+        "start": 8,
+        "end": 9
        }
       }
      ],
      "avoid": [
       "falasarna",
       "balos",
-      "agia-marina",
-      "elafonisi"
+      "elafonisi",
+      "frangokastello"
      ],
      "wind": {
       "bf": 4,
-      "dir": 278,
-      "gust": 40
+      "dir": 246,
+      "gust": 32
      },
-     "rainProbMax": 0,
-     "rainProbMaxRegion": 8,
-     "rainCoast": null,
+     "rainProbMax": 35,
+     "rainProbMaxRegion": 68,
+     "rainCoast": "ref-west",
      "coasts": {
-      "ref-north": 1,
-      "ref-west": 1.1,
-      "ref-south": 0.8
+      "ref-north": 0.9,
+      "ref-west": 1,
+      "ref-south": 0.9
      }
     },
     "after": {
-     "date": "2026-12-09",
+     "date": "2026-12-10",
      "profile": "couple",
-     "generatedAt": "2026-12-09T03:52:46.005Z",
+     "generatedAt": "2026-12-10T03:52:49.646Z",
      "picks": [
+      {
+       "spotId": "old-town",
+       "verdict": "go",
+       "score": 100,
+       "window": {
+        "start": 12,
+        "end": 15
+       }
+      },
+      {
+       "spotId": "aptera",
+       "verdict": "go",
+       "score": 98,
+       "window": {
+        "start": 13,
+        "end": 15
+       }
+      },
       {
        "spotId": "gouverneto-katholiko",
        "verdict": "go",
        "score": 100,
        "window": {
-        "start": 11,
-        "end": 13
-       }
-      },
-      {
-       "spotId": "old-town",
-       "verdict": "go",
-       "score": 91,
-       "window": {
-        "start": 11,
-        "end": 14
-       }
-      },
-      {
-       "spotId": "imbros",
-       "verdict": "go",
-       "score": 94,
-       "window": {
-        "start": 10,
-        "end": 13
+        "start": 7,
+        "end": 9
        }
       }
      ],
      "avoid": [
       "falasarna",
-      "agia-marina",
       "balos",
-      "elafonisi"
+      "elafonisi",
+      "frangokastello"
      ],
      "wind": {
       "bf": 4,
-      "dir": 276,
-      "gust": 42
+      "dir": 245,
+      "gust": 32
      },
-     "rainProbMax": 0,
-     "rainProbMaxRegion": 15,
-     "rainCoast": null,
+     "rainProbMax": 45,
+     "rainProbMaxRegion": 75,
+     "rainCoast": "ref-south",
      "coasts": {
-      "ref-north": 1,
-      "ref-west": 1.1,
-      "ref-south": 0.9
+      "ref-north": 0.8,
+      "ref-west": 1,
+      "ref-south": 0.8
      }
     }
    },
@@ -236,114 +236,114 @@
   },
   "solo": {
    "diff": {
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "profile": "solo",
     "significant": false,
     "changes": [],
     "before": {
-     "date": "2026-12-09",
+     "date": "2026-12-10",
      "profile": "solo",
-     "generatedAt": "2026-12-08T15:43:01.718Z",
+     "generatedAt": "2026-12-09T15:41:43.244Z",
      "picks": [
-      {
-       "spotId": "gouverneto-katholiko",
-       "verdict": "go",
-       "score": 100,
-       "window": {
-        "start": 9,
-        "end": 11
-       }
-      },
-      {
-       "spotId": "imbros",
-       "verdict": "go",
-       "score": 95,
-       "window": {
-        "start": 10,
-        "end": 13
-       }
-      },
       {
        "spotId": "old-town",
        "verdict": "go",
-       "score": 91,
+       "score": 100,
        "window": {
-        "start": 18,
-        "end": 21
+        "start": 12,
+        "end": 15
+       }
+      },
+      {
+       "spotId": "aptera",
+       "verdict": "go",
+       "score": 97,
+       "window": {
+        "start": 13,
+        "end": 15
+       }
+      },
+      {
+       "spotId": "agia-triada",
+       "verdict": "go",
+       "score": 99,
+       "window": {
+        "start": 16,
+        "end": 17
        }
       }
      ],
      "avoid": [
       "falasarna",
       "balos",
-      "agia-marina",
-      "elafonisi"
+      "elafonisi",
+      "frangokastello"
      ],
      "wind": {
       "bf": 4,
-      "dir": 278,
-      "gust": 40
+      "dir": 246,
+      "gust": 32
      },
-     "rainProbMax": 0,
-     "rainProbMaxRegion": 8,
-     "rainCoast": null,
+     "rainProbMax": 35,
+     "rainProbMaxRegion": 68,
+     "rainCoast": "ref-west",
      "coasts": {
-      "ref-north": 1,
-      "ref-west": 1.1,
-      "ref-south": 0.8
+      "ref-north": 0.9,
+      "ref-west": 1,
+      "ref-south": 0.9
      }
     },
     "after": {
-     "date": "2026-12-09",
+     "date": "2026-12-10",
      "profile": "solo",
-     "generatedAt": "2026-12-09T03:52:46.005Z",
+     "generatedAt": "2026-12-10T03:52:49.646Z",
      "picks": [
+      {
+       "spotId": "old-town",
+       "verdict": "go",
+       "score": 100,
+       "window": {
+        "start": 12,
+        "end": 15
+       }
+      },
       {
        "spotId": "gouverneto-katholiko",
        "verdict": "go",
        "score": 100,
        "window": {
-        "start": 11,
-        "end": 13
+        "start": 7,
+        "end": 9
        }
       },
       {
-       "spotId": "old-town",
+       "spotId": "aptera",
        "verdict": "go",
-       "score": 91,
+       "score": 98,
        "window": {
-        "start": 11,
-        "end": 14
-       }
-      },
-      {
-       "spotId": "imbros",
-       "verdict": "go",
-       "score": 94,
-       "window": {
-        "start": 10,
-        "end": 13
+        "start": 13,
+        "end": 15
        }
       }
      ],
      "avoid": [
       "falasarna",
-      "agia-marina",
       "balos",
-      "elafonisi"
+      "elafonisi",
+      "frangokastello"
      ],
      "wind": {
       "bf": 4,
-      "dir": 276,
-      "gust": 42
+      "dir": 245,
+      "gust": 32
      },
-     "rainProbMax": 0,
-     "rainProbMaxRegion": 15,
-     "rainCoast": null,
+     "rainProbMax": 45,
+     "rainProbMaxRegion": 75,
+     "rainCoast": "ref-south",
      "coasts": {
-      "ref-north": 1,
-      "ref-west": 1.1,
-      "ref-south": 0.9
+      "ref-north": 0.8,
+      "ref-west": 1,
+      "ref-south": 0.8
      }
     }
    },
@@ -351,40 +351,47 @@
   },
   "active": {
    "diff": {
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "profile": "active",
     "significant": false,
-    "changes": [],
+    "changes": [
+     {
+      "kind": "newTop",
+      "params": {
+       "spot": "gouverneto-katholiko"
+      }
+     }
+    ],
     "before": {
-     "date": "2026-12-09",
+     "date": "2026-12-10",
      "profile": "active",
-     "generatedAt": "2026-12-08T15:43:01.718Z",
+     "generatedAt": "2026-12-09T15:41:43.244Z",
      "picks": [
-      {
-       "spotId": "gouverneto-katholiko",
-       "verdict": "go",
-       "score": 100,
-       "window": {
-        "start": 9,
-        "end": 11
-       }
-      },
-      {
-       "spotId": "imbros",
-       "verdict": "go",
-       "score": 95,
-       "window": {
-        "start": 10,
-        "end": 13
-       }
-      },
       {
        "spotId": "old-town",
        "verdict": "go",
-       "score": 91,
+       "score": 100,
        "window": {
-        "start": 18,
-        "end": 21
+        "start": 12,
+        "end": 15
+       }
+      },
+      {
+       "spotId": "aptera",
+       "verdict": "go",
+       "score": 97,
+       "window": {
+        "start": 13,
+        "end": 15
+       }
+      },
+      {
+       "spotId": "chrysoskalitissa",
+       "verdict": "go",
+       "score": 96,
+       "window": {
+        "start": 8,
+        "end": 9
        }
       }
      ],
@@ -396,48 +403,48 @@
      ],
      "wind": {
       "bf": 4,
-      "dir": 278,
-      "gust": 40
+      "dir": 246,
+      "gust": 32
      },
-     "rainProbMax": 0,
-     "rainProbMaxRegion": 8,
-     "rainCoast": null,
+     "rainProbMax": 35,
+     "rainProbMaxRegion": 68,
+     "rainCoast": "ref-west",
      "coasts": {
-      "ref-north": 1,
-      "ref-west": 1.1,
-      "ref-south": 0.8
+      "ref-north": 0.9,
+      "ref-west": 1,
+      "ref-south": 0.9
      }
     },
     "after": {
-     "date": "2026-12-09",
+     "date": "2026-12-10",
      "profile": "active",
-     "generatedAt": "2026-12-09T03:52:46.005Z",
+     "generatedAt": "2026-12-10T03:52:49.646Z",
      "picks": [
       {
        "spotId": "gouverneto-katholiko",
        "verdict": "go",
        "score": 100,
        "window": {
-        "start": 11,
-        "end": 13
-       }
-      },
-      {
-       "spotId": "imbros",
-       "verdict": "go",
-       "score": 94,
-       "window": {
-        "start": 10,
-        "end": 13
+        "start": 7,
+        "end": 9
        }
       },
       {
        "spotId": "old-town",
        "verdict": "go",
-       "score": 91,
+       "score": 100,
        "window": {
-        "start": 11,
-        "end": 14
+        "start": 12,
+        "end": 15
+       }
+      },
+      {
+       "spotId": "aptera",
+       "verdict": "go",
+       "score": 98,
+       "window": {
+        "start": 13,
+        "end": 15
        }
       }
      ],
@@ -449,16 +456,16 @@
      ],
      "wind": {
       "bf": 4,
-      "dir": 276,
-      "gust": 42
+      "dir": 245,
+      "gust": 32
      },
-     "rainProbMax": 0,
-     "rainProbMaxRegion": 15,
-     "rainCoast": null,
+     "rainProbMax": 45,
+     "rainProbMaxRegion": 75,
+     "rainCoast": "ref-south",
      "coasts": {
-      "ref-north": 1,
-      "ref-west": 1.1,
-      "ref-south": 0.9
+      "ref-north": 0.8,
+      "ref-west": 1,
+      "ref-south": 0.8
      }
     }
    },
@@ -466,114 +473,114 @@
   },
   "senior": {
    "diff": {
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "profile": "senior",
     "significant": false,
     "changes": [],
     "before": {
-     "date": "2026-12-09",
+     "date": "2026-12-10",
      "profile": "senior",
-     "generatedAt": "2026-12-08T15:43:01.718Z",
+     "generatedAt": "2026-12-09T15:41:43.244Z",
      "picks": [
       {
        "spotId": "old-town",
        "verdict": "go",
-       "score": 91,
-       "window": {
-        "start": 18,
-        "end": 21
-       }
-      },
-      {
-       "spotId": "vamos",
-       "verdict": "go",
-       "score": 90,
-       "window": {
-        "start": 11,
-        "end": 14
-       }
-      },
-      {
-       "spotId": "agia-triada",
-       "verdict": "go",
-       "score": 88,
-       "window": {
-        "start": 11,
-        "end": 12
-       }
-      }
-     ],
-     "avoid": [
-      "falasarna",
-      "agia-marina",
-      "elafonisi",
-      "stavros"
-     ],
-     "wind": {
-      "bf": 4,
-      "dir": 278,
-      "gust": 40
-     },
-     "rainProbMax": 0,
-     "rainProbMaxRegion": 8,
-     "rainCoast": null,
-     "coasts": {
-      "ref-north": 1,
-      "ref-west": 1.1,
-      "ref-south": 0.8
-     }
-    },
-    "after": {
-     "date": "2026-12-09",
-     "profile": "senior",
-     "generatedAt": "2026-12-09T03:52:46.005Z",
-     "picks": [
-      {
-       "spotId": "old-town",
-       "verdict": "go",
-       "score": 91,
-       "window": {
-        "start": 11,
-        "end": 14
-       }
-      },
-      {
-       "spotId": "vamos",
-       "verdict": "go",
-       "score": 91,
-       "window": {
-        "start": 11,
-        "end": 14
-       }
-      },
-      {
-       "spotId": "agia-triada",
-       "verdict": "go",
-       "score": 89,
+       "score": 100,
        "window": {
         "start": 12,
-        "end": 13
+        "end": 15
+       }
+      },
+      {
+       "spotId": "vamos",
+       "verdict": "go",
+       "score": 97,
+       "window": {
+        "start": 12,
+        "end": 15
+       }
+      },
+      {
+       "spotId": "agia-triada",
+       "verdict": "go",
+       "score": 99,
+       "window": {
+        "start": 16,
+        "end": 17
        }
       }
      ],
      "avoid": [
       "falasarna",
-      "agia-marina",
       "elafonisi",
+      "agia-marina",
       "frangokastello"
      ],
      "wind": {
       "bf": 4,
-      "dir": 276,
-      "gust": 42
+      "dir": 246,
+      "gust": 32
      },
-     "rainProbMax": 0,
-     "rainProbMaxRegion": 15,
-     "rainCoast": null,
+     "rainProbMax": 35,
+     "rainProbMaxRegion": 68,
+     "rainCoast": "ref-west",
      "coasts": {
-      "ref-north": 1,
-      "ref-west": 1.1,
+      "ref-north": 0.9,
+      "ref-west": 1,
       "ref-south": 0.9
+     }
+    },
+    "after": {
+     "date": "2026-12-10",
+     "profile": "senior",
+     "generatedAt": "2026-12-10T03:52:49.646Z",
+     "picks": [
+      {
+       "spotId": "old-town",
+       "verdict": "go",
+       "score": 100,
+       "window": {
+        "start": 12,
+        "end": 15
+       }
+      },
+      {
+       "spotId": "vamos",
+       "verdict": "go",
+       "score": 97,
+       "window": {
+        "start": 12,
+        "end": 15
+       }
+      },
+      {
+       "spotId": "agia-triada",
+       "verdict": "go",
+       "score": 99,
+       "window": {
+        "start": 16,
+        "end": 17
+       }
+      }
+     ],
+     "avoid": [
+      "falasarna",
+      "elafonisi",
+      "agia-marina",
+      "frangokastello"
+     ],
+     "wind": {
+      "bf": 4,
+      "dir": 245,
+      "gust": 32
+     },
+     "rainProbMax": 45,
+     "rainProbMaxRegion": 75,
+     "rainCoast": "ref-south",
+     "coasts": {
+      "ref-north": 0.8,
+      "ref-west": 1,
+      "ref-south": 0.8
      }
     }
    },
@@ -581,31 +588,40 @@
   },
   "nocar": {
    "diff": {
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "profile": "nocar",
     "significant": false,
     "changes": [],
     "before": {
-     "date": "2026-12-09",
+     "date": "2026-12-10",
      "profile": "nocar",
-     "generatedAt": "2026-12-08T15:43:01.718Z",
+     "generatedAt": "2026-12-09T15:41:43.244Z",
      "picks": [
       {
        "spotId": "old-town",
        "verdict": "go",
-       "score": 91,
+       "score": 100,
        "window": {
-        "start": 18,
-        "end": 21
+        "start": 12,
+        "end": 15
        }
       },
       {
        "spotId": "imbros",
-       "verdict": "go",
-       "score": 95,
+       "verdict": "caution",
+       "score": 69,
        "window": {
         "start": 10,
         "end": 13
+       }
+      },
+      {
+       "spotId": "georgioupoli",
+       "verdict": "caution",
+       "score": 53,
+       "window": {
+        "start": 12,
+        "end": 16
        }
       }
      ],
@@ -615,39 +631,48 @@
      ],
      "wind": {
       "bf": 4,
-      "dir": 278,
-      "gust": 40
+      "dir": 246,
+      "gust": 32
      },
-     "rainProbMax": 0,
-     "rainProbMaxRegion": 8,
-     "rainCoast": null,
+     "rainProbMax": 35,
+     "rainProbMaxRegion": 68,
+     "rainCoast": "ref-west",
      "coasts": {
-      "ref-north": 1,
-      "ref-west": 1.1,
-      "ref-south": 0.8
+      "ref-north": 0.9,
+      "ref-west": 1,
+      "ref-south": 0.9
      }
     },
     "after": {
-     "date": "2026-12-09",
+     "date": "2026-12-10",
      "profile": "nocar",
-     "generatedAt": "2026-12-09T03:52:46.005Z",
+     "generatedAt": "2026-12-10T03:52:49.646Z",
      "picks": [
       {
        "spotId": "old-town",
        "verdict": "go",
-       "score": 91,
+       "score": 100,
        "window": {
-        "start": 11,
-        "end": 14
+        "start": 12,
+        "end": 15
        }
       },
       {
-       "spotId": "imbros",
-       "verdict": "go",
-       "score": 94,
+       "spotId": "sfakia-ferry",
+       "verdict": "caution",
+       "score": 69,
        "window": {
         "start": 10,
-        "end": 13
+        "end": 16
+       }
+      },
+      {
+       "spotId": "georgioupoli",
+       "verdict": "caution",
+       "score": 55,
+       "window": {
+        "start": 10,
+        "end": 14
        }
       }
      ],
@@ -657,16 +682,16 @@
      ],
      "wind": {
       "bf": 4,
-      "dir": 276,
-      "gust": 42
+      "dir": 245,
+      "gust": 32
      },
-     "rainProbMax": 0,
-     "rainProbMaxRegion": 15,
-     "rainCoast": null,
+     "rainProbMax": 45,
+     "rainProbMaxRegion": 75,
+     "rainCoast": "ref-south",
      "coasts": {
-      "ref-north": 1,
-      "ref-west": 1.1,
-      "ref-south": 0.9
+      "ref-north": 0.8,
+      "ref-west": 1,
+      "ref-south": 0.8
      }
     }
    },
@@ -674,39 +699,39 @@
   },
   "winter": {
    "diff": {
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "profile": "winter",
     "significant": false,
     "changes": [],
     "before": {
-     "date": "2026-12-09",
+     "date": "2026-12-10",
      "profile": "winter",
-     "generatedAt": "2026-12-08T15:43:01.718Z",
+     "generatedAt": "2026-12-09T15:41:43.244Z",
      "picks": [
-      {
-       "spotId": "kolymbari",
-       "verdict": "go",
-       "score": 94,
-       "window": {
-        "start": 8,
-        "end": 12
-       }
-      },
       {
        "spotId": "stavros",
        "verdict": "go",
-       "score": 89,
+       "score": 97,
        "window": {
-        "start": 8,
-        "end": 12
+        "start": 13,
+        "end": 17
        }
       },
       {
-       "spotId": "sougia",
+       "spotId": "marathi",
        "verdict": "go",
-       "score": 98,
+       "score": 100,
        "window": {
-        "start": 10,
+        "start": 11,
+        "end": 15
+       }
+      },
+      {
+       "spotId": "agioi-apostoloi",
+       "verdict": "go",
+       "score": 100,
+       "window": {
+        "start": 11,
         "end": 14
        }
       }
@@ -716,64 +741,66 @@
      ],
      "wind": {
       "bf": 4,
-      "dir": 278,
-      "gust": 40
+      "dir": 246,
+      "gust": 32
      },
-     "rainProbMax": 0,
-     "rainProbMaxRegion": 8,
-     "rainCoast": null,
+     "rainProbMax": 35,
+     "rainProbMaxRegion": 68,
+     "rainCoast": "ref-west",
      "coasts": {
-      "ref-north": 1,
-      "ref-west": 1.1,
-      "ref-south": 0.8
+      "ref-north": 0.9,
+      "ref-west": 1,
+      "ref-south": 0.9
      }
     },
     "after": {
-     "date": "2026-12-09",
+     "date": "2026-12-10",
      "profile": "winter",
-     "generatedAt": "2026-12-09T03:52:46.005Z",
+     "generatedAt": "2026-12-10T03:52:49.646Z",
      "picks": [
       {
-       "spotId": "kolymbari",
+       "spotId": "stavros",
        "verdict": "go",
-       "score": 94,
+       "score": 97,
        "window": {
-        "start": 8,
-        "end": 12
+        "start": 11,
+        "end": 15
        }
       },
       {
-       "spotId": "georgioupoli",
+       "spotId": "marathi",
+       "verdict": "go",
+       "score": 99,
+       "window": {
+        "start": 11,
+        "end": 15
+       }
+      },
+      {
+       "spotId": "agioi-apostoloi",
        "verdict": "go",
        "score": 98,
        "window": {
-        "start": 10,
-        "end": 14
-       }
-      },
-      {
-       "spotId": "sougia",
-       "verdict": "go",
-       "score": 96,
-       "window": {
-        "start": 10,
+        "start": 11,
         "end": 14
        }
       }
      ],
-     "avoid": [],
+     "avoid": [
+      "falasarna"
+     ],
      "wind": {
       "bf": 4,
-      "dir": 276,
-      "gust": 42
+      "dir": 245,
+      "gust": 32
      },
-     "rainProbMax": 0,
-     "rainProbMaxRegion": 15,
-     "rainCoast": null,
+     "rainProbMax": 45,
+     "rainProbMaxRegion": 75,
+     "rainCoast": "ref-south",
      "coasts": {
-      "ref-north": 1,
-      "ref-west": 1.1,
-      "ref-south": 0.9
+      "ref-north": 0.8,
+      "ref-west": 1,
+      "ref-south": 0.8
      }
     }
    },
