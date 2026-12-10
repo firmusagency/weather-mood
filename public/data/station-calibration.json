@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-09T15:22:42.031Z",
+ "updatedAt": "2026-12-10T03:35:20.706Z",
  "minDays": 30,
  "stations": [
   {
    "station": "falasarna",
    "name": "Falasarna (NOA)",
-   "days": 48,
+   "days": 49,
    "medianRatio": 1.1,
    "underShare": 0.71,
    "corr": 0.89,
@@ -32,9 +32,9 @@
   {
    "station": "paleochora",
    "name": "Paleochora (NOA)",
-   "days": 52,
+   "days": 53,
    "medianRatio": 1.05,
-   "underShare": 0.63,
+   "underShare": 0.64,
    "corr": 0.85,
    "status": "no-bias",
    "gustFactor": 1,
@@ -46,8 +46,8 @@
   {
    "station": "kissamos",
    "name": "Kissamos (NOA)",
-   "days": 51,
-   "medianRatio": 0.72,
+   "days": 52,
+   "medianRatio": 0.73,
    "underShare": 0.08,
    "corr": 0.88,
    "status": "reads-low",
