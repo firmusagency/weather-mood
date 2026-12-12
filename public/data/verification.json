@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T18:35:38.467Z",
+ "updatedAt": "2026-12-12T03:35:17.496Z",
  "station": {
   "id": "LGSA",
   "name": "Chania airport (Akrotiri)",
@@ -7,79 +7,49 @@
   "lon": 24.1497
  },
  "days": 30,
- "from": "2026-11-11",
- "to": "2026-12-10",
+ "from": "2026-11-12",
+ "to": "2026-12-11",
  "wind": {
-  "mae": 4.7,
-  "bias": 0,
-  "afternoonBias": 0.2,
-  "dirMae": 17.6
+  "mae": 4.6,
+  "bias": 0.2,
+  "afternoonBias": 0.6,
+  "dirMae": 17.4
  },
  "temp": {
   "mae": 0.9,
   "bias": 0
  },
  "bfWithin1Rate": 0.93,
- "rainAgreeRate": 0.83,
- "gustMaeMax": 6.6,
+ "rainAgreeRate": 0.8,
+ "gustMaeMax": 7.1,
  "perModel": [
   {
    "model": "ecmwf_ifs025",
-   "mae": 4.8,
+   "mae": 4.6,
    "days": 30
   },
   {
    "model": "icon_seamless",
-   "mae": 4.9,
+   "mae": 4.8,
    "days": 30
   },
   {
    "model": "meteofrance_seamless",
-   "mae": 7,
+   "mae": 6.6,
    "days": 30
   },
   {
    "model": "gfs_seamless",
-   "mae": 7.8,
+   "mae": 7.7,
    "days": 30
   },
   {
    "model": "ukmo_seamless",
-   "mae": 12.6,
+   "mae": 12.5,
    "days": 30
   }
  ],
  "recent": [
-  {
-   "date": "2026-12-04",
-   "wind": {
-    "mae": 2.8,
-    "bias": 0.1,
-    "afternoonBias": -1.8,
-    "dirMae": 10.3
-   },
-   "bf": {
-    "forecastMax": 4,
-    "observedMax": 4,
-    "within1": true
-   },
-   "temp": {
-    "mae": 0.4,
-    "bias": 0.4,
-    "forecastMax": 13.2,
-    "observedMax": 13
-   },
-   "rain": {
-    "forecastProbMax": 20,
-    "forecastSumMm": 0,
-    "observed": false,
-    "agree": true
-   },
-   "gust": {
-    "forecastMax": 43.6,
-    "observedMax": 40.7
-   }
-  },
   {
    "date": "2026-12-05",
    "wind": {
@@ -259,14 +229,44 @@
     "forecastMax": 29.9,
     "observedMax": 27.8
    }
+  },
+  {
+   "date": "2026-12-11",
+   "wind": {
+    "mae": 3.3,
+    "bias": 0,
+    "afternoonBias": 2.5,
+    "dirMae": 18.4
+   },
+   "bf": {
+    "forecastMax": 3,
+    "observedMax": 3,
+    "within1": true
+   },
+   "temp": {
+    "mae": 1.4,
+    "bias": 0,
+    "forecastMax": 18,
+    "observedMax": 18
+   },
+   "rain": {
+    "forecastProbMax": 5,
+    "forecastSumMm": 0.1,
+    "observed": true,
+    "agree": false
+   },
+   "gust": {
+    "forecastMax": 34.6,
+    "observedMax": 18.5
+   }
   }
  ],
  "recs": {
   "days": 30,
   "picks": 255,
   "picksHeld": 254,
-  "avoids": 114,
-  "avoidsRight": 114,
+  "avoids": 117,
+  "avoidsRight": 117,
   "pickHeldRate": 1,
   "avoidRightRate": 1
  },
@@ -275,57 +275,18 @@
    "id": "falasarna",
    "name": "Falasarna (NOA)",
    "days": 30,
-   "from": "2026-11-11",
-   "to": "2026-12-10",
-   "gustMae": 8.4,
+   "from": "2026-11-12",
+   "to": "2026-12-11",
+   "gustMae": 8.2,
    "gustWithin10Rate": 0.73,
    "gustBfWithin1Rate": 0.87,
-   "avgWindMae": 5.8,
+   "avgWindMae": 5.9,
    "dirWithin45Rate": 0.67,
    "tempMaxMae": 0.7,
    "rainAgreeRate": 0.87,
    "picks": 30,
    "picksHeld": 29,
    "recent": [
-    {
-     "date": "2026-12-04",
-     "wind": {
-      "forecastAvg": 33.4,
-      "observedAvg": 22,
-      "forecastDir": 27,
-      "observedDir": 22.5,
-      "dirDiff": 5
-     },
-     "gust": {
-      "forecastMax": 65.9,
-      "forecastHour": 6,
-      "observedMax": 62.8,
-      "observedHour": 4,
-      "withinHours": 2
-     },
-     "temp": {
-      "forecastMax": 14.3,
-      "observedMax": 14.8,
-      "forecastMin": 12.7,
-      "observedMin": 11.4
-     },
-     "rain": {
-      "forecastSumMm": 0,
-      "forecastProbMax": 15,
-      "observed": false,
-      "agree": true
-     },
-     "pick": {
-      "spotId": "falasarna",
-      "verdict": "avoid",
-      "window": {
-       "start": 12,
-       "end": 16
-      },
-      "gustInWindow": false,
-      "held": true
-     }
-    },
     {
      "date": "2026-12-05",
      "wind": {
@@ -559,6 +520,45 @@
       "gustInWindow": false,
       "held": true
      }
+    },
+    {
+     "date": "2026-12-11",
+     "wind": {
+      "forecastAvg": 19.8,
+      "observedAvg": 16.3,
+      "forecastDir": 236,
+      "observedDir": 247.5,
+      "dirDiff": 11
+     },
+     "gust": {
+      "forecastMax": 46.4,
+      "forecastHour": 23,
+      "observedMax": 45.1,
+      "observedHour": 14,
+      "withinHours": 9
+     },
+     "temp": {
+      "forecastMax": 16,
+      "observedMax": 17.8,
+      "forecastMin": 14.8,
+      "observedMin": 13.7
+     },
+     "rain": {
+      "forecastSumMm": 27.4,
+      "forecastProbMax": 100,
+      "observed": true,
+      "agree": true
+     },
+     "pick": {
+      "spotId": "falasarna",
+      "verdict": "avoid",
+      "window": {
+       "start": 8,
+       "end": 12
+      },
+      "gustInWindow": false,
+      "held": true
+     }
     }
    ]
   },
@@ -566,57 +566,18 @@
    "id": "elafonisi",
    "name": "Elafonisi (NOA)",
    "days": 30,
-   "from": "2026-11-05",
-   "to": "2026-12-10",
-   "gustMae": 9.3,
-   "gustWithin10Rate": 0.7,
-   "gustBfWithin1Rate": 0.87,
+   "from": "2026-11-06",
+   "to": "2026-12-11",
+   "gustMae": 9.6,
+   "gustWithin10Rate": 0.67,
+   "gustBfWithin1Rate": 0.83,
    "avgWindMae": 8.9,
-   "dirWithin45Rate": 0.73,
-   "tempMaxMae": 1.1,
+   "dirWithin45Rate": 0.7,
+   "tempMaxMae": 1.2,
    "rainAgreeRate": 0.87,
    "picks": 30,
-   "picksHeld": 27,
+   "picksHeld": 26,
    "recent": [
-    {
-     "date": "2026-11-28",
-     "wind": {
-      "forecastAvg": 14.7,
-      "observedAvg": 4.3,
-      "forecastDir": 139,
-      "observedDir": 112.5,
-      "dirDiff": 27
-     },
-     "gust": {
-      "forecastMax": 31.7,
-      "forecastHour": 14,
-      "observedMax": 22.5,
-      "observedHour": 12,
-      "withinHours": 2
-     },
-     "temp": {
-      "forecastMax": 19.3,
-      "observedMax": 21,
-      "forecastMin": 17.3,
-      "observedMin": 17
-     },
-     "rain": {
-      "forecastSumMm": 0,
-      "forecastProbMax": 3,
-      "observed": false,
-      "agree": true
-     },
-     "pick": {
-      "spotId": "elafonisi",
-      "verdict": "caution",
-      "window": {
-       "start": 13,
-       "end": 17
-      },
-      "gustInWindow": false,
-      "held": true
-     }
-    },
     {
      "date": "2026-11-29",
      "wind": {
@@ -850,6 +811,45 @@
       "gustInWindow": false,
       "held": true
      }
+    },
+    {
+     "date": "2026-12-11",
+     "wind": {
+      "forecastAvg": 14,
+      "observedAvg": 2.8,
+      "forecastDir": 257,
+      "observedDir": 0,
+      "dirDiff": 103
+     },
+     "gust": {
+      "forecastMax": 45.4,
+      "forecastHour": 1,
+      "observedMax": 27.4,
+      "observedHour": 0,
+      "withinHours": 1
+     },
+     "temp": {
+      "forecastMax": 16.1,
+      "observedMax": 18.8,
+      "forecastMin": 14.8,
+      "observedMin": 13.1
+     },
+     "rain": {
+      "forecastSumMm": 30.9,
+      "forecastProbMax": 100,
+      "observed": true,
+      "agree": true
+     },
+     "pick": {
+      "spotId": "elafonisi",
+      "verdict": "avoid",
+      "window": {
+       "start": 8,
+       "end": 12
+      },
+      "gustInWindow": false,
+      "held": false
+     }
     }
    ]
   },
@@ -857,57 +857,18 @@
    "id": "paleochora",
    "name": "Paleochora (NOA)",
    "days": 30,
-   "from": "2026-11-11",
-   "to": "2026-12-10",
+   "from": "2026-11-12",
+   "to": "2026-12-11",
    "gustMae": 6.8,
    "gustWithin10Rate": 0.73,
    "gustBfWithin1Rate": 0.83,
    "avgWindMae": 5.1,
-   "dirWithin45Rate": 0.87,
+   "dirWithin45Rate": 0.83,
    "tempMaxMae": 1.6,
    "rainAgreeRate": 0.9,
    "picks": 30,
    "picksHeld": 27,
    "recent": [
-    {
-     "date": "2026-12-04",
-     "wind": {
-      "forecastAvg": 26.1,
-      "observedAvg": 10,
-      "forecastDir": 19,
-      "observedDir": 45,
-      "dirDiff": 26
-     },
-     "gust": {
-      "forecastMax": 67.3,
-      "forecastHour": 14,
-      "observedMax": 48.3,
-      "observedHour": 13,
-      "withinHours": 1
-     },
-     "temp": {
-      "forecastMax": 14,
-      "observedMax": 16,
-      "forecastMin": 10.8,
-      "observedMin": 11.1
-     },
-     "rain": {
-      "forecastSumMm": 1.3,
-      "forecastProbMax": 70,
-      "observed": false,
-      "agree": false
-     },
-     "pick": {
-      "spotId": "paleochora-sandy",
-      "verdict": "avoid",
-      "window": {
-       "start": 8,
-       "end": 12
-      },
-      "gustInWindow": false,
-      "held": true
-     }
-    },
     {
      "date": "2026-12-05",
      "wind": {
@@ -1141,6 +1102,45 @@
       "gustInWindow": false,
       "held": true
      }
+    },
+    {
+     "date": "2026-12-11",
+     "wind": {
+      "forecastAvg": 10.8,
+      "observedAvg": 9.8,
+      "forecastDir": 254,
+      "observedDir": 315,
+      "dirDiff": 61
+     },
+     "gust": {
+      "forecastMax": 42.1,
+      "forecastHour": 0,
+      "observedMax": 38.6,
+      "observedHour": 1,
+      "withinHours": 1
+     },
+     "temp": {
+      "forecastMax": 15.9,
+      "observedMax": 19.1,
+      "forecastMin": 14.3,
+      "observedMin": 13.9
+     },
+     "rain": {
+      "forecastSumMm": 12.9,
+      "forecastProbMax": 98,
+      "observed": true,
+      "agree": true
+     },
+     "pick": {
+      "spotId": "paleochora-sandy",
+      "verdict": "avoid",
+      "window": {
+       "start": 8,
+       "end": 12
+      },
+      "gustInWindow": false,
+      "held": true
+     }
     }
    ]
   },
@@ -1148,57 +1148,18 @@
    "id": "kissamos",
    "name": "Kissamos (NOA)",
    "days": 30,
-   "from": "2026-11-11",
-   "to": "2026-12-10",
-   "gustMae": 12.4,
+   "from": "2026-11-12",
+   "to": "2026-12-11",
+   "gustMae": 12.2,
    "gustWithin10Rate": 0.37,
-   "gustBfWithin1Rate": 0.7,
+   "gustBfWithin1Rate": 0.73,
    "avgWindMae": 13,
    "dirWithin45Rate": 0.7,
-   "tempMaxMae": 1,
-   "rainAgreeRate": 0.87,
+   "tempMaxMae": 1.1,
+   "rainAgreeRate": 0.83,
    "picks": 30,
-   "picksHeld": 26,
+   "picksHeld": 25,
    "recent": [
-    {
-     "date": "2026-12-04",
-     "wind": {
-      "forecastAvg": 30.8,
-      "observedAvg": 12.6,
-      "forecastDir": 26,
-      "observedDir": 67.5,
-      "dirDiff": 42
-     },
-     "gust": {
-      "forecastMax": 53.3,
-      "forecastHour": 4,
-      "observedMax": 38.6,
-      "observedHour": 6,
-      "withinHours": 2
-     },
-     "temp": {
-      "forecastMax": 14.3,
-      "observedMax": 15.4,
-      "forecastMin": 12.7,
-      "observedMin": 11.3
-     },
-     "rain": {
-      "forecastSumMm": 0.3,
-      "forecastProbMax": 20,
-      "observed": false,
-      "agree": true
-     },
-     "pick": {
-      "spotId": "balos",
-      "verdict": "avoid",
-      "window": {
-       "start": 13,
-       "end": 17
-      },
-      "gustInWindow": false,
-      "held": true
-     }
-    },
     {
      "date": "2026-12-05",
      "wind": {
@@ -1431,6 +1392,45 @@
       },
       "gustInWindow": false,
       "held": true
+     }
+    },
+    {
+     "date": "2026-12-11",
+     "wind": {
+      "forecastAvg": 20,
+      "observedAvg": 5.4,
+      "forecastDir": 239,
+      "observedDir": 270,
+      "dirDiff": 31
+     },
+     "gust": {
+      "forecastMax": 38.2,
+      "forecastHour": 6,
+      "observedMax": 27.4,
+      "observedHour": 13,
+      "withinHours": 7
+     },
+     "temp": {
+      "forecastMax": 16.9,
+      "observedMax": 19.2,
+      "forecastMin": 14.7,
+      "observedMin": 12.4
+     },
+     "rain": {
+      "forecastSumMm": 0,
+      "forecastProbMax": 13,
+      "observed": true,
+      "agree": false
+     },
+     "pick": {
+      "spotId": "balos",
+      "verdict": "avoid",
+      "window": {
+       "start": 8,
+       "end": 12
+      },
+      "gustInWindow": false,
+      "held": false
      }
     }
    ]
