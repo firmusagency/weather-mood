@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-14T03:35:20.642Z",
+ "updatedAt": "2026-12-14T17:55:15.326Z",
  "station": {
   "id": "LGSA",
   "name": "Chania airport (Akrotiri)",
@@ -566,57 +566,18 @@
    "id": "elafonisi",
    "name": "Elafonisi (NOA)",
    "days": 30,
-   "from": "2026-11-07",
-   "to": "2026-12-12",
+   "from": "2026-11-08",
+   "to": "2026-12-13",
    "gustMae": 9.8,
    "gustWithin10Rate": 0.63,
    "gustBfWithin1Rate": 0.83,
-   "avgWindMae": 9,
+   "avgWindMae": 8.8,
    "dirWithin45Rate": 0.67,
    "tempMaxMae": 1.3,
    "rainAgreeRate": 0.87,
    "picks": 30,
    "picksHeld": 25,
    "recent": [
-    {
-     "date": "2026-11-30",
-     "wind": {
-      "forecastAvg": 34.3,
-      "observedAvg": 23.4,
-      "forecastDir": 22,
-      "observedDir": 0,
-      "dirDiff": 22
-     },
-     "gust": {
-      "forecastMax": 94,
-      "forecastHour": 16,
-      "observedMax": 75.6,
-      "observedHour": 10,
-      "withinHours": 6
-     },
-     "temp": {
-      "forecastMax": 16.8,
-      "observedMax": 15.7,
-      "forecastMin": 13.8,
-      "observedMin": 12.2
-     },
-     "rain": {
-      "forecastSumMm": 4.7,
-      "forecastProbMax": 100,
-      "observed": true,
-      "agree": true
-     },
-     "pick": {
-      "spotId": "elafonisi",
-      "verdict": "avoid",
-      "window": {
-       "start": 13,
-       "end": 17
-      },
-      "gustInWindow": false,
-      "held": true
-     }
-    },
     {
      "date": "2026-12-01",
      "wind": {
@@ -849,6 +810,45 @@
       },
       "gustInWindow": false,
       "held": false
+     }
+    },
+    {
+     "date": "2026-12-13",
+     "wind": {
+      "forecastAvg": 18.8,
+      "observedAvg": 14.4,
+      "forecastDir": 14,
+      "observedDir": 22.5,
+      "dirDiff": 9
+     },
+     "gust": {
+      "forecastMax": 52.6,
+      "forecastHour": 13,
+      "observedMax": 45.1,
+      "observedHour": 15,
+      "withinHours": 2
+     },
+     "temp": {
+      "forecastMax": 15.2,
+      "observedMax": 15.4,
+      "forecastMin": 11.5,
+      "observedMin": 10.9
+     },
+     "rain": {
+      "forecastSumMm": 6.6,
+      "forecastProbMax": 98,
+      "observed": true,
+      "agree": true
+     },
+     "pick": {
+      "spotId": "elafonisi",
+      "verdict": "avoid",
+      "window": {
+       "start": 13,
+       "end": 17
+      },
+      "gustInWindow": true,
+      "held": true
      }
     }
    ]
