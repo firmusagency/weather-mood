@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-15T22:02:05.582Z",
+ "updatedAt": "2026-12-16T03:35:28.726Z",
  "station": {
   "id": "LGSA",
   "name": "Chania airport (Akrotiri)",
@@ -280,7 +280,7 @@
    "gustMae": 8.6,
    "gustWithin10Rate": 0.7,
    "gustBfWithin1Rate": 0.83,
-   "avgWindMae": 5.7,
+   "avgWindMae": 5.6,
    "dirWithin45Rate": 0.7,
    "tempMaxMae": 0.7,
    "rainAgreeRate": 0.83,
@@ -525,7 +525,7 @@
      "date": "2026-12-15",
      "wind": {
       "forecastAvg": 23.6,
-      "observedAvg": 15.7,
+      "observedAvg": 17,
       "forecastDir": 41,
       "observedDir": 22.5,
       "dirDiff": 18
@@ -816,7 +816,7 @@
      "date": "2026-12-15",
      "wind": {
       "forecastAvg": 21.5,
-      "observedAvg": 10.8,
+      "observedAvg": 12.1,
       "forecastDir": 25,
       "observedDir": 0,
       "dirDiff": 25
@@ -824,9 +824,9 @@
      "gust": {
       "forecastMax": 74.2,
       "forecastHour": 21,
-      "observedMax": 61.2,
-      "observedHour": 21,
-      "withinHours": 0
+      "observedMax": 62.8,
+      "observedHour": 23,
+      "withinHours": 2
      },
      "temp": {
       "forecastMax": 14.2,
@@ -1107,7 +1107,7 @@
      "date": "2026-12-15",
      "wind": {
       "forecastAvg": 20.1,
-      "observedAvg": 16,
+      "observedAvg": 16.2,
       "forecastDir": 26,
       "observedDir": 90,
       "dirDiff": 64
@@ -1398,7 +1398,7 @@
      "date": "2026-12-15",
      "wind": {
       "forecastAvg": 23.2,
-      "observedAvg": 8.1,
+      "observedAvg": 8.5,
       "forecastDir": 40,
       "observedDir": 67.5,
       "dirDiff": 28
