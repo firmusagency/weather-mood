@@ -1,119 +1,119 @@
 {
- "date": "2026-12-16",
- "checkedAt": "2026-12-16T03:51:42.376Z",
- "eveningGeneratedAt": "2026-12-15T15:42:50.959Z",
+ "date": "2026-12-17",
+ "checkedAt": "2026-12-17T03:52:49.293Z",
+ "eveningGeneratedAt": "2026-12-16T15:42:53.159Z",
  "changed": false,
  "byProfile": {
   "family": {
    "diff": {
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "profile": "family",
     "significant": false,
     "changes": [],
     "before": {
-     "date": "2026-12-16",
+     "date": "2026-12-17",
      "profile": "family",
-     "generatedAt": "2026-12-15T15:42:50.959Z",
+     "generatedAt": "2026-12-16T15:42:53.159Z",
      "picks": [
       {
        "spotId": "old-town",
        "verdict": "go",
-       "score": 84,
+       "score": 100,
        "window": {
-        "start": 18,
-        "end": 21
+        "start": 13,
+        "end": 16
+       }
+      },
+      {
+       "spotId": "botanical-park",
+       "verdict": "go",
+       "score": 94,
+       "window": {
+        "start": 13,
+        "end": 16
        }
       },
       {
        "spotId": "agia-triada",
        "verdict": "go",
-       "score": 79,
+       "score": 98,
        "window": {
-        "start": 16,
-        "end": 17
-       }
-      },
-      {
-       "spotId": "vamos",
-       "verdict": "go",
-       "score": 76,
-       "window": {
-        "start": 12,
-        "end": 15
+        "start": 15,
+        "end": 16
        }
       }
      ],
      "avoid": [
-      "falasarna",
-      "balos",
       "agia-marina",
-      "stavros"
+      "stavros",
+      "falasarna",
+      "balos"
      ],
      "wind": {
-      "bf": 6,
-      "dir": 40,
-      "gust": 87
+      "bf": 3,
+      "dir": 52,
+      "gust": 31
      },
-     "rainProbMax": 85,
-     "rainProbMaxRegion": 85,
+     "rainProbMax": 0,
+     "rainProbMaxRegion": 0,
      "rainCoast": null,
      "coasts": {
-      "ref-north": 3.3,
-      "ref-west": 3.8,
-      "ref-south": 0.9
+      "ref-north": 1.1,
+      "ref-west": 1,
+      "ref-south": 0.4
      }
     },
     "after": {
-     "date": "2026-12-16",
+     "date": "2026-12-17",
      "profile": "family",
-     "generatedAt": "2026-12-16T03:51:42.376Z",
+     "generatedAt": "2026-12-17T03:52:49.293Z",
      "picks": [
       {
        "spotId": "old-town",
        "verdict": "go",
+       "score": 99,
+       "window": {
+        "start": 13,
+        "end": 16
+       }
+      },
+      {
+       "spotId": "botanical-park",
+       "verdict": "go",
+       "score": 93,
+       "window": {
+        "start": 13,
+        "end": 16
+       }
+      },
+      {
+       "spotId": "theriso",
+       "verdict": "go",
        "score": 87,
        "window": {
-        "start": 18,
-        "end": 21
-       }
-      },
-      {
-       "spotId": "agia-triada",
-       "verdict": "go",
-       "score": 80,
-       "window": {
-        "start": 16,
-        "end": 17
-       }
-      },
-      {
-       "spotId": "vamos",
-       "verdict": "go",
-       "score": 77,
-       "window": {
-        "start": 14,
-        "end": 17
+        "start": 13,
+        "end": 16
        }
       }
      ],
      "avoid": [
+      "agia-marina",
+      "stavros",
       "falasarna",
-      "balos",
-      "elafonisi",
-      "agia-marina"
+      "balos"
      ],
      "wind": {
-      "bf": 6,
-      "dir": 41,
-      "gust": 88
+      "bf": 3,
+      "dir": 50,
+      "gust": 30
      },
-     "rainProbMax": 83,
-     "rainProbMaxRegion": 83,
+     "rainProbMax": 0,
+     "rainProbMaxRegion": 0,
      "rainCoast": null,
      "coasts": {
-      "ref-north": 3.2,
-      "ref-west": 3.8,
-      "ref-south": 1.1
+      "ref-north": 1.1,
+      "ref-west": 1,
+      "ref-south": 0.4
      }
     }
    },
@@ -121,114 +121,114 @@
   },
   "couple": {
    "diff": {
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "profile": "couple",
     "significant": false,
     "changes": [],
     "before": {
-     "date": "2026-12-16",
+     "date": "2026-12-17",
      "profile": "couple",
-     "generatedAt": "2026-12-15T15:42:50.959Z",
+     "generatedAt": "2026-12-16T15:42:53.159Z",
      "picks": [
       {
        "spotId": "old-town",
        "verdict": "go",
-       "score": 84,
+       "score": 100,
        "window": {
-        "start": 18,
-        "end": 21
+        "start": 13,
+        "end": 16
        }
       },
       {
-       "spotId": "polyrinia",
+       "spotId": "sfakia-ferry",
        "verdict": "go",
-       "score": 73,
+       "score": 100,
        "window": {
-        "start": 15,
-        "end": 17
+        "start": 10,
+        "end": 16
        }
       },
       {
-       "spotId": "agia-triada",
+       "spotId": "gouverneto-katholiko",
        "verdict": "go",
-       "score": 79,
+       "score": 100,
        "window": {
-        "start": 16,
-        "end": 17
+        "start": 8,
+        "end": 10
        }
       }
      ],
      "avoid": [
-      "falasarna",
-      "balos",
       "agia-marina",
-      "stavros"
+      "seitan-limania",
+      "falasarna",
+      "balos"
      ],
      "wind": {
-      "bf": 6,
-      "dir": 40,
-      "gust": 87
+      "bf": 3,
+      "dir": 52,
+      "gust": 31
      },
-     "rainProbMax": 85,
-     "rainProbMaxRegion": 85,
+     "rainProbMax": 0,
+     "rainProbMaxRegion": 0,
      "rainCoast": null,
      "coasts": {
-      "ref-north": 3.3,
-      "ref-west": 3.8,
-      "ref-south": 0.9
+      "ref-north": 1.1,
+      "ref-west": 1,
+      "ref-south": 0.4
      }
     },
     "after": {
-     "date": "2026-12-16",
+     "date": "2026-12-17",
      "profile": "couple",
-     "generatedAt": "2026-12-16T03:51:42.376Z",
+     "generatedAt": "2026-12-17T03:52:49.293Z",
      "picks": [
       {
        "spotId": "old-town",
        "verdict": "go",
-       "score": 87,
+       "score": 99,
        "window": {
-        "start": 18,
-        "end": 21
+        "start": 13,
+        "end": 16
        }
       },
       {
-       "spotId": "polyrinia",
+       "spotId": "sfakia-ferry",
        "verdict": "go",
-       "score": 74,
+       "score": 100,
        "window": {
-        "start": 15,
-        "end": 17
+        "start": 10,
+        "end": 16
        }
       },
       {
-       "spotId": "agia-triada",
+       "spotId": "gouverneto-katholiko",
        "verdict": "go",
-       "score": 80,
+       "score": 100,
        "window": {
-        "start": 16,
-        "end": 17
+        "start": 7,
+        "end": 9
        }
       }
      ],
      "avoid": [
-      "falasarna",
-      "balos",
       "agia-marina",
-      "stavros"
+      "seitan-limania",
+      "falasarna",
+      "balos"
      ],
      "wind": {
-      "bf": 6,
-      "dir": 41,
-      "gust": 88
+      "bf": 3,
+      "dir": 50,
+      "gust": 30
      },
-     "rainProbMax": 83,
-     "rainProbMaxRegion": 83,
+     "rainProbMax": 0,
+     "rainProbMaxRegion": 0,
      "rainCoast": null,
      "coasts": {
-      "ref-north": 3.2,
-      "ref-west": 3.8,
-      "ref-south": 1.1
+      "ref-north": 1.1,
+      "ref-west": 1,
+      "ref-south": 0.4
      }
     }
    },
@@ -236,114 +236,114 @@
   },
   "solo": {
    "diff": {
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "profile": "solo",
     "significant": false,
     "changes": [],
     "before": {
-     "date": "2026-12-16",
+     "date": "2026-12-17",
      "profile": "solo",
-     "generatedAt": "2026-12-15T15:42:50.959Z",
+     "generatedAt": "2026-12-16T15:42:53.159Z",
      "picks": [
       {
        "spotId": "old-town",
        "verdict": "go",
-       "score": 84,
+       "score": 100,
        "window": {
-        "start": 18,
-        "end": 21
+        "start": 13,
+        "end": 16
        }
       },
       {
-       "spotId": "agia-triada",
+       "spotId": "gouverneto-katholiko",
        "verdict": "go",
-       "score": 79,
+       "score": 100,
        "window": {
-        "start": 16,
-        "end": 17
+        "start": 8,
+        "end": 10
        }
       },
       {
-       "spotId": "polyrinia",
+       "spotId": "sfakia-ferry",
        "verdict": "go",
-       "score": 73,
+       "score": 100,
        "window": {
-        "start": 15,
-        "end": 17
+        "start": 10,
+        "end": 16
        }
       }
      ],
      "avoid": [
-      "falasarna",
-      "balos",
       "agia-marina",
-      "stavros"
+      "seitan-limania",
+      "falasarna",
+      "balos"
      ],
      "wind": {
-      "bf": 6,
-      "dir": 40,
-      "gust": 87
+      "bf": 3,
+      "dir": 52,
+      "gust": 31
      },
-     "rainProbMax": 85,
-     "rainProbMaxRegion": 85,
+     "rainProbMax": 0,
+     "rainProbMaxRegion": 0,
      "rainCoast": null,
      "coasts": {
-      "ref-north": 3.3,
-      "ref-west": 3.8,
-      "ref-south": 0.9
+      "ref-north": 1.1,
+      "ref-west": 1,
+      "ref-south": 0.4
      }
     },
     "after": {
-     "date": "2026-12-16",
+     "date": "2026-12-17",
      "profile": "solo",
-     "generatedAt": "2026-12-16T03:51:42.376Z",
+     "generatedAt": "2026-12-17T03:52:49.293Z",
      "picks": [
       {
        "spotId": "old-town",
        "verdict": "go",
-       "score": 87,
+       "score": 99,
        "window": {
-        "start": 18,
-        "end": 21
+        "start": 13,
+        "end": 16
        }
       },
       {
-       "spotId": "agia-triada",
+       "spotId": "gouverneto-katholiko",
        "verdict": "go",
-       "score": 80,
+       "score": 100,
        "window": {
-        "start": 16,
-        "end": 17
+        "start": 7,
+        "end": 9
        }
       },
       {
-       "spotId": "polyrinia",
+       "spotId": "sfakia-ferry",
        "verdict": "go",
-       "score": 74,
+       "score": 100,
        "window": {
-        "start": 15,
-        "end": 17
+        "start": 10,
+        "end": 16
        }
       }
      ],
      "avoid": [
-      "falasarna",
-      "balos",
       "agia-marina",
-      "stavros"
+      "seitan-limania",
+      "falasarna",
+      "balos"
      ],
      "wind": {
-      "bf": 6,
-      "dir": 41,
-      "gust": 88
+      "bf": 3,
+      "dir": 50,
+      "gust": 30
      },
-     "rainProbMax": 83,
-     "rainProbMaxRegion": 83,
+     "rainProbMax": 0,
+     "rainProbMaxRegion": 0,
      "rainCoast": null,
      "coasts": {
-      "ref-north": 3.2,
-      "ref-west": 3.8,
-      "ref-south": 1.1
+      "ref-north": 1.1,
+      "ref-west": 1,
+      "ref-south": 0.4
      }
     }
    },
@@ -351,114 +351,114 @@
   },
   "active": {
    "diff": {
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "profile": "active",
     "significant": false,
     "changes": [],
     "before": {
-     "date": "2026-12-16",
+     "date": "2026-12-17",
      "profile": "active",
-     "generatedAt": "2026-12-15T15:42:50.959Z",
+     "generatedAt": "2026-12-16T15:42:53.159Z",
      "picks": [
       {
-       "spotId": "maritime-museum",
+       "spotId": "gouverneto-katholiko",
        "verdict": "go",
        "score": 100,
        "window": {
-        "start": 9,
-        "end": 11
+        "start": 8,
+        "end": 10
        }
       },
       {
-       "spotId": "gouverneto-katholiko",
-       "verdict": "caution",
-       "score": 69,
-       "window": {
-        "start": 15,
-        "end": 17
-       }
-      },
-      {
-       "spotId": "vamos",
+       "spotId": "old-town",
        "verdict": "go",
-       "score": 76,
+       "score": 100,
        "window": {
-        "start": 12,
-        "end": 15
+        "start": 13,
+        "end": 16
+       }
+      },
+      {
+       "spotId": "sfakia-ferry",
+       "verdict": "go",
+       "score": 100,
+       "window": {
+        "start": 10,
+        "end": 16
        }
       }
      ],
      "avoid": [
+      "agia-marina",
       "falasarna",
       "balos",
-      "agia-marina",
-      "stavros"
+      "elafonisi"
      ],
      "wind": {
-      "bf": 6,
-      "dir": 40,
-      "gust": 87
+      "bf": 3,
+      "dir": 52,
+      "gust": 31
      },
-     "rainProbMax": 85,
-     "rainProbMaxRegion": 85,
+     "rainProbMax": 0,
+     "rainProbMaxRegion": 0,
      "rainCoast": null,
      "coasts": {
-      "ref-north": 3.3,
-      "ref-west": 3.8,
-      "ref-south": 0.9
+      "ref-north": 1.1,
+      "ref-west": 1,
+      "ref-south": 0.4
      }
     },
     "after": {
-     "date": "2026-12-16",
+     "date": "2026-12-17",
      "profile": "active",
-     "generatedAt": "2026-12-16T03:51:42.376Z",
+     "generatedAt": "2026-12-17T03:52:49.293Z",
      "picks": [
       {
-       "spotId": "maritime-museum",
+       "spotId": "gouverneto-katholiko",
        "verdict": "go",
        "score": 100,
        "window": {
-        "start": 9,
-        "end": 11
+        "start": 7,
+        "end": 9
        }
       },
       {
-       "spotId": "agia-triada",
+       "spotId": "sfakia-ferry",
        "verdict": "go",
-       "score": 80,
+       "score": 100,
        "window": {
-        "start": 16,
-        "end": 17
+        "start": 10,
+        "end": 16
        }
       },
       {
-       "spotId": "vamos",
+       "spotId": "old-town",
        "verdict": "go",
-       "score": 77,
+       "score": 99,
        "window": {
-        "start": 14,
-        "end": 17
+        "start": 13,
+        "end": 16
        }
       }
      ],
      "avoid": [
+      "agia-marina",
       "falasarna",
       "balos",
-      "agia-marina",
-      "stavros"
+      "elafonisi"
      ],
      "wind": {
-      "bf": 6,
-      "dir": 41,
-      "gust": 88
+      "bf": 3,
+      "dir": 50,
+      "gust": 30
      },
-     "rainProbMax": 83,
-     "rainProbMaxRegion": 83,
+     "rainProbMax": 0,
+     "rainProbMaxRegion": 0,
      "rainCoast": null,
      "coasts": {
-      "ref-north": 3.2,
-      "ref-west": 3.8,
-      "ref-south": 1.1
+      "ref-north": 1.1,
+      "ref-west": 1,
+      "ref-south": 0.4
      }
     }
    },
@@ -466,114 +466,114 @@
   },
   "senior": {
    "diff": {
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "profile": "senior",
     "significant": false,
     "changes": [],
     "before": {
-     "date": "2026-12-16",
+     "date": "2026-12-17",
      "profile": "senior",
-     "generatedAt": "2026-12-15T15:42:50.959Z",
+     "generatedAt": "2026-12-16T15:42:53.159Z",
      "picks": [
       {
        "spotId": "old-town",
        "verdict": "go",
-       "score": 84,
+       "score": 100,
        "window": {
-        "start": 18,
-        "end": 21
+        "start": 13,
+        "end": 16
        }
       },
       {
        "spotId": "agia-triada",
        "verdict": "go",
-       "score": 79,
+       "score": 98,
        "window": {
-        "start": 16,
-        "end": 17
+        "start": 15,
+        "end": 16
        }
       },
       {
        "spotId": "vamos",
        "verdict": "go",
-       "score": 76,
+       "score": 94,
        "window": {
-        "start": 12,
-        "end": 15
+        "start": 13,
+        "end": 16
        }
       }
      ],
      "avoid": [
-      "falasarna",
       "agia-marina",
       "stavros",
+      "falasarna",
       "elafonisi"
      ],
      "wind": {
-      "bf": 6,
-      "dir": 40,
-      "gust": 87
+      "bf": 3,
+      "dir": 52,
+      "gust": 31
      },
-     "rainProbMax": 85,
-     "rainProbMaxRegion": 85,
+     "rainProbMax": 0,
+     "rainProbMaxRegion": 0,
      "rainCoast": null,
      "coasts": {
-      "ref-north": 3.3,
-      "ref-west": 3.8,
-      "ref-south": 0.9
+      "ref-north": 1.1,
+      "ref-west": 1,
+      "ref-south": 0.4
      }
     },
     "after": {
-     "date": "2026-12-16",
+     "date": "2026-12-17",
      "profile": "senior",
-     "generatedAt": "2026-12-16T03:51:42.376Z",
+     "generatedAt": "2026-12-17T03:52:49.293Z",
      "picks": [
       {
        "spotId": "old-town",
        "verdict": "go",
-       "score": 87,
+       "score": 99,
        "window": {
-        "start": 18,
-        "end": 21
-       }
-      },
-      {
-       "spotId": "agia-triada",
-       "verdict": "go",
-       "score": 80,
-       "window": {
-        "start": 16,
-        "end": 17
+        "start": 13,
+        "end": 16
        }
       },
       {
        "spotId": "vamos",
        "verdict": "go",
-       "score": 77,
+       "score": 94,
        "window": {
-        "start": 14,
-        "end": 17
+        "start": 13,
+        "end": 16
+       }
+      },
+      {
+       "spotId": "agia-triada",
+       "verdict": "go",
+       "score": 96,
+       "window": {
+        "start": 13,
+        "end": 14
        }
       }
      ],
      "avoid": [
-      "falasarna",
       "agia-marina",
       "stavros",
+      "falasarna",
       "elafonisi"
      ],
      "wind": {
-      "bf": 6,
-      "dir": 41,
-      "gust": 88
+      "bf": 3,
+      "dir": 50,
+      "gust": 30
      },
-     "rainProbMax": 83,
-     "rainProbMaxRegion": 83,
+     "rainProbMax": 0,
+     "rainProbMaxRegion": 0,
      "rainCoast": null,
      "coasts": {
-      "ref-north": 3.2,
-      "ref-west": 3.8,
-      "ref-south": 1.1
+      "ref-north": 1.1,
+      "ref-west": 1,
+      "ref-south": 0.4
      }
     }
    },
@@ -581,30 +581,39 @@
   },
   "nocar": {
    "diff": {
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "profile": "nocar",
     "significant": false,
     "changes": [],
     "before": {
-     "date": "2026-12-16",
+     "date": "2026-12-17",
      "profile": "nocar",
-     "generatedAt": "2026-12-15T15:42:50.959Z",
+     "generatedAt": "2026-12-16T15:42:53.159Z",
      "picks": [
       {
        "spotId": "old-town",
        "verdict": "go",
-       "score": 84,
+       "score": 100,
        "window": {
-        "start": 18,
-        "end": 21
+        "start": 13,
+        "end": 16
        }
       },
       {
        "spotId": "sfakia-ferry",
-       "verdict": "caution",
-       "score": 69,
+       "verdict": "go",
+       "score": 100,
        "window": {
         "start": 10,
+        "end": 16
+       }
+      },
+      {
+       "spotId": "sougia",
+       "verdict": "caution",
+       "score": 60,
+       "window": {
+        "start": 12,
         "end": 16
        }
       }
@@ -614,40 +623,49 @@
       "stavros"
      ],
      "wind": {
-      "bf": 6,
-      "dir": 40,
-      "gust": 87
+      "bf": 3,
+      "dir": 52,
+      "gust": 31
      },
-     "rainProbMax": 85,
-     "rainProbMaxRegion": 85,
+     "rainProbMax": 0,
+     "rainProbMaxRegion": 0,
      "rainCoast": null,
      "coasts": {
-      "ref-north": 3.3,
-      "ref-west": 3.8,
-      "ref-south": 0.9
+      "ref-north": 1.1,
+      "ref-west": 1,
+      "ref-south": 0.4
      }
     },
     "after": {
-     "date": "2026-12-16",
+     "date": "2026-12-17",
      "profile": "nocar",
-     "generatedAt": "2026-12-16T03:51:42.376Z",
+     "generatedAt": "2026-12-17T03:52:49.293Z",
      "picks": [
       {
        "spotId": "old-town",
        "verdict": "go",
-       "score": 87,
+       "score": 99,
        "window": {
-        "start": 18,
-        "end": 21
+        "start": 13,
+        "end": 16
        }
       },
       {
        "spotId": "sfakia-ferry",
-       "verdict": "caution",
-       "score": 69,
+       "verdict": "go",
+       "score": 100,
        "window": {
         "start": 10,
         "end": 16
+       }
+      },
+      {
+       "spotId": "sougia",
+       "verdict": "caution",
+       "score": 59,
+       "window": {
+        "start": 13,
+        "end": 17
        }
       }
      ],
@@ -656,17 +674,17 @@
       "stavros"
      ],
      "wind": {
-      "bf": 6,
-      "dir": 41,
-      "gust": 88
+      "bf": 3,
+      "dir": 50,
+      "gust": 30
      },
-     "rainProbMax": 83,
-     "rainProbMaxRegion": 83,
+     "rainProbMax": 0,
+     "rainProbMaxRegion": 0,
      "rainCoast": null,
      "coasts": {
-      "ref-north": 3.2,
-      "ref-west": 3.8,
-      "ref-south": 1.1
+      "ref-north": 1.1,
+      "ref-west": 1,
+      "ref-south": 0.4
      }
     }
    },
@@ -674,114 +692,106 @@
   },
   "winter": {
    "diff": {
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "profile": "winter",
     "significant": false,
     "changes": [],
     "before": {
-     "date": "2026-12-16",
+     "date": "2026-12-17",
      "profile": "winter",
-     "generatedAt": "2026-12-15T15:42:50.959Z",
+     "generatedAt": "2026-12-16T15:42:53.159Z",
      "picks": [
       {
-       "spotId": "maritime-museum",
+       "spotId": "falasarna",
+       "verdict": "go",
+       "score": 98,
+       "window": {
+        "start": 12,
+        "end": 16
+       }
+      },
+      {
+       "spotId": "marathi",
        "verdict": "go",
        "score": 100,
        "window": {
-        "start": 9,
-        "end": 11
+        "start": 12,
+        "end": 16
        }
       },
       {
        "spotId": "tersanas",
-       "verdict": "caution",
-       "score": 68,
-       "window": {
-        "start": 13,
-        "end": 17
-       }
-      },
-      {
-       "spotId": "polyrinia",
        "verdict": "go",
-       "score": 73,
+       "score": 100,
        "window": {
-        "start": 15,
-        "end": 17
+        "start": 12,
+        "end": 16
        }
       }
      ],
      "avoid": [
-      "falasarna",
-      "balos",
-      "agia-marina",
-      "stavros"
+      "agia-marina"
      ],
      "wind": {
-      "bf": 6,
-      "dir": 40,
-      "gust": 87
+      "bf": 3,
+      "dir": 52,
+      "gust": 31
      },
-     "rainProbMax": 85,
-     "rainProbMaxRegion": 85,
+     "rainProbMax": 0,
+     "rainProbMaxRegion": 0,
      "rainCoast": null,
      "coasts": {
-      "ref-north": 3.3,
-      "ref-west": 3.8,
-      "ref-south": 0.9
+      "ref-north": 1.1,
+      "ref-west": 1,
+      "ref-south": 0.4
      }
     },
     "after": {
-     "date": "2026-12-16",
+     "date": "2026-12-17",
      "profile": "winter",
-     "generatedAt": "2026-12-16T03:51:42.376Z",
+     "generatedAt": "2026-12-17T03:52:49.293Z",
      "picks": [
       {
-       "spotId": "maritime-museum",
+       "spotId": "falasarna",
+       "verdict": "go",
+       "score": 97,
+       "window": {
+        "start": 12,
+        "end": 16
+       }
+      },
+      {
+       "spotId": "marathi",
        "verdict": "go",
        "score": 100,
        "window": {
-        "start": 9,
-        "end": 11
+        "start": 12,
+        "end": 16
        }
       },
       {
-       "spotId": "tersanas",
-       "verdict": "caution",
-       "score": 69,
-       "window": {
-        "start": 13,
-        "end": 17
-       }
-      },
-      {
-       "spotId": "polyrinia",
+       "spotId": "elafonisi",
        "verdict": "go",
-       "score": 74,
+       "score": 100,
        "window": {
-        "start": 15,
-        "end": 17
+        "start": 12,
+        "end": 16
        }
       }
      ],
-     "avoid": [
-      "falasarna",
-      "balos",
-      "agia-marina",
-      "stavros"
-     ],
+     "avoid": [],
      "wind": {
-      "bf": 6,
-      "dir": 41,
-      "gust": 88
+      "bf": 3,
+      "dir": 50,
+      "gust": 30
      },
-     "rainProbMax": 83,
-     "rainProbMaxRegion": 83,
+     "rainProbMax": 0,
+     "rainProbMaxRegion": 0,
      "rainCoast": null,
      "coasts": {
-      "ref-north": 3.2,
-      "ref-west": 3.8,
-      "ref-south": 1.1
+      "ref-north": 1.1,
+      "ref-west": 1,
+      "ref-south": 0.4
      }
     }
    },
