@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T09:01:41.123Z",
+ "updatedAt": "2026-12-20T04:05:21.796Z",
  "total": 0,
  "from": null,
  "to": null,
@@ -9,21 +9,17 @@
  "recent": [],
  "visits": {
   "days": 30,
-  "total": 19,
+  "total": 18,
   "byView": {
-   "phone": 19
+   "phone": 18
   },
   "byLang": {
-   "el": 19
+   "el": 18
   },
   "byProfile": {
-   "couple": 19
+   "couple": 18
   },
   "perDay": [
-   {
-    "date": "2026-11-19",
-    "n": 1
-   },
    {
     "date": "2026-11-21",
     "n": 1
