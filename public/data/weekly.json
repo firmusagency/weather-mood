@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-14T05:40:20.634Z",
+ "generatedAt": "2026-12-21T05:40:23.851Z",
  "property": {
   "id": "demo-alkyoni",
   "name": "Alkyoni Suites"
  },
- "weekStart": "2026-12-07",
- "weekEnd": "2026-12-13",
+ "weekStart": "2026-12-14",
+ "weekEnd": "2026-12-20",
  "visits": {
   "total": 4,
   "prev": 4,
@@ -20,16 +20,20 @@
   },
   "perDay": [
    {
-    "date": "2026-12-07",
+    "date": "2026-12-14",
     "n": 1
    },
    {
-    "date": "2026-12-08",
+    "date": "2026-12-16",
     "n": 1
    },
    {
-    "date": "2026-12-09",
-    "n": 2
+    "date": "2026-12-17",
+    "n": 1
+   },
+   {
+    "date": "2026-12-18",
+    "n": 1
    }
   ],
   "devices": 1
@@ -46,27 +50,27 @@
  "picks": [
   {
    "spotId": "old-town",
-   "days": 7
-  },
-  {
-   "spotId": "botanical-park",
-   "days": 7
-  },
-  {
-   "spotId": "theriso",
-   "days": 5
-  },
-  {
-   "spotId": "chrysoskalitissa",
-   "days": 3
+   "days": 6
   },
   {
    "spotId": "aptera",
+   "days": 5
+  },
+  {
+   "spotId": "botanical-park",
+   "days": 5
+  },
+  {
+   "spotId": "sfakia-ferry",
+   "days": 4
+  },
+  {
+   "spotId": "agia-triada",
    "days": 3
   },
   {
-   "spotId": "gouverneto-katholiko",
-   "days": 2
+   "spotId": "theriso",
+   "days": 3
   }
  ],
  "planBDays": 0,
@@ -74,7 +78,7 @@
  "accuracy": {
   "days": 30,
   "bfWithin1Rate": 0.93,
-  "windMae": 4.6,
+  "windMae": 4.4,
   "picksHeld": 254,
   "picks": 255,
   "stationDays": 120
