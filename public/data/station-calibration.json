@@ -1,14 +1,14 @@
 {
- "updatedAt": "2026-12-20T08:40:38.353Z",
+ "updatedAt": "2026-12-21T03:35:22.291Z",
  "minDays": 30,
  "stations": [
   {
    "station": "falasarna",
    "name": "Falasarna (NOA)",
-   "days": 59,
+   "days": 60,
    "medianRatio": 1.1,
    "underShare": 0.73,
-   "corr": 0.86,
+   "corr": 0.87,
    "status": "applied",
    "gustFactor": 1.1,
    "spots": [
@@ -18,8 +18,8 @@
   {
    "station": "elafonisi",
    "name": "Elafonisi (NOA)",
-   "days": 57,
-   "medianRatio": 0.75,
+   "days": 58,
+   "medianRatio": 0.77,
    "underShare": 0.14,
    "corr": 0.89,
    "status": "reads-low",
@@ -48,8 +48,8 @@
    "name": "Kissamos (NOA)",
    "days": 60,
    "medianRatio": 0.73,
-   "underShare": 0.08,
-   "corr": 0.86,
+   "underShare": 0.1,
+   "corr": 0.82,
    "status": "reads-low",
    "gustFactor": 1,
    "spots": [
