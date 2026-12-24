@@ -1,331 +1,323 @@
 {
- "date": "2026-12-24",
- "generatedAt": "2026-12-23T15:42:52.030Z",
- "basedOn": "2026-12-23T15:42:50.780Z",
+ "date": "2026-12-25",
+ "generatedAt": "2026-12-24T15:42:05.565Z",
+ "basedOn": "2026-12-24T15:42:03.571Z",
  "property": {
   "id": "demo-alkyoni",
   "name": "Alkyoni Suites"
  },
  "plans": {
   "family": {
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "profile": "family",
-   "generatedAt": "2026-12-23T15:42:52.030Z",
+   "generatedAt": "2026-12-24T15:42:05.565Z",
    "picks": [
     {
      "spotId": "old-town",
      "verdict": "go",
-     "score": 100,
+     "score": 96,
      "window": {
-      "start": 9,
-      "end": 12
+      "start": 10,
+      "end": 13
      }
     },
     {
      "spotId": "botanical-park",
      "verdict": "go",
-     "score": 99,
+     "score": 92,
      "window": {
       "start": 10,
       "end": 13
-     }
-    },
-    {
-     "spotId": "theriso",
-     "verdict": "go",
-     "score": 91,
-     "window": {
-      "start": 10,
-      "end": 13
-     }
-    }
-   ],
-   "avoid": [
-    "falasarna",
-    "frangokastello",
-    "elafonisi",
-    "balos"
-   ],
-   "wind": {
-    "bf": 2,
-    "dir": 34,
-    "gust": 28
-   },
-   "rainProbMax": 78,
-   "rainProbMaxRegion": 95,
-   "rainCoast": null,
-   "coasts": {
-    "ref-north": 0.8,
-    "ref-west": 0.7,
-    "ref-south": 0.7
-   }
-  },
-  "couple": {
-   "date": "2026-12-24",
-   "profile": "couple",
-   "generatedAt": "2026-12-23T15:42:52.030Z",
-   "picks": [
-    {
-     "spotId": "old-town",
-     "verdict": "go",
-     "score": 100,
-     "window": {
-      "start": 9,
-      "end": 12
-     }
-    },
-    {
-     "spotId": "aptera",
-     "verdict": "go",
-     "score": 100,
-     "window": {
-      "start": 11,
-      "end": 13
-     }
-    },
-    {
-     "spotId": "chrysoskalitissa",
-     "verdict": "go",
-     "score": 100,
-     "window": {
-      "start": 8,
-      "end": 9
-     }
-    }
-   ],
-   "avoid": [
-    "seitan-limania",
-    "falasarna",
-    "frangokastello",
-    "balos"
-   ],
-   "wind": {
-    "bf": 2,
-    "dir": 34,
-    "gust": 28
-   },
-   "rainProbMax": 78,
-   "rainProbMaxRegion": 95,
-   "rainCoast": null,
-   "coasts": {
-    "ref-north": 0.8,
-    "ref-west": 0.7,
-    "ref-south": 0.7
-   }
-  },
-  "solo": {
-   "date": "2026-12-24",
-   "profile": "solo",
-   "generatedAt": "2026-12-23T15:42:52.030Z",
-   "picks": [
-    {
-     "spotId": "old-town",
-     "verdict": "go",
-     "score": 100,
-     "window": {
-      "start": 9,
-      "end": 12
-     }
-    },
-    {
-     "spotId": "aptera",
-     "verdict": "go",
-     "score": 100,
-     "window": {
-      "start": 11,
-      "end": 13
-     }
-    },
-    {
-     "spotId": "sfakia-ferry",
-     "verdict": "go",
-     "score": 97,
-     "window": {
-      "start": 10,
-      "end": 16
-     }
-    }
-   ],
-   "avoid": [
-    "seitan-limania",
-    "falasarna",
-    "frangokastello",
-    "balos"
-   ],
-   "wind": {
-    "bf": 2,
-    "dir": 34,
-    "gust": 28
-   },
-   "rainProbMax": 78,
-   "rainProbMaxRegion": 95,
-   "rainCoast": null,
-   "coasts": {
-    "ref-north": 0.8,
-    "ref-west": 0.7,
-    "ref-south": 0.7
-   }
-  },
-  "active": {
-   "date": "2026-12-24",
-   "profile": "active",
-   "generatedAt": "2026-12-23T15:42:52.030Z",
-   "picks": [
-    {
-     "spotId": "old-town",
-     "verdict": "go",
-     "score": 100,
-     "window": {
-      "start": 9,
-      "end": 12
-     }
-    },
-    {
-     "spotId": "chrysoskalitissa",
-     "verdict": "go",
-     "score": 100,
-     "window": {
-      "start": 8,
-      "end": 9
-     }
-    },
-    {
-     "spotId": "aptera",
-     "verdict": "go",
-     "score": 100,
-     "window": {
-      "start": 11,
-      "end": 13
-     }
-    }
-   ],
-   "avoid": [
-    "seitan-limania",
-    "falasarna",
-    "balos",
-    "agia-marina"
-   ],
-   "wind": {
-    "bf": 2,
-    "dir": 34,
-    "gust": 28
-   },
-   "rainProbMax": 78,
-   "rainProbMaxRegion": 95,
-   "rainCoast": null,
-   "coasts": {
-    "ref-north": 0.8,
-    "ref-west": 0.7,
-    "ref-south": 0.7
-   }
-  },
-  "senior": {
-   "date": "2026-12-24",
-   "profile": "senior",
-   "generatedAt": "2026-12-23T15:42:52.030Z",
-   "picks": [
-    {
-     "spotId": "old-town",
-     "verdict": "go",
-     "score": 100,
-     "window": {
-      "start": 9,
-      "end": 12
      }
     },
     {
      "spotId": "vamos",
      "verdict": "go",
-     "score": 100,
+     "score": 98,
+     "window": {
+      "start": 11,
+      "end": 14
+     }
+    }
+   ],
+   "avoid": [
+    "falasarna",
+    "balos",
+    "elafonisi",
+    "agia-marina"
+   ],
+   "wind": {
+    "bf": 4,
+    "dir": 260,
+    "gust": 43
+   },
+   "rainProbMax": 8,
+   "rainProbMaxRegion": 100,
+   "rainCoast": "ref-west",
+   "coasts": {
+    "ref-north": 1.1,
+    "ref-west": 1.8,
+    "ref-south": 1.6
+   }
+  },
+  "couple": {
+   "date": "2026-12-25",
+   "profile": "couple",
+   "generatedAt": "2026-12-24T15:42:05.565Z",
+   "picks": [
+    {
+     "spotId": "aptera",
+     "verdict": "go",
+     "score": 98,
+     "window": {
+      "start": 11,
+      "end": 13
+     }
+    },
+    {
+     "spotId": "old-town",
+     "verdict": "go",
+     "score": 96,
      "window": {
       "start": 10,
       "end": 13
      }
     },
     {
-     "spotId": "agia-triada",
+     "spotId": "gouverneto-katholiko",
      "verdict": "go",
      "score": 100,
      "window": {
-      "start": 8,
+      "start": 7,
       "end": 9
      }
     }
    ],
    "avoid": [
     "falasarna",
-    "frangokastello",
+    "balos",
     "elafonisi",
     "agia-marina"
    ],
    "wind": {
-    "bf": 2,
-    "dir": 34,
-    "gust": 28
+    "bf": 4,
+    "dir": 260,
+    "gust": 43
    },
-   "rainProbMax": 78,
-   "rainProbMaxRegion": 95,
-   "rainCoast": null,
+   "rainProbMax": 8,
+   "rainProbMaxRegion": 100,
+   "rainCoast": "ref-west",
    "coasts": {
-    "ref-north": 0.8,
-    "ref-west": 0.7,
-    "ref-south": 0.7
+    "ref-north": 1.1,
+    "ref-west": 1.8,
+    "ref-south": 1.6
    }
   },
-  "nocar": {
-   "date": "2026-12-24",
-   "profile": "nocar",
-   "generatedAt": "2026-12-23T15:42:52.030Z",
+  "solo": {
+   "date": "2026-12-25",
+   "profile": "solo",
+   "generatedAt": "2026-12-24T15:42:05.565Z",
    "picks": [
     {
      "spotId": "old-town",
      "verdict": "go",
-     "score": 100,
-     "window": {
-      "start": 9,
-      "end": 12
-     }
-    },
-    {
-     "spotId": "sfakia-ferry",
-     "verdict": "go",
-     "score": 97,
+     "score": 96,
      "window": {
       "start": 10,
-      "end": 16
+      "end": 13
      }
     },
     {
-     "spotId": "stavros",
-     "verdict": "caution",
-     "score": 51,
+     "spotId": "gouverneto-katholiko",
+     "verdict": "go",
+     "score": 100,
      "window": {
-      "start": 9,
+      "start": 7,
+      "end": 9
+     }
+    },
+    {
+     "spotId": "aptera",
+     "verdict": "go",
+     "score": 98,
+     "window": {
+      "start": 11,
       "end": 13
      }
     }
    ],
    "avoid": [
+    "falasarna",
+    "balos",
+    "elafonisi",
     "agia-marina"
    ],
    "wind": {
-    "bf": 2,
-    "dir": 34,
-    "gust": 28
+    "bf": 4,
+    "dir": 260,
+    "gust": 43
    },
-   "rainProbMax": 78,
-   "rainProbMaxRegion": 95,
-   "rainCoast": null,
+   "rainProbMax": 8,
+   "rainProbMaxRegion": 100,
+   "rainCoast": "ref-west",
    "coasts": {
-    "ref-north": 0.8,
-    "ref-west": 0.7,
-    "ref-south": 0.7
+    "ref-north": 1.1,
+    "ref-west": 1.8,
+    "ref-south": 1.6
+   }
+  },
+  "active": {
+   "date": "2026-12-25",
+   "profile": "active",
+   "generatedAt": "2026-12-24T15:42:05.565Z",
+   "picks": [
+    {
+     "spotId": "gouverneto-katholiko",
+     "verdict": "go",
+     "score": 100,
+     "window": {
+      "start": 7,
+      "end": 9
+     }
+    },
+    {
+     "spotId": "old-town",
+     "verdict": "go",
+     "score": 96,
+     "window": {
+      "start": 10,
+      "end": 13
+     }
+    },
+    {
+     "spotId": "aptera",
+     "verdict": "go",
+     "score": 98,
+     "window": {
+      "start": 11,
+      "end": 13
+     }
+    }
+   ],
+   "avoid": [
+    "falasarna",
+    "balos",
+    "elafonisi",
+    "frangokastello"
+   ],
+   "wind": {
+    "bf": 4,
+    "dir": 260,
+    "gust": 43
+   },
+   "rainProbMax": 8,
+   "rainProbMaxRegion": 100,
+   "rainCoast": "ref-west",
+   "coasts": {
+    "ref-north": 1.1,
+    "ref-west": 1.8,
+    "ref-south": 1.6
+   }
+  },
+  "senior": {
+   "date": "2026-12-25",
+   "profile": "senior",
+   "generatedAt": "2026-12-24T15:42:05.565Z",
+   "picks": [
+    {
+     "spotId": "old-town",
+     "verdict": "go",
+     "score": 96,
+     "window": {
+      "start": 10,
+      "end": 13
+     }
+    },
+    {
+     "spotId": "vamos",
+     "verdict": "go",
+     "score": 98,
+     "window": {
+      "start": 11,
+      "end": 14
+     }
+    },
+    {
+     "spotId": "agia-triada",
+     "verdict": "go",
+     "score": 94,
+     "window": {
+      "start": 9,
+      "end": 10
+     }
+    }
+   ],
+   "avoid": [
+    "falasarna",
+    "elafonisi",
+    "agia-marina",
+    "frangokastello"
+   ],
+   "wind": {
+    "bf": 4,
+    "dir": 260,
+    "gust": 43
+   },
+   "rainProbMax": 8,
+   "rainProbMaxRegion": 100,
+   "rainCoast": "ref-west",
+   "coasts": {
+    "ref-north": 1.1,
+    "ref-west": 1.8,
+    "ref-south": 1.6
+   }
+  },
+  "nocar": {
+   "date": "2026-12-25",
+   "profile": "nocar",
+   "generatedAt": "2026-12-24T15:42:05.565Z",
+   "picks": [
+    {
+     "spotId": "old-town",
+     "verdict": "go",
+     "score": 96,
+     "window": {
+      "start": 10,
+      "end": 13
+     }
+    },
+    {
+     "spotId": "imbros",
+     "verdict": "caution",
+     "score": 69,
+     "window": {
+      "start": 10,
+      "end": 13
+     }
+    }
+   ],
+   "avoid": [
+    "agia-marina",
+    "stavros"
+   ],
+   "wind": {
+    "bf": 4,
+    "dir": 260,
+    "gust": 43
+   },
+   "rainProbMax": 8,
+   "rainProbMaxRegion": 100,
+   "rainCoast": "ref-west",
+   "coasts": {
+    "ref-north": 1.1,
+    "ref-west": 1.8,
+    "ref-south": 1.6
    }
   },
   "winter": {
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "profile": "winter",
-   "generatedAt": "2026-12-23T15:42:52.030Z",
+   "generatedAt": "2026-12-24T15:42:05.565Z",
    "picks": [
     {
      "spotId": "stavros",
@@ -337,84 +329,86 @@
      }
     },
     {
+     "spotId": "marathi",
+     "verdict": "go",
+     "score": 98,
+     "window": {
+      "start": 9,
+      "end": 13
+     }
+    },
+    {
      "spotId": "almyrida",
      "verdict": "go",
      "score": 96,
      "window": {
-      "start": 10,
-      "end": 14
-     }
-    },
-    {
-     "spotId": "marathi",
-     "verdict": "go",
-     "score": 92,
-     "window": {
-      "start": 8,
-      "end": 12
+      "start": 9,
+      "end": 13
      }
     }
    ],
    "avoid": [
-    "seitan-limania"
+    "falasarna",
+    "balos",
+    "elafonisi"
    ],
    "wind": {
-    "bf": 2,
-    "dir": 34,
-    "gust": 28
+    "bf": 4,
+    "dir": 260,
+    "gust": 43
    },
-   "rainProbMax": 78,
-   "rainProbMaxRegion": 95,
-   "rainCoast": null,
+   "rainProbMax": 8,
+   "rainProbMaxRegion": 100,
+   "rainCoast": "ref-west",
    "coasts": {
-    "ref-north": 0.8,
-    "ref-west": 0.7,
-    "ref-south": 0.7
+    "ref-north": 1.1,
+    "ref-west": 1.8,
+    "ref-south": 1.6
    }
   }
  },
  "messages": {
   "family": {
-   "el": "Καλησπέρα από το Alkyoni Suites!\nΑύριο, Πέμπτη 24 Δεκεμβρίου:\n17°, ελαφρύς αέρας ΒΑ, θάλασσα κυματάκι.\nΠιθανή βροχή (95%): κρατήστε εναλλακτική σε πόλη ή μουσείο.\n\nΟι προτάσεις μας για εσάς (Οικογένεια με παιδιά):\n1. Παλιά Πόλη & Ενετικό Λιμάνι · 09:00–12:00\n   ✓ Ιδανικό για παιδιά\n2. Βοτανικό Πάρκο Κρήτης · 10:00–13:00\n   ✓ Φαγητό και τουαλέτες επί τόπου\n3. Θέρισο & φαράγγι (με αυτοκίνητο) · 10:00–13:00\n   ✓ Ιδανικό για παιδιά\n   ! Κρύο (αίσθηση 11°C)\n\nΚαλύτερα όχι αύριο: Φαλάσαρνα (έχει κύμα, προσοχή στο μπάνιο), Φραγκοκάστελλο (έχει κύμα, προσοχή στο μπάνιο), Ελαφονήσι (έχει κύμα, προσοχή στο μπάνιο).\nΠάρτε μαζί: ελαφρύ μπουφάν.\n\nΌλες οι προτάσεις, χάρτες και οδηγίες: https://firmusagency.github.io/weather-mood/guest.html\nΚαλό βράδυ! Αν αλλάξει ο καιρός, θα σας ενημερώσουμε το πρωί.",
-   "en": "Good evening from Alkyoni Suites!\nTomorrow, Thursday 24 December:\n17°, light wind from the NE, sea small waves.\nRain likely (95%): keep a town or museum plan as backup.\n\nOur picks for you (Family with kids):\n1. Old Town & Venetian Harbour · 09:00–12:00\n   ✓ Great for kids\n2. Botanical Park of Crete · 10:00–13:00\n   ✓ Food and toilets on site\n3. Theriso village & gorge drive · 10:00–13:00\n   ✓ Great for kids\n   ! Chilly (feels like 11°C)\n\nBetter not tomorrow: Falasarna (some waves, swim with care), Frangokastello (some waves, swim with care), Elafonisi (some waves, swim with care).\nBring: a light jacket.\n\nAll picks, maps and directions: https://firmusagency.github.io/weather-mood/guest.html\nHave a good evening! If the weather changes, we will let you know in the morning.",
-   "de": "Guten Abend von Alkyoni Suites!\nMorgen, Donnerstag, 24. Dezember:\n17°, leichter Wind aus NO, Meer kleine Wellen.\nRegen wahrscheinlich (95%): Stadt oder Museum als Alternative einplanen.\n\nUnsere Tipps für Sie (Familie mit Kindern):\n1. Old Town & Venetian Harbour · 09:00–12:00\n   ✓ Ideal für Kinder\n2. Botanical Park of Crete · 10:00–13:00\n   ✓ Essen und Toiletten vor Ort\n3. Theriso village & gorge drive · 10:00–13:00\n   ✓ Ideal für Kinder\n   ! Kühl (gefühlt 11°C)\n\nMorgen besser nicht: Falasarna (etwas wellengang, vorsichtig baden), Frangokastello (etwas wellengang, vorsichtig baden), Elafonisi (etwas wellengang, vorsichtig baden).\nMitnehmen: eine leichte jacke.\n\nAlle Tipps, Karten und Wegbeschreibungen: https://firmusagency.github.io/weather-mood/guest.html\nSchönen Abend! Falls sich das Wetter ändert, melden wir uns morgen früh.",
-   "fr": "Bonsoir de la part de Alkyoni Suites !\nDemain, jeudi 24 décembre :\n17°, vent léger de NE, mer petites vagues.\nPluie probable (95%) : prévoyez la ville ou un musée en plan B.\n\nNos conseils pour vous (Famille avec enfants) :\n1. Old Town & Venetian Harbour · 09:00–12:00\n   ✓ Idéal pour les enfants\n2. Botanical Park of Crete · 10:00–13:00\n   ✓ Restauration et toilettes sur place\n3. Theriso village & gorge drive · 10:00–13:00\n   ✓ Idéal pour les enfants\n   ! Frais (ressenti 11°C)\n\nÀ éviter demain : Falasarna (quelques vagues, baignade prudente), Frangokastello (quelques vagues, baignade prudente), Elafonisi (quelques vagues, baignade prudente).\nÀ emporter : une veste légère.\n\nTous les conseils, cartes et itinéraires : https://firmusagency.github.io/weather-mood/guest.html\nBonne soirée ! Si la météo change, nous vous préviendrons demain matin."
+   "el": "Καλησπέρα από το Alkyoni Suites!\nΑύριο, Παρασκευή 25 Δεκεμβρίου:\n16°, μέτριος αέρας Δ, θάλασσα κύμα.\nΜέτριος Δ άνεμος: η δυτική ακτή έχει κύμα, προτιμήστε προστατευμένες παραλίες. Πιθανή βροχή στη δυτική ακτή (100%)· η πόλη και οι άλλες ακτές πιο στεγνές.\n\nΟι προτάσεις μας για εσάς (Οικογένεια με παιδιά):\n1. Παλιά Πόλη & Ενετικό Λιμάνι · 10:00–13:00\n   ✓ Ιδανικό για παιδιά\n2. Βοτανικό Πάρκο Κρήτης · 10:00–13:00\n   ✓ Φαγητό και τουαλέτες επί τόπου\n   ! Κρύο (αίσθηση 12°C)\n3. Βάμος & χωριά Αποκορώνου · 11:00–14:00\n   ✓ Υπάρχει σκιά\n\nΚαλύτερα όχι αύριο: Φαλάσαρνα (έχει κύμα, προσοχή στο μπάνιο), Μπάλος (λιμνοθάλασσα) (έχει κύμα, προσοχή στο μπάνιο), Ελαφονήσι (έχει κύμα, προσοχή στο μπάνιο).\nΠάρτε μαζί: ελαφρύ μπουφάν.\n\nΌλες οι προτάσεις, χάρτες και οδηγίες: https://firmusagency.github.io/weather-mood/guest.html\nΚαλό βράδυ! Αν αλλάξει ο καιρός, θα σας ενημερώσουμε το πρωί.",
+   "en": "Good evening from Alkyoni Suites!\nTomorrow, Friday 25 December:\n16°, moderate wind from the W, sea rough.\nModerate W wind: the west coast is rough, prefer sheltered beaches. Rain likely on the west coast (100%); town and the other coasts drier.\n\nOur picks for you (Family with kids):\n1. Old Town & Venetian Harbour · 10:00–13:00\n   ✓ Great for kids\n2. Botanical Park of Crete · 10:00–13:00\n   ✓ Food and toilets on site\n   ! Chilly (feels like 12°C)\n3. Vamos & Apokoronas villages · 11:00–14:00\n   ✓ Shade available\n\nBetter not tomorrow: Falasarna (some waves, swim with care), Balos Lagoon (some waves, swim with care), Elafonisi (some waves, swim with care).\nBring: a light jacket.\n\nAll picks, maps and directions: https://firmusagency.github.io/weather-mood/guest.html\nHave a good evening! If the weather changes, we will let you know in the morning.",
+   "de": "Guten Abend von Alkyoni Suites!\nMorgen, Freitag, 25. Dezember:\n16°, mäßiger Wind aus W, Meer rau.\nMäßiger W-Wind: die West-Küste ist rau, lieber geschützte Strände. Regen wahrscheinlich an der Westküste (100%); Stadt und die anderen Küsten trockener.\n\nUnsere Tipps für Sie (Familie mit Kindern):\n1. Old Town & Venetian Harbour · 10:00–13:00\n   ✓ Ideal für Kinder\n2. Botanical Park of Crete · 10:00–13:00\n   ✓ Essen und Toiletten vor Ort\n   ! Kühl (gefühlt 12°C)\n3. Vamos & Apokoronas villages · 11:00–14:00\n   ✓ Schatten vorhanden\n\nMorgen besser nicht: Falasarna (etwas wellengang, vorsichtig baden), Balos Lagoon (etwas wellengang, vorsichtig baden), Elafonisi (etwas wellengang, vorsichtig baden).\nMitnehmen: eine leichte jacke.\n\nAlle Tipps, Karten und Wegbeschreibungen: https://firmusagency.github.io/weather-mood/guest.html\nSchönen Abend! Falls sich das Wetter ändert, melden wir uns morgen früh.",
+   "fr": "Bonsoir de la part de Alkyoni Suites !\nDemain, vendredi 25 décembre :\n16°, vent modéré de O, mer agitée.\nVent O modéré : la côte ouest est agitée, préférez les plages abritées. Pluie probable sur la côte ouest (100 %) ; la ville et les autres côtes plus au sec.\n\nNos conseils pour vous (Famille avec enfants) :\n1. Old Town & Venetian Harbour · 10:00–13:00\n   ✓ Idéal pour les enfants\n2. Botanical Park of Crete · 10:00–13:00\n   ✓ Restauration et toilettes sur place\n   ! Frais (ressenti 12°C)\n3. Vamos & Apokoronas villages · 11:00–14:00\n   ✓ De l'ombre sur place\n\nÀ éviter demain : Falasarna (quelques vagues, baignade prudente), Balos Lagoon (quelques vagues, baignade prudente), Elafonisi (quelques vagues, baignade prudente).\nÀ emporter : une veste légère.\n\nTous les conseils, cartes et itinéraires : https://firmusagency.github.io/weather-mood/guest.html\nBonne soirée ! Si la météo change, nous vous préviendrons demain matin."
   },
   "couple": {
-   "el": "Καλησπέρα από το Alkyoni Suites!\nΑύριο, Πέμπτη 24 Δεκεμβρίου:\n17°, ελαφρύς αέρας ΒΑ, θάλασσα κυματάκι.\nΠιθανή βροχή (95%): κρατήστε εναλλακτική σε πόλη ή μουσείο.\n\nΟι προτάσεις μας για εσάς (Ζευγάρι):\n1. Παλιά Πόλη & Ενετικό Λιμάνι · 09:00–12:00\n   ✓ Εντυπωσιακό τοπίο\n2. Αρχαία Άπτερα · 11:00–13:00\n   ✓ Υπέροχο ηλιοβασίλεμα\n3. Μονή Χρυσοσκαλίτισσας · 08:00–09:00\n   ✓ Εντυπωσιακό τοπίο\n\nΚαλύτερα όχι αύριο: Σεϊτάν Λιμάνια (έχει κύμα, προσοχή στο μπάνιο), Φαλάσαρνα (δροσερά για μπάνιο: για βόλτα στην άμμο και μια γρήγορη βουτιά), Φραγκοκάστελλο (δροσερά για μπάνιο: για βόλτα στην άμμο και μια γρήγορη βουτιά).\nΠάρτε μαζί: ελαφρύ μπουφάν.\n\nΌλες οι προτάσεις, χάρτες και οδηγίες: https://firmusagency.github.io/weather-mood/guest.html\nΚαλό βράδυ! Αν αλλάξει ο καιρός, θα σας ενημερώσουμε το πρωί.",
-   "en": "Good evening from Alkyoni Suites!\nTomorrow, Thursday 24 December:\n17°, light wind from the NE, sea small waves.\nRain likely (95%): keep a town or museum plan as backup.\n\nOur picks for you (Couple):\n1. Old Town & Venetian Harbour · 09:00–12:00\n   ✓ Stunning scenery\n2. Ancient Aptera · 11:00–13:00\n   ✓ Beautiful sunset\n3. Chrysoskalitissa Monastery · 08:00–09:00\n   ✓ Stunning scenery\n\nBetter not tomorrow: Seitan Limania (some waves, swim with care), Falasarna (cool for swimming: good for a walk on the sand and a quick dip), Frangokastello (cool for swimming: good for a walk on the sand and a quick dip).\nBring: a light jacket.\n\nAll picks, maps and directions: https://firmusagency.github.io/weather-mood/guest.html\nHave a good evening! If the weather changes, we will let you know in the morning.",
-   "de": "Guten Abend von Alkyoni Suites!\nMorgen, Donnerstag, 24. Dezember:\n17°, leichter Wind aus NO, Meer kleine Wellen.\nRegen wahrscheinlich (95%): Stadt oder Museum als Alternative einplanen.\n\nUnsere Tipps für Sie (Paar):\n1. Old Town & Venetian Harbour · 09:00–12:00\n   ✓ Atemberaubende Landschaft\n2. Ancient Aptera · 11:00–13:00\n   ✓ Schöner Sonnenuntergang\n3. Chrysoskalitissa Monastery · 08:00–09:00\n   ✓ Atemberaubende Landschaft\n\nMorgen besser nicht: Seitan Limania (etwas wellengang, vorsichtig baden), Falasarna (kühl zum baden: gut für einen strandspaziergang und ein kurzes bad), Frangokastello (kühl zum baden: gut für einen strandspaziergang und ein kurzes bad).\nMitnehmen: eine leichte jacke.\n\nAlle Tipps, Karten und Wegbeschreibungen: https://firmusagency.github.io/weather-mood/guest.html\nSchönen Abend! Falls sich das Wetter ändert, melden wir uns morgen früh.",
-   "fr": "Bonsoir de la part de Alkyoni Suites !\nDemain, jeudi 24 décembre :\n17°, vent léger de NE, mer petites vagues.\nPluie probable (95%) : prévoyez la ville ou un musée en plan B.\n\nNos conseils pour vous (Couple) :\n1. Old Town & Venetian Harbour · 09:00–12:00\n   ✓ Paysage spectaculaire\n2. Ancient Aptera · 11:00–13:00\n   ✓ Superbe coucher de soleil\n3. Chrysoskalitissa Monastery · 08:00–09:00\n   ✓ Paysage spectaculaire\n\nÀ éviter demain : Seitan Limania (quelques vagues, baignade prudente), Falasarna (frais pour la baignade : pour une promenade sur le sable et un bain rapide), Frangokastello (frais pour la baignade : pour une promenade sur le sable et un bain rapide).\nÀ emporter : une veste légère.\n\nTous les conseils, cartes et itinéraires : https://firmusagency.github.io/weather-mood/guest.html\nBonne soirée ! Si la météo change, nous vous préviendrons demain matin."
+   "el": "Καλησπέρα από το Alkyoni Suites!\nΑύριο, Παρασκευή 25 Δεκεμβρίου:\n16°, μέτριος αέρας Δ, θάλασσα κύμα.\nΜέτριος Δ άνεμος: η δυτική ακτή έχει κύμα, προτιμήστε προστατευμένες παραλίες. Πιθανή βροχή στη δυτική ακτή (100%)· η πόλη και οι άλλες ακτές πιο στεγνές.\n\nΟι προτάσεις μας για εσάς (Ζευγάρι):\n1. Αρχαία Άπτερα · 11:00–13:00\n   ✓ Εντυπωσιακό τοπίο\n2. Παλιά Πόλη & Ενετικό Λιμάνι · 10:00–13:00\n   ✓ Υπέροχο ηλιοβασίλεμα\n3. Γουβερνέτο & Καθολικό (μονοπάτι) · 07:00–09:00\n   ✓ Εντυπωσιακό τοπίο\n\nΚαλύτερα όχι αύριο: Φαλάσαρνα (έχει κύμα, προσοχή στο μπάνιο), Μπάλος (λιμνοθάλασσα) (πιθανότητα βροχής 95%), Ελαφονήσι (πιθανότητα βροχής 75%).\nΠάρτε μαζί: ελαφρύ μπουφάν.\n\nΌλες οι προτάσεις, χάρτες και οδηγίες: https://firmusagency.github.io/weather-mood/guest.html\nΚαλό βράδυ! Αν αλλάξει ο καιρός, θα σας ενημερώσουμε το πρωί.",
+   "en": "Good evening from Alkyoni Suites!\nTomorrow, Friday 25 December:\n16°, moderate wind from the W, sea rough.\nModerate W wind: the west coast is rough, prefer sheltered beaches. Rain likely on the west coast (100%); town and the other coasts drier.\n\nOur picks for you (Couple):\n1. Ancient Aptera · 11:00–13:00\n   ✓ Stunning scenery\n2. Old Town & Venetian Harbour · 10:00–13:00\n   ✓ Beautiful sunset\n3. Gouverneto & Katholiko walk · 07:00–09:00\n   ✓ Stunning scenery\n\nBetter not tomorrow: Falasarna (some waves, swim with care), Balos Lagoon (95% chance of rain), Elafonisi (75% chance of rain).\nBring: a light jacket.\n\nAll picks, maps and directions: https://firmusagency.github.io/weather-mood/guest.html\nHave a good evening! If the weather changes, we will let you know in the morning.",
+   "de": "Guten Abend von Alkyoni Suites!\nMorgen, Freitag, 25. Dezember:\n16°, mäßiger Wind aus W, Meer rau.\nMäßiger W-Wind: die West-Küste ist rau, lieber geschützte Strände. Regen wahrscheinlich an der Westküste (100%); Stadt und die anderen Küsten trockener.\n\nUnsere Tipps für Sie (Paar):\n1. Ancient Aptera · 11:00–13:00\n   ✓ Atemberaubende Landschaft\n2. Old Town & Venetian Harbour · 10:00–13:00\n   ✓ Schöner Sonnenuntergang\n3. Gouverneto & Katholiko walk · 07:00–09:00\n   ✓ Atemberaubende Landschaft\n\nMorgen besser nicht: Falasarna (etwas wellengang, vorsichtig baden), Balos Lagoon (95% regenrisiko), Elafonisi (75% regenrisiko).\nMitnehmen: eine leichte jacke.\n\nAlle Tipps, Karten und Wegbeschreibungen: https://firmusagency.github.io/weather-mood/guest.html\nSchönen Abend! Falls sich das Wetter ändert, melden wir uns morgen früh.",
+   "fr": "Bonsoir de la part de Alkyoni Suites !\nDemain, vendredi 25 décembre :\n16°, vent modéré de O, mer agitée.\nVent O modéré : la côte ouest est agitée, préférez les plages abritées. Pluie probable sur la côte ouest (100 %) ; la ville et les autres côtes plus au sec.\n\nNos conseils pour vous (Couple) :\n1. Ancient Aptera · 11:00–13:00\n   ✓ Paysage spectaculaire\n2. Old Town & Venetian Harbour · 10:00–13:00\n   ✓ Superbe coucher de soleil\n3. Gouverneto & Katholiko walk · 07:00–09:00\n   ✓ Paysage spectaculaire\n\nÀ éviter demain : Falasarna (quelques vagues, baignade prudente), Balos Lagoon (95% de risque de pluie), Elafonisi (75% de risque de pluie).\nÀ emporter : une veste légère.\n\nTous les conseils, cartes et itinéraires : https://firmusagency.github.io/weather-mood/guest.html\nBonne soirée ! Si la météo change, nous vous préviendrons demain matin."
   },
   "solo": {
-   "el": "Καλησπέρα από το Alkyoni Suites!\nΑύριο, Πέμπτη 24 Δεκεμβρίου:\n17°, ελαφρύς αέρας ΒΑ, θάλασσα κυματάκι.\nΠιθανή βροχή (95%): κρατήστε εναλλακτική σε πόλη ή μουσείο.\n\nΟι προτάσεις μας για εσάς (Μόνος/η):\n1. Παλιά Πόλη & Ενετικό Λιμάνι · 09:00–12:00\n   ✓ Εντυπωσιακό τοπίο\n2. Αρχαία Άπτερα · 11:00–13:00\n   ✓ Εντυπωσιακό τοπίο\n3. Πλοίο νότιας ακτής (Χώρα Σφακίων–Λουτρό–Αγ. Ρουμέλη) · 10:00–16:00\n   ✓ Φτάνει λεωφορείο\n\nΚαλύτερα όχι αύριο: Σεϊτάν Λιμάνια (έχει κύμα, προσοχή στο μπάνιο), Φαλάσαρνα (δροσερά για μπάνιο: για βόλτα στην άμμο και μια γρήγορη βουτιά), Φραγκοκάστελλο (δροσερά για μπάνιο: για βόλτα στην άμμο και μια γρήγορη βουτιά).\nΠάρτε μαζί: ελαφρύ μπουφάν.\n\nΌλες οι προτάσεις, χάρτες και οδηγίες: https://firmusagency.github.io/weather-mood/guest.html\nΚαλό βράδυ! Αν αλλάξει ο καιρός, θα σας ενημερώσουμε το πρωί.",
-   "en": "Good evening from Alkyoni Suites!\nTomorrow, Thursday 24 December:\n17°, light wind from the NE, sea small waves.\nRain likely (95%): keep a town or museum plan as backup.\n\nOur picks for you (Solo):\n1. Old Town & Venetian Harbour · 09:00–12:00\n   ✓ Stunning scenery\n2. Ancient Aptera · 11:00–13:00\n   ✓ Stunning scenery\n3. South coast ferry (Chora Sfakion–Loutro–Agia Roumeli) · 10:00–16:00\n   ✓ Reachable by bus\n\nBetter not tomorrow: Seitan Limania (some waves, swim with care), Falasarna (cool for swimming: good for a walk on the sand and a quick dip), Frangokastello (cool for swimming: good for a walk on the sand and a quick dip).\nBring: a light jacket.\n\nAll picks, maps and directions: https://firmusagency.github.io/weather-mood/guest.html\nHave a good evening! If the weather changes, we will let you know in the morning.",
-   "de": "Guten Abend von Alkyoni Suites!\nMorgen, Donnerstag, 24. Dezember:\n17°, leichter Wind aus NO, Meer kleine Wellen.\nRegen wahrscheinlich (95%): Stadt oder Museum als Alternative einplanen.\n\nUnsere Tipps für Sie (Allein):\n1. Old Town & Venetian Harbour · 09:00–12:00\n   ✓ Atemberaubende Landschaft\n2. Ancient Aptera · 11:00–13:00\n   ✓ Atemberaubende Landschaft\n3. South coast ferry (Chora Sfakion–Loutro–Agia Roumeli) · 10:00–16:00\n   ✓ Mit dem Bus erreichbar\n\nMorgen besser nicht: Seitan Limania (etwas wellengang, vorsichtig baden), Falasarna (kühl zum baden: gut für einen strandspaziergang und ein kurzes bad), Frangokastello (kühl zum baden: gut für einen strandspaziergang und ein kurzes bad).\nMitnehmen: eine leichte jacke.\n\nAlle Tipps, Karten und Wegbeschreibungen: https://firmusagency.github.io/weather-mood/guest.html\nSchönen Abend! Falls sich das Wetter ändert, melden wir uns morgen früh.",
-   "fr": "Bonsoir de la part de Alkyoni Suites !\nDemain, jeudi 24 décembre :\n17°, vent léger de NE, mer petites vagues.\nPluie probable (95%) : prévoyez la ville ou un musée en plan B.\n\nNos conseils pour vous (En solo) :\n1. Old Town & Venetian Harbour · 09:00–12:00\n   ✓ Paysage spectaculaire\n2. Ancient Aptera · 11:00–13:00\n   ✓ Paysage spectaculaire\n3. South coast ferry (Chora Sfakion–Loutro–Agia Roumeli) · 10:00–16:00\n   ✓ Accessible en bus\n\nÀ éviter demain : Seitan Limania (quelques vagues, baignade prudente), Falasarna (frais pour la baignade : pour une promenade sur le sable et un bain rapide), Frangokastello (frais pour la baignade : pour une promenade sur le sable et un bain rapide).\nÀ emporter : une veste légère.\n\nTous les conseils, cartes et itinéraires : https://firmusagency.github.io/weather-mood/guest.html\nBonne soirée ! Si la météo change, nous vous préviendrons demain matin."
+   "el": "Καλησπέρα από το Alkyoni Suites!\nΑύριο, Παρασκευή 25 Δεκεμβρίου:\n16°, μέτριος αέρας Δ, θάλασσα κύμα.\nΜέτριος Δ άνεμος: η δυτική ακτή έχει κύμα, προτιμήστε προστατευμένες παραλίες. Πιθανή βροχή στη δυτική ακτή (100%)· η πόλη και οι άλλες ακτές πιο στεγνές.\n\nΟι προτάσεις μας για εσάς (Μόνος/η):\n1. Παλιά Πόλη & Ενετικό Λιμάνι · 10:00–13:00\n   ✓ Εντυπωσιακό τοπίο\n2. Γουβερνέτο & Καθολικό (μονοπάτι) · 07:00–09:00\n   ✓ Εντυπωσιακό τοπίο\n3. Αρχαία Άπτερα · 11:00–13:00\n   ✓ Εντυπωσιακό τοπίο\n\nΚαλύτερα όχι αύριο: Φαλάσαρνα (έχει κύμα, προσοχή στο μπάνιο), Μπάλος (λιμνοθάλασσα) (πιθανότητα βροχής 95%), Ελαφονήσι (πιθανότητα βροχής 75%).\nΠάρτε μαζί: ελαφρύ μπουφάν.\n\nΌλες οι προτάσεις, χάρτες και οδηγίες: https://firmusagency.github.io/weather-mood/guest.html\nΚαλό βράδυ! Αν αλλάξει ο καιρός, θα σας ενημερώσουμε το πρωί.",
+   "en": "Good evening from Alkyoni Suites!\nTomorrow, Friday 25 December:\n16°, moderate wind from the W, sea rough.\nModerate W wind: the west coast is rough, prefer sheltered beaches. Rain likely on the west coast (100%); town and the other coasts drier.\n\nOur picks for you (Solo):\n1. Old Town & Venetian Harbour · 10:00–13:00\n   ✓ Stunning scenery\n2. Gouverneto & Katholiko walk · 07:00–09:00\n   ✓ Stunning scenery\n3. Ancient Aptera · 11:00–13:00\n   ✓ Stunning scenery\n\nBetter not tomorrow: Falasarna (some waves, swim with care), Balos Lagoon (95% chance of rain), Elafonisi (75% chance of rain).\nBring: a light jacket.\n\nAll picks, maps and directions: https://firmusagency.github.io/weather-mood/guest.html\nHave a good evening! If the weather changes, we will let you know in the morning.",
+   "de": "Guten Abend von Alkyoni Suites!\nMorgen, Freitag, 25. Dezember:\n16°, mäßiger Wind aus W, Meer rau.\nMäßiger W-Wind: die West-Küste ist rau, lieber geschützte Strände. Regen wahrscheinlich an der Westküste (100%); Stadt und die anderen Küsten trockener.\n\nUnsere Tipps für Sie (Allein):\n1. Old Town & Venetian Harbour · 10:00–13:00\n   ✓ Atemberaubende Landschaft\n2. Gouverneto & Katholiko walk · 07:00–09:00\n   ✓ Atemberaubende Landschaft\n3. Ancient Aptera · 11:00–13:00\n   ✓ Atemberaubende Landschaft\n\nMorgen besser nicht: Falasarna (etwas wellengang, vorsichtig baden), Balos Lagoon (95% regenrisiko), Elafonisi (75% regenrisiko).\nMitnehmen: eine leichte jacke.\n\nAlle Tipps, Karten und Wegbeschreibungen: https://firmusagency.github.io/weather-mood/guest.html\nSchönen Abend! Falls sich das Wetter ändert, melden wir uns morgen früh.",
+   "fr": "Bonsoir de la part de Alkyoni Suites !\nDemain, vendredi 25 décembre :\n16°, vent modéré de O, mer agitée.\nVent O modéré : la côte ouest est agitée, préférez les plages abritées. Pluie probable sur la côte ouest (100 %) ; la ville et les autres côtes plus au sec.\n\nNos conseils pour vous (En solo) :\n1. Old Town & Venetian Harbour · 10:00–13:00\n   ✓ Paysage spectaculaire\n2. Gouverneto & Katholiko walk · 07:00–09:00\n   ✓ Paysage spectaculaire\n3. Ancient Aptera · 11:00–13:00\n   ✓ Paysage spectaculaire\n\nÀ éviter demain : Falasarna (quelques vagues, baignade prudente), Balos Lagoon (95% de risque de pluie), Elafonisi (75% de risque de pluie).\nÀ emporter : une veste légère.\n\nTous les conseils, cartes et itinéraires : https://firmusagency.github.io/weather-mood/guest.html\nBonne soirée ! Si la météo change, nous vous préviendrons demain matin."
   },
   "active": {
-   "el": "Καλησπέρα από το Alkyoni Suites!\nΑύριο, Πέμπτη 24 Δεκεμβρίου:\n17°, ελαφρύς αέρας ΒΑ, θάλασσα κυματάκι.\nΠιθανή βροχή (95%): κρατήστε εναλλακτική σε πόλη ή μουσείο.\n\nΟι προτάσεις μας για εσάς (Περιπέτεια & πεζοπορία):\n1. Παλιά Πόλη & Ενετικό Λιμάνι · 09:00–12:00\n   ✓ Εντυπωσιακό τοπίο\n2. Μονή Χρυσοσκαλίτισσας · 08:00–09:00\n   ✓ Εντυπωσιακό τοπίο\n3. Αρχαία Άπτερα · 11:00–13:00\n   ✓ Εντυπωσιακό τοπίο\n\nΚαλύτερα όχι αύριο: Σεϊτάν Λιμάνια (κρύο νερό: για μια σύντομη βουτιά), Φαλάσαρνα (δροσερά για μπάνιο: για βόλτα στην άμμο και μια γρήγορη βουτιά), Μπάλος (λιμνοθάλασσα) (δροσερά για μπάνιο: για βόλτα στην άμμο και μια γρήγορη βουτιά).\nΠάρτε μαζί: ελαφρύ μπουφάν.\n\nΌλες οι προτάσεις, χάρτες και οδηγίες: https://firmusagency.github.io/weather-mood/guest.html\nΚαλό βράδυ! Αν αλλάξει ο καιρός, θα σας ενημερώσουμε το πρωί.",
-   "en": "Good evening from Alkyoni Suites!\nTomorrow, Thursday 24 December:\n17°, light wind from the NE, sea small waves.\nRain likely (95%): keep a town or museum plan as backup.\n\nOur picks for you (Adventure & hiking):\n1. Old Town & Venetian Harbour · 09:00–12:00\n   ✓ Stunning scenery\n2. Chrysoskalitissa Monastery · 08:00–09:00\n   ✓ Stunning scenery\n3. Ancient Aptera · 11:00–13:00\n   ✓ Stunning scenery\n\nBetter not tomorrow: Seitan Limania (cold water: a quick dip at most), Falasarna (cool for swimming: good for a walk on the sand and a quick dip), Balos Lagoon (cool for swimming: good for a walk on the sand and a quick dip).\nBring: a light jacket.\n\nAll picks, maps and directions: https://firmusagency.github.io/weather-mood/guest.html\nHave a good evening! If the weather changes, we will let you know in the morning.",
-   "de": "Guten Abend von Alkyoni Suites!\nMorgen, Donnerstag, 24. Dezember:\n17°, leichter Wind aus NO, Meer kleine Wellen.\nRegen wahrscheinlich (95%): Stadt oder Museum als Alternative einplanen.\n\nUnsere Tipps für Sie (Abenteuer & Wandern):\n1. Old Town & Venetian Harbour · 09:00–12:00\n   ✓ Atemberaubende Landschaft\n2. Chrysoskalitissa Monastery · 08:00–09:00\n   ✓ Atemberaubende Landschaft\n3. Ancient Aptera · 11:00–13:00\n   ✓ Atemberaubende Landschaft\n\nMorgen besser nicht: Seitan Limania (kaltes wasser: höchstens ein kurzes bad), Falasarna (kühl zum baden: gut für einen strandspaziergang und ein kurzes bad), Balos Lagoon (kühl zum baden: gut für einen strandspaziergang und ein kurzes bad).\nMitnehmen: eine leichte jacke.\n\nAlle Tipps, Karten und Wegbeschreibungen: https://firmusagency.github.io/weather-mood/guest.html\nSchönen Abend! Falls sich das Wetter ändert, melden wir uns morgen früh.",
-   "fr": "Bonsoir de la part de Alkyoni Suites !\nDemain, jeudi 24 décembre :\n17°, vent léger de NE, mer petites vagues.\nPluie probable (95%) : prévoyez la ville ou un musée en plan B.\n\nNos conseils pour vous (Aventure & randonnée) :\n1. Old Town & Venetian Harbour · 09:00–12:00\n   ✓ Paysage spectaculaire\n2. Chrysoskalitissa Monastery · 08:00–09:00\n   ✓ Paysage spectaculaire\n3. Ancient Aptera · 11:00–13:00\n   ✓ Paysage spectaculaire\n\nÀ éviter demain : Seitan Limania (eau froide : un bain rapide tout au plus), Falasarna (frais pour la baignade : pour une promenade sur le sable et un bain rapide), Balos Lagoon (frais pour la baignade : pour une promenade sur le sable et un bain rapide).\nÀ emporter : une veste légère.\n\nTous les conseils, cartes et itinéraires : https://firmusagency.github.io/weather-mood/guest.html\nBonne soirée ! Si la météo change, nous vous préviendrons demain matin."
+   "el": "Καλησπέρα από το Alkyoni Suites!\nΑύριο, Παρασκευή 25 Δεκεμβρίου:\n16°, μέτριος αέρας Δ, θάλασσα κύμα.\nΜέτριος Δ άνεμος: η δυτική ακτή έχει κύμα, προτιμήστε προστατευμένες παραλίες. Πιθανή βροχή στη δυτική ακτή (100%)· η πόλη και οι άλλες ακτές πιο στεγνές.\n\nΟι προτάσεις μας για εσάς (Περιπέτεια & πεζοπορία):\n1. Γουβερνέτο & Καθολικό (μονοπάτι) · 07:00–09:00\n   ✓ Ωραία πεζοπορία\n2. Παλιά Πόλη & Ενετικό Λιμάνι · 10:00–13:00\n   ✓ Εντυπωσιακό τοπίο\n3. Αρχαία Άπτερα · 11:00–13:00\n   ✓ Εντυπωσιακό τοπίο\n\nΚαλύτερα όχι αύριο: Φαλάσαρνα (πιθανότητα βροχής 100%), Μπάλος (λιμνοθάλασσα) (πιθανότητα βροχής 95%), Ελαφονήσι (δροσερά για μπάνιο: για βόλτα στην άμμο και μια γρήγορη βουτιά).\nΠάρτε μαζί: κλειστά παπούτσια πεζοπορίας, αρκετό νερό, ελαφρύ μπουφάν.\n\nΌλες οι προτάσεις, χάρτες και οδηγίες: https://firmusagency.github.io/weather-mood/guest.html\nΚαλό βράδυ! Αν αλλάξει ο καιρός, θα σας ενημερώσουμε το πρωί.",
+   "en": "Good evening from Alkyoni Suites!\nTomorrow, Friday 25 December:\n16°, moderate wind from the W, sea rough.\nModerate W wind: the west coast is rough, prefer sheltered beaches. Rain likely on the west coast (100%); town and the other coasts drier.\n\nOur picks for you (Adventure & hiking):\n1. Gouverneto & Katholiko walk · 07:00–09:00\n   ✓ A great hike\n2. Old Town & Venetian Harbour · 10:00–13:00\n   ✓ Stunning scenery\n3. Ancient Aptera · 11:00–13:00\n   ✓ Stunning scenery\n\nBetter not tomorrow: Falasarna (100% chance of rain), Balos Lagoon (95% chance of rain), Elafonisi (cool for swimming: good for a walk on the sand and a quick dip).\nBring: proper walking shoes, plenty of water, a light jacket.\n\nAll picks, maps and directions: https://firmusagency.github.io/weather-mood/guest.html\nHave a good evening! If the weather changes, we will let you know in the morning.",
+   "de": "Guten Abend von Alkyoni Suites!\nMorgen, Freitag, 25. Dezember:\n16°, mäßiger Wind aus W, Meer rau.\nMäßiger W-Wind: die West-Küste ist rau, lieber geschützte Strände. Regen wahrscheinlich an der Westküste (100%); Stadt und die anderen Küsten trockener.\n\nUnsere Tipps für Sie (Abenteuer & Wandern):\n1. Gouverneto & Katholiko walk · 07:00–09:00\n   ✓ Eine tolle Wanderung\n2. Old Town & Venetian Harbour · 10:00–13:00\n   ✓ Atemberaubende Landschaft\n3. Ancient Aptera · 11:00–13:00\n   ✓ Atemberaubende Landschaft\n\nMorgen besser nicht: Falasarna (100% regenrisiko), Balos Lagoon (95% regenrisiko), Elafonisi (kühl zum baden: gut für einen strandspaziergang und ein kurzes bad).\nMitnehmen: feste wanderschuhe, genug wasser, eine leichte jacke.\n\nAlle Tipps, Karten und Wegbeschreibungen: https://firmusagency.github.io/weather-mood/guest.html\nSchönen Abend! Falls sich das Wetter ändert, melden wir uns morgen früh.",
+   "fr": "Bonsoir de la part de Alkyoni Suites !\nDemain, vendredi 25 décembre :\n16°, vent modéré de O, mer agitée.\nVent O modéré : la côte ouest est agitée, préférez les plages abritées. Pluie probable sur la côte ouest (100 %) ; la ville et les autres côtes plus au sec.\n\nNos conseils pour vous (Aventure & randonnée) :\n1. Gouverneto & Katholiko walk · 07:00–09:00\n   ✓ Une belle randonnée\n2. Old Town & Venetian Harbour · 10:00–13:00\n   ✓ Paysage spectaculaire\n3. Ancient Aptera · 11:00–13:00\n   ✓ Paysage spectaculaire\n\nÀ éviter demain : Falasarna (100% de risque de pluie), Balos Lagoon (95% de risque de pluie), Elafonisi (frais pour la baignade : pour une promenade sur le sable et un bain rapide).\nÀ emporter : de bonnes chaussures de marche, beaucoup d'eau, une veste légère.\n\nTous les conseils, cartes et itinéraires : https://firmusagency.github.io/weather-mood/guest.html\nBonne soirée ! Si la météo change, nous vous préviendrons demain matin."
   },
   "senior": {
-   "el": "Καλησπέρα από το Alkyoni Suites!\nΑύριο, Πέμπτη 24 Δεκεμβρίου:\n17°, ελαφρύς αέρας ΒΑ, θάλασσα κυματάκι.\nΠιθανή βροχή (95%): κρατήστε εναλλακτική σε πόλη ή μουσείο.\n\nΟι προτάσεις μας για εσάς (Χαλαρό πρόγραμμα):\n1. Παλιά Πόλη & Ενετικό Λιμάνι · 09:00–12:00\n   ✓ Εύκολη πρόσβαση\n2. Βάμος & χωριά Αποκορώνου · 10:00–13:00\n   ✓ Φαγητό και τουαλέτες επί τόπου\n3. Μονή Αγίας Τριάδας Τζαγκαρόλων · 08:00–09:00\n   ✓ Υπάρχει σκιά\n\nΚαλύτερα όχι αύριο: Φαλάσαρνα (έχει κύμα, προσοχή στο μπάνιο), Φραγκοκάστελλο (έχει κύμα, προσοχή στο μπάνιο), Ελαφονήσι (έχει κύμα, προσοχή στο μπάνιο).\nΠάρτε μαζί: ελαφρύ μπουφάν.\n\nΌλες οι προτάσεις, χάρτες και οδηγίες: https://firmusagency.github.io/weather-mood/guest.html\nΚαλό βράδυ! Αν αλλάξει ο καιρός, θα σας ενημερώσουμε το πρωί.",
-   "en": "Good evening from Alkyoni Suites!\nTomorrow, Thursday 24 December:\n17°, light wind from the NE, sea small waves.\nRain likely (95%): keep a town or museum plan as backup.\n\nOur picks for you (Easy-going pace):\n1. Old Town & Venetian Harbour · 09:00–12:00\n   ✓ Easy access\n2. Vamos & Apokoronas villages · 10:00–13:00\n   ✓ Food and toilets on site\n3. Agia Triada Monastery · 08:00–09:00\n   ✓ Shade available\n\nBetter not tomorrow: Falasarna (some waves, swim with care), Frangokastello (some waves, swim with care), Elafonisi (some waves, swim with care).\nBring: a light jacket.\n\nAll picks, maps and directions: https://firmusagency.github.io/weather-mood/guest.html\nHave a good evening! If the weather changes, we will let you know in the morning.",
-   "de": "Guten Abend von Alkyoni Suites!\nMorgen, Donnerstag, 24. Dezember:\n17°, leichter Wind aus NO, Meer kleine Wellen.\nRegen wahrscheinlich (95%): Stadt oder Museum als Alternative einplanen.\n\nUnsere Tipps für Sie (Gemütliches Tempo):\n1. Old Town & Venetian Harbour · 09:00–12:00\n   ✓ Leicht zugänglich\n2. Vamos & Apokoronas villages · 10:00–13:00\n   ✓ Essen und Toiletten vor Ort\n3. Agia Triada Monastery · 08:00–09:00\n   ✓ Schatten vorhanden\n\nMorgen besser nicht: Falasarna (etwas wellengang, vorsichtig baden), Frangokastello (etwas wellengang, vorsichtig baden), Elafonisi (etwas wellengang, vorsichtig baden).\nMitnehmen: eine leichte jacke.\n\nAlle Tipps, Karten und Wegbeschreibungen: https://firmusagency.github.io/weather-mood/guest.html\nSchönen Abend! Falls sich das Wetter ändert, melden wir uns morgen früh.",
-   "fr": "Bonsoir de la part de Alkyoni Suites !\nDemain, jeudi 24 décembre :\n17°, vent léger de NE, mer petites vagues.\nPluie probable (95%) : prévoyez la ville ou un musée en plan B.\n\nNos conseils pour vous (Rythme tranquille) :\n1. Old Town & Venetian Harbour · 09:00–12:00\n   ✓ Accès facile\n2. Vamos & Apokoronas villages · 10:00–13:00\n   ✓ Restauration et toilettes sur place\n3. Agia Triada Monastery · 08:00–09:00\n   ✓ De l'ombre sur place\n\nÀ éviter demain : Falasarna (quelques vagues, baignade prudente), Frangokastello (quelques vagues, baignade prudente), Elafonisi (quelques vagues, baignade prudente).\nÀ emporter : une veste légère.\n\nTous les conseils, cartes et itinéraires : https://firmusagency.github.io/weather-mood/guest.html\nBonne soirée ! Si la météo change, nous vous préviendrons demain matin."
+   "el": "Καλησπέρα από το Alkyoni Suites!\nΑύριο, Παρασκευή 25 Δεκεμβρίου:\n16°, μέτριος αέρας Δ, θάλασσα κύμα.\nΜέτριος Δ άνεμος: η δυτική ακτή έχει κύμα, προτιμήστε προστατευμένες παραλίες. Πιθανή βροχή στη δυτική ακτή (100%)· η πόλη και οι άλλες ακτές πιο στεγνές.\n\nΟι προτάσεις μας για εσάς (Χαλαρό πρόγραμμα):\n1. Παλιά Πόλη & Ενετικό Λιμάνι · 10:00–13:00\n   ✓ Εύκολη πρόσβαση\n2. Βάμος & χωριά Αποκορώνου · 11:00–14:00\n   ✓ Φαγητό και τουαλέτες επί τόπου\n3. Μονή Αγίας Τριάδας Τζαγκαρόλων · 09:00–10:00\n   ✓ Υπάρχει σκιά\n   ! Κρύο (αίσθηση 13°C)\n\nΚαλύτερα όχι αύριο: Φαλάσαρνα (έχει κύμα, προσοχή στο μπάνιο), Ελαφονήσι (έχει κύμα, προσοχή στο μπάνιο), Αγία Μαρίνα (έχει κύμα, προσοχή στο μπάνιο).\nΠάρτε μαζί: ελαφρύ μπουφάν.\n\nΌλες οι προτάσεις, χάρτες και οδηγίες: https://firmusagency.github.io/weather-mood/guest.html\nΚαλό βράδυ! Αν αλλάξει ο καιρός, θα σας ενημερώσουμε το πρωί.",
+   "en": "Good evening from Alkyoni Suites!\nTomorrow, Friday 25 December:\n16°, moderate wind from the W, sea rough.\nModerate W wind: the west coast is rough, prefer sheltered beaches. Rain likely on the west coast (100%); town and the other coasts drier.\n\nOur picks for you (Easy-going pace):\n1. Old Town & Venetian Harbour · 10:00–13:00\n   ✓ Easy access\n2. Vamos & Apokoronas villages · 11:00–14:00\n   ✓ Food and toilets on site\n3. Agia Triada Monastery · 09:00–10:00\n   ✓ Shade available\n   ! Chilly (feels like 13°C)\n\nBetter not tomorrow: Falasarna (some waves, swim with care), Elafonisi (some waves, swim with care), Agia Marina (some waves, swim with care).\nBring: a light jacket.\n\nAll picks, maps and directions: https://firmusagency.github.io/weather-mood/guest.html\nHave a good evening! If the weather changes, we will let you know in the morning.",
+   "de": "Guten Abend von Alkyoni Suites!\nMorgen, Freitag, 25. Dezember:\n16°, mäßiger Wind aus W, Meer rau.\nMäßiger W-Wind: die West-Küste ist rau, lieber geschützte Strände. Regen wahrscheinlich an der Westküste (100%); Stadt und die anderen Küsten trockener.\n\nUnsere Tipps für Sie (Gemütliches Tempo):\n1. Old Town & Venetian Harbour · 10:00–13:00\n   ✓ Leicht zugänglich\n2. Vamos & Apokoronas villages · 11:00–14:00\n   ✓ Essen und Toiletten vor Ort\n3. Agia Triada Monastery · 09:00–10:00\n   ✓ Schatten vorhanden\n   ! Kühl (gefühlt 13°C)\n\nMorgen besser nicht: Falasarna (etwas wellengang, vorsichtig baden), Elafonisi (etwas wellengang, vorsichtig baden), Agia Marina (etwas wellengang, vorsichtig baden).\nMitnehmen: eine leichte jacke.\n\nAlle Tipps, Karten und Wegbeschreibungen: https://firmusagency.github.io/weather-mood/guest.html\nSchönen Abend! Falls sich das Wetter ändert, melden wir uns morgen früh.",
+   "fr": "Bonsoir de la part de Alkyoni Suites !\nDemain, vendredi 25 décembre :\n16°, vent modéré de O, mer agitée.\nVent O modéré : la côte ouest est agitée, préférez les plages abritées. Pluie probable sur la côte ouest (100 %) ; la ville et les autres côtes plus au sec.\n\nNos conseils pour vous (Rythme tranquille) :\n1. Old Town & Venetian Harbour · 10:00–13:00\n   ✓ Accès facile\n2. Vamos & Apokoronas villages · 11:00–14:00\n   ✓ Restauration et toilettes sur place\n3. Agia Triada Monastery · 09:00–10:00\n   ✓ De l'ombre sur place\n   ! Frais (ressenti 13°C)\n\nÀ éviter demain : Falasarna (quelques vagues, baignade prudente), Elafonisi (quelques vagues, baignade prudente), Agia Marina (quelques vagues, baignade prudente).\nÀ emporter : une veste légère.\n\nTous les conseils, cartes et itinéraires : https://firmusagency.github.io/weather-mood/guest.html\nBonne soirée ! Si la météo change, nous vous préviendrons demain matin."
   },
   "nocar": {
-   "el": "Καλησπέρα από το Alkyoni Suites!\nΑύριο, Πέμπτη 24 Δεκεμβρίου:\n17°, ελαφρύς αέρας ΒΑ, θάλασσα κυματάκι.\nΠιθανή βροχή (95%): κρατήστε εναλλακτική σε πόλη ή μουσείο.\n\nΟι προτάσεις μας για εσάς (Χωρίς αυτοκίνητο):\n1. Παλιά Πόλη & Ενετικό Λιμάνι · 09:00–12:00\n   ✓ Φτάνει λεωφορείο\n2. Πλοίο νότιας ακτής (Χώρα Σφακίων–Λουτρό–Αγ. Ρουμέλη) · 10:00–16:00\n   ✓ Φτάνει λεωφορείο\n3. Σταυρός · 09:00–13:00\n   ✓ Ήρεμη θάλασσα\n   ! Κρύο νερό (18°C): για μια σύντομη βουτιά\n\nΚαλύτερα όχι αύριο: Αγία Μαρίνα (δροσερά για μπάνιο: για βόλτα στην άμμο και μια γρήγορη βουτιά).\nΠάρτε μαζί: ελαφρύ μπουφάν.\n\nΌλες οι προτάσεις, χάρτες και οδηγίες: https://firmusagency.github.io/weather-mood/guest.html\nΚαλό βράδυ! Αν αλλάξει ο καιρός, θα σας ενημερώσουμε το πρωί.",
-   "en": "Good evening from Alkyoni Suites!\nTomorrow, Thursday 24 December:\n17°, light wind from the NE, sea small waves.\nRain likely (95%): keep a town or museum plan as backup.\n\nOur picks for you (No car):\n1. Old Town & Venetian Harbour · 09:00–12:00\n   ✓ Reachable by bus\n2. South coast ferry (Chora Sfakion–Loutro–Agia Roumeli) · 10:00–16:00\n   ✓ Reachable by bus\n3. Stavros · 09:00–13:00\n   ✓ Calm sea\n   ! Cold water (18°C): a quick dip at most\n\nBetter not tomorrow: Agia Marina (cool for swimming: good for a walk on the sand and a quick dip).\nBring: a light jacket.\n\nAll picks, maps and directions: https://firmusagency.github.io/weather-mood/guest.html\nHave a good evening! If the weather changes, we will let you know in the morning.",
-   "de": "Guten Abend von Alkyoni Suites!\nMorgen, Donnerstag, 24. Dezember:\n17°, leichter Wind aus NO, Meer kleine Wellen.\nRegen wahrscheinlich (95%): Stadt oder Museum als Alternative einplanen.\n\nUnsere Tipps für Sie (Ohne Auto):\n1. Old Town & Venetian Harbour · 09:00–12:00\n   ✓ Mit dem Bus erreichbar\n2. South coast ferry (Chora Sfakion–Loutro–Agia Roumeli) · 10:00–16:00\n   ✓ Mit dem Bus erreichbar\n3. Stavros · 09:00–13:00\n   ✓ Ruhiges Meer\n   ! Kaltes Wasser (18°C): höchstens ein kurzes Bad\n\nMorgen besser nicht: Agia Marina (kühl zum baden: gut für einen strandspaziergang und ein kurzes bad).\nMitnehmen: eine leichte jacke.\n\nAlle Tipps, Karten und Wegbeschreibungen: https://firmusagency.github.io/weather-mood/guest.html\nSchönen Abend! Falls sich das Wetter ändert, melden wir uns morgen früh.",
-   "fr": "Bonsoir de la part de Alkyoni Suites !\nDemain, jeudi 24 décembre :\n17°, vent léger de NE, mer petites vagues.\nPluie probable (95%) : prévoyez la ville ou un musée en plan B.\n\nNos conseils pour vous (Sans voiture) :\n1. Old Town & Venetian Harbour · 09:00–12:00\n   ✓ Accessible en bus\n2. South coast ferry (Chora Sfakion–Loutro–Agia Roumeli) · 10:00–16:00\n   ✓ Accessible en bus\n3. Stavros · 09:00–13:00\n   ✓ Mer calme\n   ! Eau froide (18°C) : un bain rapide tout au plus\n\nÀ éviter demain : Agia Marina (frais pour la baignade : pour une promenade sur le sable et un bain rapide).\nÀ emporter : une veste légère.\n\nTous les conseils, cartes et itinéraires : https://firmusagency.github.io/weather-mood/guest.html\nBonne soirée ! Si la météo change, nous vous préviendrons demain matin."
+   "el": "Καλησπέρα από το Alkyoni Suites!\nΑύριο, Παρασκευή 25 Δεκεμβρίου:\n16°, μέτριος αέρας Δ, θάλασσα κύμα.\nΜέτριος Δ άνεμος: η δυτική ακτή έχει κύμα, προτιμήστε προστατευμένες παραλίες. Πιθανή βροχή στη δυτική ακτή (100%)· η πόλη και οι άλλες ακτές πιο στεγνές.\n\nΟι προτάσεις μας για εσάς (Χωρίς αυτοκίνητο):\n1. Παλιά Πόλη & Ενετικό Λιμάνι · 10:00–13:00\n   ✓ Φτάνει λεωφορείο\n2. Φαράγγι Ίμπρου · 10:00–13:00\n   ✓ Φτάνει λεωφορείο\n   ! Βροχή στα βουνά (55%): κίνδυνος απότομης πλημμύρας και κλεισίματος, όχι φαράγγι\n\nΚαλύτερα όχι αύριο: Αγία Μαρίνα (δροσερά για μπάνιο: για βόλτα στην άμμο και μια γρήγορη βουτιά), Σταυρός (κρύο για μπάνιο: ωραίο για βόλτα, όχι για θάλασσα).\nΠάρτε μαζί: ελαφρύ μπουφάν.\n\nΌλες οι προτάσεις, χάρτες και οδηγίες: https://firmusagency.github.io/weather-mood/guest.html\nΚαλό βράδυ! Αν αλλάξει ο καιρός, θα σας ενημερώσουμε το πρωί.",
+   "en": "Good evening from Alkyoni Suites!\nTomorrow, Friday 25 December:\n16°, moderate wind from the W, sea rough.\nModerate W wind: the west coast is rough, prefer sheltered beaches. Rain likely on the west coast (100%); town and the other coasts drier.\n\nOur picks for you (No car):\n1. Old Town & Venetian Harbour · 10:00–13:00\n   ✓ Reachable by bus\n2. Imbros Gorge · 10:00–13:00\n   ✓ Reachable by bus\n   ! Rain in the mountains (55%): flash-flood and closure risk, not a gorge day\n\nBetter not tomorrow: Agia Marina (cool for swimming: good for a walk on the sand and a quick dip), Stavros (too cold for swimming: nice for a walk, not a beach day).\nBring: a light jacket.\n\nAll picks, maps and directions: https://firmusagency.github.io/weather-mood/guest.html\nHave a good evening! If the weather changes, we will let you know in the morning.",
+   "de": "Guten Abend von Alkyoni Suites!\nMorgen, Freitag, 25. Dezember:\n16°, mäßiger Wind aus W, Meer rau.\nMäßiger W-Wind: die West-Küste ist rau, lieber geschützte Strände. Regen wahrscheinlich an der Westküste (100%); Stadt und die anderen Küsten trockener.\n\nUnsere Tipps für Sie (Ohne Auto):\n1. Old Town & Venetian Harbour · 10:00–13:00\n   ✓ Mit dem Bus erreichbar\n2. Imbros Gorge · 10:00–13:00\n   ✓ Mit dem Bus erreichbar\n   ! Regen in den Bergen (55%): Gefahr von Sturzfluten und Sperrung, kein Schluchttag\n\nMorgen besser nicht: Agia Marina (kühl zum baden: gut für einen strandspaziergang und ein kurzes bad), Stavros (zu kalt zum baden: schön für einen spaziergang, kein strandtag).\nMitnehmen: eine leichte jacke.\n\nAlle Tipps, Karten und Wegbeschreibungen: https://firmusagency.github.io/weather-mood/guest.html\nSchönen Abend! Falls sich das Wetter ändert, melden wir uns morgen früh.",
+   "fr": "Bonsoir de la part de Alkyoni Suites !\nDemain, vendredi 25 décembre :\n16°, vent modéré de O, mer agitée.\nVent O modéré : la côte ouest est agitée, préférez les plages abritées. Pluie probable sur la côte ouest (100 %) ; la ville et les autres côtes plus au sec.\n\nNos conseils pour vous (Sans voiture) :\n1. Old Town & Venetian Harbour · 10:00–13:00\n   ✓ Accessible en bus\n2. Imbros Gorge · 10:00–13:00\n   ✓ Accessible en bus\n   ! Pluie en montagne (55 %) : risque de crue subite et de fermeture, pas de gorges\n\nÀ éviter demain : Agia Marina (frais pour la baignade : pour une promenade sur le sable et un bain rapide), Stavros (trop froid pour se baigner : agréable pour une balade, pas pour la plage).\nÀ emporter : une veste légère.\n\nTous les conseils, cartes et itinéraires : https://firmusagency.github.io/weather-mood/guest.html\nBonne soirée ! Si la météo change, nous vous préviendrons demain matin."
   },
   "winter": {
-   "el": "Καλησπέρα από το Alkyoni Suites!\nΑύριο, Πέμπτη 24 Δεκεμβρίου:\n17°, ελαφρύς αέρας ΒΑ, θάλασσα κυματάκι.\nΠιθανή βροχή (95%): κρατήστε εναλλακτική σε πόλη ή μουσείο.\n\nΟι προτάσεις μας για εσάς (Χειμερινός κολυμβητής):\n1. Σταυρός · 09:00–13:00\n   ✓ Ήρεμη θάλασσα, ιδανική για μπάνιο\n   ! Αρκετή συννεφιά\n2. Αλμυρίδα · 10:00–14:00\n   ✓ Εύκολη πρόσβαση\n   ! Αρκετή συννεφιά\n3. Μαράθι · 08:00–12:00\n   ✓ Εύκολη πρόσβαση\n   ! Αρκετή συννεφιά\n\nΚαλύτερα όχι αύριο: Σεϊτάν Λιμάνια (έχει κύμα, προσοχή στο μπάνιο).\nΠάρτε μαζί: ζεστά ρούχα και κάτι ζεστό να πιείτε για μετά το μπάνιο, ελαφρύ μπουφάν.\n\nΌλες οι προτάσεις, χάρτες και οδηγίες: https://firmusagency.github.io/weather-mood/guest.html\nΚαλό βράδυ! Αν αλλάξει ο καιρός, θα σας ενημερώσουμε το πρωί.",
-   "en": "Good evening from Alkyoni Suites!\nTomorrow, Thursday 24 December:\n17°, light wind from the NE, sea small waves.\nRain likely (95%): keep a town or museum plan as backup.\n\nOur picks for you (Winter swimmer):\n1. Stavros · 09:00–13:00\n   ✓ Calm sea, ideal for swimming\n   ! Mostly cloudy\n2. Almyrida · 10:00–14:00\n   ✓ Easy access\n   ! Mostly cloudy\n3. Marathi · 08:00–12:00\n   ✓ Easy access\n   ! Mostly cloudy\n\nBetter not tomorrow: Seitan Limania (some waves, swim with care).\nBring: warm clothes and a hot drink for after the swim, a light jacket.\n\nAll picks, maps and directions: https://firmusagency.github.io/weather-mood/guest.html\nHave a good evening! If the weather changes, we will let you know in the morning.",
-   "de": "Guten Abend von Alkyoni Suites!\nMorgen, Donnerstag, 24. Dezember:\n17°, leichter Wind aus NO, Meer kleine Wellen.\nRegen wahrscheinlich (95%): Stadt oder Museum als Alternative einplanen.\n\nUnsere Tipps für Sie (Winterschwimmer):\n1. Stavros · 09:00–13:00\n   ✓ Ruhiges Meer, ideal zum Baden\n   ! Überwiegend bewölkt\n2. Almyrida · 10:00–14:00\n   ✓ Leicht zugänglich\n   ! Überwiegend bewölkt\n3. Marathi · 08:00–12:00\n   ✓ Leicht zugänglich\n   ! Überwiegend bewölkt\n\nMorgen besser nicht: Seitan Limania (etwas wellengang, vorsichtig baden).\nMitnehmen: warme kleidung und ein heißes getränk für nach dem bad, eine leichte jacke.\n\nAlle Tipps, Karten und Wegbeschreibungen: https://firmusagency.github.io/weather-mood/guest.html\nSchönen Abend! Falls sich das Wetter ändert, melden wir uns morgen früh.",
-   "fr": "Bonsoir de la part de Alkyoni Suites !\nDemain, jeudi 24 décembre :\n17°, vent léger de NE, mer petites vagues.\nPluie probable (95%) : prévoyez la ville ou un musée en plan B.\n\nNos conseils pour vous (Nageur d’hiver) :\n1. Stavros · 09:00–13:00\n   ✓ Mer calme, idéale pour la baignade\n   ! Plutôt nuageux\n2. Almyrida · 10:00–14:00\n   ✓ Accès facile\n   ! Plutôt nuageux\n3. Marathi · 08:00–12:00\n   ✓ Accès facile\n   ! Plutôt nuageux\n\nÀ éviter demain : Seitan Limania (quelques vagues, baignade prudente).\nÀ emporter : des vêtements chauds et une boisson chaude pour après le bain, une veste légère.\n\nTous les conseils, cartes et itinéraires : https://firmusagency.github.io/weather-mood/guest.html\nBonne soirée ! Si la météo change, nous vous préviendrons demain matin."
+   "el": "Καλησπέρα από το Alkyoni Suites!\nΑύριο, Παρασκευή 25 Δεκεμβρίου:\n16°, μέτριος αέρας Δ, θάλασσα κύμα.\nΜέτριος Δ άνεμος: η δυτική ακτή έχει κύμα, προτιμήστε προστατευμένες παραλίες. Πιθανή βροχή στη δυτική ακτή (100%)· η πόλη και οι άλλες ακτές πιο στεγνές.\n\nΟι προτάσεις μας για εσάς (Χειμερινός κολυμβητής):\n1. Σταυρός · 09:00–13:00\n   ✓ Ήρεμη θάλασσα\n   ! Νερό 18°C: μόνο για συνηθισμένους. Μπείτε σταδιακά, ποτέ μόνοι\n2. Μαράθι · 09:00–13:00\n   ✓ Εύκολη πρόσβαση\n   ! Νερό 18°C: μόνο για συνηθισμένους. Μπείτε σταδιακά, ποτέ μόνοι\n3. Αλμυρίδα · 09:00–13:00\n   ✓ Εύκολη πρόσβαση\n   ! Νερό 18°C: μόνο για συνηθισμένους. Μπείτε σταδιακά, ποτέ μόνοι\n\nΚαλύτερα όχι αύριο: Φαλάσαρνα (έχει κύμα, προσοχή στο μπάνιο), Μπάλος (λιμνοθάλασσα) (πιθανότητα βροχής 95%), Ελαφονήσι (έχει κύμα, προσοχή στο μπάνιο).\nΠάρτε μαζί: ζεστά ρούχα και κάτι ζεστό να πιείτε για μετά το μπάνιο, ελαφρύ μπουφάν.\n\nΌλες οι προτάσεις, χάρτες και οδηγίες: https://firmusagency.github.io/weather-mood/guest.html\nΚαλό βράδυ! Αν αλλάξει ο καιρός, θα σας ενημερώσουμε το πρωί.",
+   "en": "Good evening from Alkyoni Suites!\nTomorrow, Friday 25 December:\n16°, moderate wind from the W, sea rough.\nModerate W wind: the west coast is rough, prefer sheltered beaches. Rain likely on the west coast (100%); town and the other coasts drier.\n\nOur picks for you (Winter swimmer):\n1. Stavros · 09:00–13:00\n   ✓ Calm sea\n   ! Sea at 18°C: only if you are used to it. Get in slowly, never alone\n2. Marathi · 09:00–13:00\n   ✓ Easy access\n   ! Sea at 18°C: only if you are used to it. Get in slowly, never alone\n3. Almyrida · 09:00–13:00\n   ✓ Easy access\n   ! Sea at 18°C: only if you are used to it. Get in slowly, never alone\n\nBetter not tomorrow: Falasarna (some waves, swim with care), Balos Lagoon (95% chance of rain), Elafonisi (some waves, swim with care).\nBring: warm clothes and a hot drink for after the swim, a light jacket.\n\nAll picks, maps and directions: https://firmusagency.github.io/weather-mood/guest.html\nHave a good evening! If the weather changes, we will let you know in the morning.",
+   "de": "Guten Abend von Alkyoni Suites!\nMorgen, Freitag, 25. Dezember:\n16°, mäßiger Wind aus W, Meer rau.\nMäßiger W-Wind: die West-Küste ist rau, lieber geschützte Strände. Regen wahrscheinlich an der Westküste (100%); Stadt und die anderen Küsten trockener.\n\nUnsere Tipps für Sie (Winterschwimmer):\n1. Stavros · 09:00–13:00\n   ✓ Ruhiges Meer\n   ! Wasser 18°C: nur für Geübte. Langsam hineingehen, nie allein\n2. Marathi · 09:00–13:00\n   ✓ Leicht zugänglich\n   ! Wasser 18°C: nur für Geübte. Langsam hineingehen, nie allein\n3. Almyrida · 09:00–13:00\n   ✓ Leicht zugänglich\n   ! Wasser 18°C: nur für Geübte. Langsam hineingehen, nie allein\n\nMorgen besser nicht: Falasarna (etwas wellengang, vorsichtig baden), Balos Lagoon (95% regenrisiko), Elafonisi (etwas wellengang, vorsichtig baden).\nMitnehmen: warme kleidung und ein heißes getränk für nach dem bad, eine leichte jacke.\n\nAlle Tipps, Karten und Wegbeschreibungen: https://firmusagency.github.io/weather-mood/guest.html\nSchönen Abend! Falls sich das Wetter ändert, melden wir uns morgen früh.",
+   "fr": "Bonsoir de la part de Alkyoni Suites !\nDemain, vendredi 25 décembre :\n16°, vent modéré de O, mer agitée.\nVent O modéré : la côte ouest est agitée, préférez les plages abritées. Pluie probable sur la côte ouest (100 %) ; la ville et les autres côtes plus au sec.\n\nNos conseils pour vous (Nageur d’hiver) :\n1. Stavros · 09:00–13:00\n   ✓ Mer calme\n   ! Mer à 18°C : seulement pour les habitués. Entrez progressivement, jamais seul\n2. Marathi · 09:00–13:00\n   ✓ Accès facile\n   ! Mer à 18°C : seulement pour les habitués. Entrez progressivement, jamais seul\n3. Almyrida · 09:00–13:00\n   ✓ Accès facile\n   ! Mer à 18°C : seulement pour les habitués. Entrez progressivement, jamais seul\n\nÀ éviter demain : Falasarna (quelques vagues, baignade prudente), Balos Lagoon (95% de risque de pluie), Elafonisi (quelques vagues, baignade prudente).\nÀ emporter : des vêtements chauds et une boisson chaude pour après le bain, une veste légère.\n\nTous les conseils, cartes et itinéraires : https://firmusagency.github.io/weather-mood/guest.html\nBonne soirée ! Si la météo change, nous vous préviendrons demain matin."
   }
  }
 }
