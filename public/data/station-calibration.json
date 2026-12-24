@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T09:00:25.817Z",
+ "updatedAt": "2026-12-24T03:35:20.810Z",
  "minDays": 30,
  "stations": [
   {
@@ -35,7 +35,7 @@
    "days": 60,
    "medianRatio": 1.05,
    "underShare": 0.62,
-   "corr": 0.82,
+   "corr": 0.81,
    "status": "no-bias",
    "gustFactor": 1,
    "spots": [
