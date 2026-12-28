@@ -1,39 +1,43 @@
 {
- "generatedAt": "2026-12-21T05:40:23.851Z",
+ "generatedAt": "2026-12-28T05:40:24.318Z",
  "property": {
   "id": "demo-alkyoni",
   "name": "Alkyoni Suites"
  },
- "weekStart": "2026-12-14",
- "weekEnd": "2026-12-20",
+ "weekStart": "2026-12-21",
+ "weekEnd": "2026-12-27",
  "visits": {
-  "total": 4,
+  "total": 6,
   "prev": 4,
   "byView": {
-   "phone": 4
+   "phone": 6
   },
   "byLang": {
-   "el": 4
+   "el": 6
   },
   "byProfile": {
-   "couple": 4
+   "couple": 6
   },
   "perDay": [
    {
-    "date": "2026-12-14",
+    "date": "2026-12-22",
     "n": 1
    },
    {
-    "date": "2026-12-16",
+    "date": "2026-12-23",
     "n": 1
    },
    {
-    "date": "2026-12-17",
+    "date": "2026-12-24",
     "n": 1
    },
    {
-    "date": "2026-12-18",
+    "date": "2026-12-25",
     "n": 1
+   },
+   {
+    "date": "2026-12-27",
+    "n": 2
    }
   ],
   "devices": 1
@@ -54,33 +58,33 @@
   },
   {
    "spotId": "aptera",
-   "days": 5
+   "days": 6
   },
   {
    "spotId": "botanical-park",
-   "days": 5
-  },
-  {
-   "spotId": "sfakia-ferry",
-   "days": 4
-  },
-  {
-   "spotId": "agia-triada",
-   "days": 3
+   "days": 6
   },
   {
    "spotId": "theriso",
+   "days": 4
+  },
+  {
+   "spotId": "chrysoskalitissa",
    "days": 3
+  },
+  {
+   "spotId": "sfakia-ferry",
+   "days": 2
   }
  ],
- "planBDays": 0,
+ "planBDays": 1,
  "pushSubscribers": 1,
  "accuracy": {
   "days": 30,
   "bfWithin1Rate": 0.93,
-  "windMae": 4.4,
-  "picksHeld": 254,
-  "picks": 255,
+  "windMae": 4.6,
+  "picksHeld": 248,
+  "picks": 249,
   "stationDays": 120
  }
 }
