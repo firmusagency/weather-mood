@@ -1,0 +1,323 @@
+{
+ "updatedAt": "2027-01-02T03:35:23.709Z",
+ "station": {
+  "id": "LGSA",
+  "name": "Chania airport (Akrotiri)",
+  "lat": 35.5317,
+  "lon": 24.1497
+ },
+ "days": 1,
+ "from": "2027-01-01",
+ "to": "2027-01-01",
+ "wind": {
+  "mae": 3.1,
+  "bias": 0.5,
+  "afternoonBias": -1.4,
+  "dirMae": null
+ },
+ "temp": {
+  "mae": 1.1,
+  "bias": -0.7
+ },
+ "bfWithin1Rate": 1,
+ "rainAgreeRate": 1,
+ "gustMaeMax": 1,
+ "perModel": [
+  {
+   "model": "meteofrance_seamless",
+   "mae": 2.4,
+   "days": 1
+  },
+  {
+   "model": "ecmwf_ifs025",
+   "mae": 3.6,
+   "days": 1
+  },
+  {
+   "model": "icon_seamless",
+   "mae": 4.4,
+   "days": 1
+  },
+  {
+   "model": "gfs_seamless",
+   "mae": 4.4,
+   "days": 1
+  },
+  {
+   "model": "ukmo_seamless",
+   "mae": 4.8,
+   "days": 1
+  }
+ ],
+ "recent": [
+  {
+   "date": "2027-01-01",
+   "wind": {
+    "mae": 3.1,
+    "bias": 0.5,
+    "afternoonBias": -1.4,
+    "dirMae": null
+   },
+   "bf": {
+    "forecastMax": 2,
+    "observedMax": 3,
+    "within1": true
+   },
+   "temp": {
+    "mae": 1.1,
+    "bias": -0.7,
+    "forecastMax": 17.6,
+    "observedMax": 17.5
+   },
+   "rain": {
+    "forecastProbMax": 3,
+    "forecastSumMm": 0,
+    "observed": false,
+    "agree": true
+   },
+   "gust": {
+    "forecastMax": 15.8,
+    "observedMax": 14.8
+   }
+  }
+ ],
+ "recs": {
+  "days": 1,
+  "picks": 9,
+  "picksHeld": 9,
+  "avoids": 0,
+  "avoidsRight": 0,
+  "pickHeldRate": 1,
+  "avoidRightRate": null
+ },
+ "stations": [
+  {
+   "id": "falasarna",
+   "name": "Falasarna (NOA)",
+   "days": 1,
+   "from": "2027-01-01",
+   "to": "2027-01-01",
+   "gustMae": 1.9,
+   "gustWithin10Rate": 1,
+   "gustBfWithin1Rate": 1,
+   "avgWindMae": 3.4,
+   "dirWithin45Rate": 1,
+   "tempMaxMae": 1.6,
+   "rainAgreeRate": 0,
+   "picks": 1,
+   "picksHeld": 1,
+   "recent": [
+    {
+     "date": "2027-01-01",
+     "wind": {
+      "forecastAvg": 17.4,
+      "observedAvg": 14,
+      "forecastDir": 219,
+      "observedDir": 247.5,
+      "dirDiff": 28
+     },
+     "gust": {
+      "forecastMax": 36.7,
+      "forecastHour": 14,
+      "observedMax": 38.6,
+      "observedHour": 22,
+      "withinHours": 8
+     },
+     "temp": {
+      "forecastMax": 16.4,
+      "observedMax": 18,
+      "forecastMin": 15,
+      "observedMin": 13.2
+     },
+     "rain": {
+      "forecastSumMm": 0.5,
+      "forecastProbMax": 53,
+      "observed": false,
+      "agree": false
+     },
+     "pick": {
+      "spotId": "falasarna",
+      "verdict": "avoid",
+      "window": {
+       "start": 8,
+       "end": 12
+      },
+      "gustInWindow": false,
+      "held": true
+     }
+    }
+   ]
+  },
+  {
+   "id": "elafonisi",
+   "name": "Elafonisi (NOA)",
+   "days": 1,
+   "from": "2027-01-01",
+   "to": "2027-01-01",
+   "gustMae": 7.7,
+   "gustWithin10Rate": 1,
+   "gustBfWithin1Rate": 1,
+   "avgWindMae": 7.5,
+   "dirWithin45Rate": 0,
+   "tempMaxMae": 1.7,
+   "rainAgreeRate": 1,
+   "picks": 1,
+   "picksHeld": 0,
+   "recent": [
+    {
+     "date": "2027-01-01",
+     "wind": {
+      "forecastAvg": 9.7,
+      "observedAvg": 2.2,
+      "forecastDir": 226,
+      "observedDir": 112.5,
+      "dirDiff": 114
+     },
+     "gust": {
+      "forecastMax": 27,
+      "forecastHour": 15,
+      "observedMax": 19.3,
+      "observedHour": 18,
+      "withinHours": 3
+     },
+     "temp": {
+      "forecastMax": 16,
+      "observedMax": 17.7,
+      "forecastMin": 14.8,
+      "observedMin": 12.3
+     },
+     "rain": {
+      "forecastSumMm": 6.5,
+      "forecastProbMax": 90,
+      "observed": true,
+      "agree": true
+     },
+     "pick": {
+      "spotId": "elafonisi",
+      "verdict": "avoid",
+      "window": {
+       "start": 8,
+       "end": 12
+      },
+      "gustInWindow": false,
+      "held": false
+     }
+    }
+   ]
+  },
+  {
+   "id": "paleochora",
+   "name": "Paleochora (NOA)",
+   "days": 1,
+   "from": "2027-01-01",
+   "to": "2027-01-01",
+   "gustMae": 7.7,
+   "gustWithin10Rate": 1,
+   "gustBfWithin1Rate": 1,
+   "avgWindMae": 1.5,
+   "dirWithin45Rate": 0,
+   "tempMaxMae": 1.6,
+   "rainAgreeRate": 1,
+   "picks": 1,
+   "picksHeld": 0,
+   "recent": [
+    {
+     "date": "2027-01-01",
+     "wind": {
+      "forecastAvg": 7.2,
+      "observedAvg": 5.7,
+      "forecastDir": 228,
+      "observedDir": 315,
+      "dirDiff": 87
+     },
+     "gust": {
+      "forecastMax": 24.5,
+      "forecastHour": 14,
+      "observedMax": 32.2,
+      "observedHour": 18,
+      "withinHours": 4
+     },
+     "temp": {
+      "forecastMax": 15.8,
+      "observedMax": 17.4,
+      "forecastMin": 11.5,
+      "observedMin": 11.6
+     },
+     "rain": {
+      "forecastSumMm": 4.6,
+      "forecastProbMax": 85,
+      "observed": true,
+      "agree": true
+     },
+     "pick": {
+      "spotId": "paleochora-sandy",
+      "verdict": "avoid",
+      "window": {
+       "start": 9,
+       "end": 13
+      },
+      "gustInWindow": false,
+      "held": false
+     }
+    }
+   ]
+  },
+  {
+   "id": "kissamos",
+   "name": "Kissamos (NOA)",
+   "days": 1,
+   "from": "2027-01-01",
+   "to": "2027-01-01",
+   "gustMae": 7.7,
+   "gustWithin10Rate": 1,
+   "gustBfWithin1Rate": 1,
+   "avgWindMae": 11.4,
+   "dirWithin45Rate": 1,
+   "tempMaxMae": 1.5,
+   "rainAgreeRate": 1,
+   "picks": 1,
+   "picksHeld": 0,
+   "recent": [
+    {
+     "date": "2027-01-01",
+     "wind": {
+      "forecastAvg": 18,
+      "observedAvg": 6.6,
+      "forecastDir": 220,
+      "observedDir": 225,
+      "dirDiff": 5
+     },
+     "gust": {
+      "forecastMax": 36.7,
+      "forecastHour": 14,
+      "observedMax": 29,
+      "observedHour": 10,
+      "withinHours": 4
+     },
+     "temp": {
+      "forecastMax": 18.2,
+      "observedMax": 19.7,
+      "forecastMin": 12.3,
+      "observedMin": 11.6
+     },
+     "rain": {
+      "forecastSumMm": 0,
+      "forecastProbMax": 3,
+      "observed": false,
+      "agree": true
+     },
+     "pick": {
+      "spotId": "balos",
+      "verdict": "avoid",
+      "window": {
+       "start": 8,
+       "end": 12
+      },
+      "gustInWindow": false,
+      "held": false
+     }
+    }
+   ]
+  }
+ ]
+}
